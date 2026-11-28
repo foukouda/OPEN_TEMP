@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "AD7124-8 - ADC")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -47,7 +47,7 @@
 		)
 		(uuid "16916e0e-b060-4bb0-9d2e-47fe2c0228c9")
 	)
-	(text_box "AD7124-8   ·   ADC SIGMA-DELTA 24 BITS, 8 ENTRÉES DIFFÉRENTIELLES / 15 PSEUDO-DIFFÉRENTIELLES"
+	(text_box "CIRCUIT PRINCIPAL   ·   RÉFÉRENCE, FONCTION, CARACTÉRISTIQUE CLÉ"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(size 220.98 6.35)
@@ -111,7 +111,7 @@
 		)
 		(uuid "2b0d6e5c-f65d-46d7-b7d2-4e47f57ea24d")
 	)
-	(text_box "IC1 AD7124-8 (LFCSP-32 5 × 5 mm, boîtier CP-32-12) : ADC sigma-delta 24 bits avec PGA, référence interne, sources de courant d'excitation programmables et interface SPI.\nIl numérise les tensions des voies NTC (page 5) et dialogue avec l'hôte par le connecteur (page 7)."
+	(text_box "À remplir : IC1 (référence, boîtier) et sa fonction, ses entrées et sorties, sa liaison avec l'hôte (bus, broches de contrôle)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 11.8)
@@ -159,7 +159,7 @@
 		)
 		(uuid "95de3512-ed7a-4753-be08-2340cc084c93")
 	)
-	(text_box "• Référence : ratiométrique (REFIN = tension d'alimentation des ponts NTC) ou référence interne.\n• Affectation des entrées AIN0 à AIN15 aux voies NTC, entrée commune.\n• Mode de puissance et débit de sortie (compromis bruit / vitesse / consommation).\n• Horloge : oscillateur interne ou externe. Broche SYNC : utilisée ou non."
+	(text_box "• À remplir : configuration de IC1 (broches tirées haut ou bas, mode, référence), avec la page et le tableau de la fiche technique.\n• Une puce par décision, avec sa raison."
 		(exclude_from_sim no)
 		(at 270.51 65.14 0)
 		(size 102.87 13.95)
@@ -207,7 +207,7 @@
 		)
 		(uuid "10d5b1f3-48f4-43d4-91bb-3915a4f8cfaf")
 	)
-	(text_box "À compléter avec le placement : découplage au plus près des broches d'alimentation, pad exposé (voir datasheet), entrées analogiques éloignées des pistes SPI."
+	(text_box "À compléter avec le placement : découplage au plus près des broches d'alimentation, pad exposé, signaux analogiques loin des pistes numériques."
 		(exclude_from_sim no)
 		(at 270.51 86.71 0)
 		(size 102.87 7.5)
@@ -255,7 +255,7 @@
 		)
 		(uuid "59564754-b22d-4f5a-aca3-922239b8ebe2")
 	)
-	(text_box "À compléter : courant AVDD / IOVDD selon le mode de puissance, bruit RMS et résolution effective selon le gain et le débit choisis."
+	(text_box "À compléter : courant par rail selon le mode de fonctionnement, bruit et résolution effective."
 		(exclude_from_sim no)
 		(at 270.51 101.83 0)
 		(size 102.87 7.5)
@@ -341,7 +341,7 @@
 		)
 		(uuid "5f916e13-9d49-476b-a35a-dc0da731e728")
 	)
-	(text "AD7124-8 datasheet"
+	(text "IC1 datasheet"
 		(exclude_from_sim no)
 		(at 265.43 254 0)
 		(effects
@@ -351,7 +351,7 @@
 				(color 0 0 0 1)
 			)
 			(justify left bottom)
-			(href "https://www.analog.com/en/products/ad7124-8.html")
+			(href "https://github.com/foukouda/OPEN_TEMP#specifications")
 		)
 		(uuid "fb7deb91-7fb7-42e9-a2eb-f2b8a666d73a")
 	)

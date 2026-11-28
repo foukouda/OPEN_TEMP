@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "OPEN_TEMP - AD7124-8")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -50,7 +50,7 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
-				(color "Yellow")
+				(color "Black")
 				(material "Direct Printing")
 			)
 			(layer "F.Paste"
@@ -58,7 +58,7 @@
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
-				(color "Black")
+				(color "#F4F4F0F5")
 				(thickness 0.02)
 				(material "Solder Resist")
 				(epsilon_r 3.3)
@@ -104,7 +104,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
-				(color "Black")
+				(color "#F4F4F0F5")
 				(thickness 0.02)
 				(material "Solder Resist")
 				(epsilon_r 3.3)
@@ -115,7 +115,7 @@
 			)
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
-				(color "Yellow")
+				(color "Black")
 				(material "Direct Printing")
 			)
 			(copper_finish "Immersion gold")
@@ -190,9 +190,9 @@
 	(property "RELEASE_BODY_1.0.1" "")
 	(property "RELEASE_BODY_1.0.2" "")
 	(property "RELEASE_BODY_1.1.0" "")
-	(property "RELEASE_BODY_UNRELEASED" "___________________________________\n\nAdded\n\n-   KiCad 10 project from the OPEN_PHASE / OPEN_WEIGHT template\n\n-   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes\n\n-   Doc sheets: block diagram, architecture, sequencing, revisions\n\n-   4x M3 mounting holes H1-H4 to GND\n\n-   JLCPCB 4-layer rules and stackup, self-contained lib/\n\n-   CI: KiBot, DRAFT variant")
-	(property "RELEASE_DATE" "24-Oct-2026")
-	(property "RELEASE_DATE_NUM" "2026-10-24")
+	(property "RELEASE_BODY_UNRELEASED" "")
+	(property "RELEASE_DATE" "28-Nov-2026")
+	(property "RELEASE_DATE_NUM" "2026-11-28")
 	(property "RELEASE_TITLE_1.0.0" "")
 	(property "RELEASE_TITLE_1.0.1" "")
 	(property "RELEASE_TITLE_1.0.2" "")
@@ -234,7 +234,7 @@
 	(property "SHEET_NAME_39" "..............................")
 	(property "SHEET_NAME_4" "AD7124-8_ADC")
 	(property "SHEET_NAME_40" "..............................")
-	(property "SHEET_NAME_5" "NTC_Inputs")
+	(property "SHEET_NAME_5" "NTC_Thermistors")
 	(property "SHEET_NAME_6" "Power_Supply")
 	(property "SHEET_NAME_7" "Connectors")
 	(property "SHEET_NAME_8" "Holes, Fiducials")

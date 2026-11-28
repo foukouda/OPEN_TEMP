@@ -24,6 +24,8 @@ _archive/
 3DxWare/
 ~$*
 
+# Stray local STEP export (26 MB, no basename); the CI generates 3D/*.step
+/.step
 
 # Fabrication Toolkit plugin outputs (KiBot generates the official outputs)
 bom/

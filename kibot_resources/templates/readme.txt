@@ -31,6 +31,13 @@
 </p>
 -->
 
+<!-- When the 3D animation exists (kicad-kibot skill, references/verification.md):
+<p align="center">
+  <img alt="OPEN_TEMP 3D animation" src="Images/OPEN_TEMP-spin.webp" width="50%">
+  <br><sub>Full-resolution video: <a href="Images/OPEN_TEMP.mp4">Images/OPEN_TEMP.mp4</a> (KiCad raytracing, <code>kicad-cli pcb render</code>)</sub>
+</p>
+-->
+
 ***
 
 ## OVERVIEW
@@ -125,7 +132,7 @@ To decide before drawing the schematic, then to record in the sheet notes and in
 ### Prerequisites
 
 - **KiCad 10** (files are saved in KiCad 10 format and cannot be opened with KiCad 9 or earlier)
-- Nothing else: every symbol, footprint and 3D model goes in `lib/` and is referenced relative to the project (`KIPRJMOD`, project-local `sym-lib-table` / `fp-lib-table`)
+- Nothing else: every symbol, footprint and 3D model is in `lib/` and referenced relative to the project (`KIPRJMOD`, project-local `sym-lib-table` / `fp-lib-table`)
 - **KiBot** for automated output generation, **Docker** recommended for local CI runs
 
 ### Generate outputs locally
@@ -196,13 +203,15 @@ To decide before drawing the schematic, then to record in the sheet notes and in
 
 This project uses a reproducible hardware workflow based on **KiCad 10**, **KiBot** and **GitHub Actions**.
 
-The CI pipeline (`.github/workflows/ci.yaml`) runs KiBot on every push to `dev` or `main` and commits the generated outputs back ("Update Outputs" commits). **Always `git pull` after the CI has run, before editing the project again**, otherwise the regenerated files (`.kicad_pro`, BoM, netlist, README…) will conflict.
+The CI pipeline (`.github/workflows/ci.yaml`) runs KiBot on every push to `dev` or `main` and commits the generated outputs back ("Update Outputs" commits). **Always `git pull` after the CI has run, before editing the project again.**
 
 > ℹ️ `README.md` is **generated** by KiBot from `kibot_resources/templates/readme.txt`. Edit the template, not `README.md`, or your changes will be overwritten by the next CI run.
 
 **Branch convention:** `dev` is the development branch; `main` only receives merges from `dev` and carries the release tags.
 
 **Project metadata** (project name, board name, company, designer, logo, repository URL) is defined once in `kibot_yaml/kibot_main.yaml` (`definitions:` section) and propagated to title blocks, documents and this README.
+
+**Work tracking:** issues, labels and milestones follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **When the PCB has an outline and placed parts:** switch `kibot_variant` to `PRELIMINARY` in `ci.yaml` and uncomment the 3D renders at the top of `readme.txt`.
 

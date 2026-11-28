@@ -613,7 +613,7 @@
       "include_excluded_from_bom": true,
       "name": "Default Editing",
       "sort_asc": true,
-      "sort_field": "R\u00e9f\u00e9rence"
+      "sort_field": "Référence"
     },
     "bus_aliases": {
       "LOAD-CELL": [
@@ -700,7 +700,7 @@
     ],
     [
       "5cf8a963-37d9-4cf5-8212-00500da0179e",
-      "NTC_Inputs"
+      "NTC_Thermistors"
     ],
     [
       "5c705ac4-7216-412a-a4e4-fff98ed55c72",
@@ -733,9 +733,9 @@
     "GIT_HASH_SCH": "81d4a5f",
     "GIT_URL": "https://github.com/foukouda/OPEN_TEMP",
     "PROJECT_NAME": "OPEN_TEMP",
-    "RELEASE_BODY_UNRELEASED": "___________________________________\n\nAdded\n\n-   KiCad 10 project from the OPEN_PHASE / OPEN_WEIGHT template\n\n-   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes\n\n-   Doc sheets: block diagram, architecture, sequencing, revisions\n\n-   4x M3 mounting holes H1-H4 to GND\n\n-   JLCPCB 4-layer rules and stackup, self-contained lib/\n\n-   CI: KiBot, DRAFT variant",
-    "RELEASE_DATE": "24-Oct-2026",
-    "RELEASE_DATE_NUM": "2026-10-24",
+    "RELEASE_BODY_UNRELEASED": "",
+    "RELEASE_DATE": "28-Nov-2026",
+    "RELEASE_DATE_NUM": "2026-11-28",
     "RELEASE_TITLE_UNRELEASED": "Version Unreleased",
     "REVISION": "+ (Unreleased)",
     "SHEET_NAME_1": "Cover Page",
@@ -773,7 +773,7 @@
     "SHEET_NAME_39": "......................................",
     "SHEET_NAME_4": "AD7124-8_ADC",
     "SHEET_NAME_40": "......................................",
-    "SHEET_NAME_5": "NTC_Inputs",
+    "SHEET_NAME_5": "NTC_Thermistors",
     "SHEET_NAME_6": "Power_Supply",
     "SHEET_NAME_7": "Connectors",
     "SHEET_NAME_8": "Holes, Fiducials",

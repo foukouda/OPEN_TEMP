@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "NTC - Thermistors")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -47,7 +47,7 @@
 		)
 		(uuid "40e6f911-c208-4a70-a73e-e3f830244f67")
 	)
-	(text_box "THERMISTANCES NTC   ·   VOIES DE MESURE ET FILTRES D'ENTRÉE"
+	(text_box "FRONT-END   ·   VOIES D'ENTRÉE ET FILTRES"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(size 220.98 6.35)
@@ -111,7 +111,7 @@
 		)
 		(uuid "7387a15a-9b40-43d4-b69b-e9cf683edbec")
 	)
-	(text_box "Voies de mesure des thermistances NTC : pont diviseur (résistance de pont + NTC) et filtre RC d'entrée vers les entrées AIN de l'AD7124-8 (page 4). Les sondes arrivent par les connecteurs (page 7)."
+	(text_box "À remplir : voies d'entrée, conditionnement du signal et filtres vers IC1 (page 4)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 9.65)
@@ -159,7 +159,7 @@
 		)
 		(uuid "6302b7e1-f5c1-4401-a107-dc52c821c04f")
 	)
-	(text_box "• Nombre de voies NTC.\n• NTC : résistance à 25 °C et coefficient B, plage de température visée.\n• Résistance de pont : valeur, tolérance et dérive (elles fixent la précision).\n• Mesure ratiométrique : alimenter les ponts par la tension prise comme référence de l'ADC.\n• Filtre RC : fréquence de coupure ; protection ESD si les sondes sont déportées."
+	(text_box "• Nombre de voies.\n• Signal d'entrée : nature, plage, sensibilité.\n• Filtre d'entrée : fréquence de coupure, protection."
 		(exclude_from_sim no)
 		(at 270.51 62.99 0)
 		(size 102.87 13.95)
@@ -207,7 +207,7 @@
 		)
 		(uuid "c4c2daeb-ac84-4ba0-aab8-b5b8d14a0e80")
 	)
-	(text_box "À compléter : pistes des sondes loin des signaux numériques, filtres près de l'ADC, résistances de pont à l'écart des sources de chaleur."
+	(text_box "À compléter : entrées loin des signaux numériques, filtres près de IC1, composants de précision à l'écart des sources de chaleur."
 		(exclude_from_sim no)
 		(at 270.51 84.56 0)
 		(size 102.87 7.5)
@@ -255,7 +255,7 @@
 		)
 		(uuid "2cfb2ef3-4047-4b1e-8457-4b55d1bfd4d8")
 	)
-	(text_box "À compléter : courant dans chaque pont (auto-échauffement de la NTC), sensibilité en V/°C sur la plage, résolution en °C par LSB, erreur due à la résistance de pont."
+	(text_box "À compléter : gain et sensibilité de chaque voie, résolution par LSB, budget d'erreur."
 		(exclude_from_sim no)
 		(at 270.51 99.68 0)
 		(size 102.87 7.5)

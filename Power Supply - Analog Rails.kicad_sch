@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Power Supply - Analog Rails")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -111,7 +111,7 @@
 		)
 		(uuid "3e981294-3bd0-4f16-a1fa-aaaa5d963401")
 	)
-	(text_box "Alimentation de l'AD7124-8 : AVDD (rail analogique) et IOVDD (interface SPI). Architecture à définir à partir de la tension fournie par l'hôte."
+	(text_box "À remplir : alimentation de la carte, rails analogiques et numériques. Architecture à définir à partir de la tension fournie par l'hôte."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 7.5)
@@ -159,7 +159,7 @@
 		)
 		(uuid "84090db3-7431-42d0-9e54-8ca023da4bbe")
 	)
-	(text_box "• Tension d'entrée fournie par l'hôte.\n• AVDD : régulateur faible bruit dédié ou rail filtré (plage AVDD de l'AD7124-8 : 2.7 V à 3.6 V).\n• IOVDD : niveau logique de l'hôte.\n• Séquencement des rails : voir page 9."
+	(text_box "• Tension d'entrée fournie par l'hôte.\n• Rail analogique : régulateur faible bruit dédié ou rail filtré.\n• Rail numérique : niveau de l'interface hôte."
 		(exclude_from_sim no)
 		(at 270.51 60.84 0)
 		(size 102.87 13.95)
@@ -341,7 +341,7 @@
 		)
 		(uuid "075702a8-0378-45ea-bc36-c120f144522d")
 	)
-	(text "AD7124-8 datasheet"
+	(text "IC1 datasheet"
 		(exclude_from_sim no)
 		(at 265.43 254 0)
 		(effects
@@ -351,7 +351,7 @@
 				(color 0 0 0 1)
 			)
 			(justify left bottom)
-			(href "https://www.analog.com/en/products/ad7124-8.html")
+			(href "https://github.com/foukouda/OPEN_TEMP#specifications")
 		)
 		(uuid "adffeeb1-acb8-482c-8fa6-492793c2e986")
 	)

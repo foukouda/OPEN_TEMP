@@ -102,3 +102,8 @@
 (rule "Fiducials may overlap other courtyards"
 	(condition "A.Reference == 'FID*'")
 	(constraint courtyard_clearance (min -1mm)))
+
+# H5 is the Wurth WE-SHC shielding frame: it is designed to sit over the AD7190 front-end.
+(rule "Shielding frame covers the analog front-end"
+	(condition "A.Reference == 'H5' || B.Reference == 'H5'")
+	(constraint courtyard_clearance (min -30mm)))

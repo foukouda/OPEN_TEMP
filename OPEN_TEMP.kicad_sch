@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "OPEN_TEMP - AD7124-8")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -1153,7 +1153,7 @@
 		)
 		(uuid "2428ac13-f111-497d-9e3f-45a0a48678ae")
 	)
-	(text "NTC temperature sensing: AD7124-8 (24-bit sigma-delta ADC)"
+	(text "Multi-channel NTC thermistor temperature measurement PCB (AD7124-8, 24-bit sigma-delta ADC)"
 		(exclude_from_sim no)
 		(at 222.25 177.8 0)
 		(effects
@@ -1477,7 +1477,7 @@
 		)
 		(uuid "2f795a49-d9f1-4259-bc29-c30b2f7a8813")
 	)
-	(text_box "DESIGN NOTE:\nSensors: NTC thermistors."
+	(text_box "DESIGN NOTE:\nInputs: to be defined."
 		(exclude_from_sim no)
 		(at 61.595 258.445 0)
 		(size 30.48 20.32)
@@ -1595,7 +1595,7 @@
 		)
 		(uuid "9dd285a3-850e-46af-9b6f-f55f38328e42")
 	)
-	(text_box "DESIGN NOTE:\nADC: AD7124-8, 24 bit sigma-delta, SPI."
+	(text_box "DESIGN NOTE:\nMain IC: to be defined."
 		(exclude_from_sim no)
 		(at 26.67 258.445 0)
 		(size 30.48 20.32)

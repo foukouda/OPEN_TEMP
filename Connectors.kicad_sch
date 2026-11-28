@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Connectors")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -47,7 +47,7 @@
 		)
 		(uuid "65f68db3-c9bf-4733-9cb8-9a6386f419fc")
 	)
-	(text_box "CONNECTEURS   ·   SONDES NTC ET INTERFACE HÔTE"
+	(text_box "CONNECTEURS   ·   ENTRÉES ET INTERFACE HÔTE"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(size 220.98 6.35)
@@ -111,7 +111,7 @@
 		)
 		(uuid "6a8df535-74ec-4e4f-888a-e71db729639f")
 	)
-	(text_box "Connecteurs des sondes NTC et connecteur hôte : SPI de l'AD7124-8 (SCLK, DIN, DOUT/RDY, CS), alimentation et GND."
+	(text_box "À remplir : connecteurs d'entrée et connecteur hôte (bus de communication, alimentation, GND), avec leur brochage."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 7.5)
@@ -159,7 +159,7 @@
 		)
 		(uuid "2ce535de-15ca-474d-b922-730fafb65b45")
 	)
-	(text_box "• Type de connecteur des sondes et nombre de voies.\n• Connecteur hôte : brochage SPI, SYNC éventuel, alimentation.\n• Protection des entrées sondes si les câbles sont longs."
+	(text_box "• Type de connecteur et nombre de voies.\n• Connecteur hôte : brochage du bus, alimentation.\n• Protection des entrées (ESD, inversion, surtension)."
 		(exclude_from_sim no)
 		(at 270.51 60.84 0)
 		(size 102.87 9.65)

@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Project Architecture")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -46,7 +46,7 @@
 		)
 		(uuid "7348b9d3-7991-4198-bf5f-bbd481258b9f")
 	)
-	(text_box "DATA ACQUISITION"
+	(text_box "MAIN FUNCTION"
 		(exclude_from_sim no)
 		(at 227.33 67.79 0)
 		(size 66.04 6.35)
@@ -120,7 +120,7 @@
 			)
 		)
 	)
-	(text "IC1 AD7124-8  24 bit sigma-delta\n8 diff. / 15 pseudo-diff. inputs\nPGA, internal reference\nSPI to the host\n(to be drawn)"
+	(text "IC1 main IC\nfunction, key figures\ninterface to the host\n(to be drawn)"
 		(exclude_from_sim no)
 		(at 229.87 85.09 0)
 		(effects
@@ -147,7 +147,7 @@
 		)
 		(uuid "eb051ebf-b87b-4338-8f9e-cff4ba68d1e5")
 	)
-	(text_box "NTC FRONT-END"
+	(text_box "FRONT-END"
 		(exclude_from_sim no)
 		(at 127 67.79 0)
 		(size 66.04 6.35)
@@ -188,7 +188,7 @@
 			(color 21 128 61 0.18)
 		)
 		(uuid "5cf8a963-37d9-4cf5-8212-00500da0179e")
-		(property "Sheetname" "NTC_Inputs"
+		(property "Sheetname" "NTC_Thermistors"
 			(at 127 80.2509 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -221,7 +221,7 @@
 			)
 		)
 	)
-	(text "NTC thermistor channels\nBridge resistor + NTC\nRC input filter per channel\n(to be drawn)"
+	(text "Input channels\nSignal conditioning\nInput filter per channel\n(to be drawn)"
 		(exclude_from_sim no)
 		(at 129.54 85.09 0)
 		(effects
@@ -322,7 +322,7 @@
 			)
 		)
 	)
-	(text "AVDD analog rail (2.7 V to 3.6 V)\nIOVDD digital rail\nRegulator to be defined\n(to be drawn)"
+	(text "Analog rail\nDigital rail\nRegulator to be defined\n(to be drawn)"
 		(exclude_from_sim no)
 		(at 129.54 153.67 0)
 		(effects
@@ -423,7 +423,7 @@
 			)
 		)
 	)
-	(text "J?  NTC probe connectors\nJ?  host connector:\n      SPI, supply, GND\n(to be drawn)"
+	(text "J?  input connectors\nJ?  host connector:\n      bus, supply, GND\n(to be drawn)"
 		(exclude_from_sim no)
 		(at 29.21 85.09 0)
 		(effects
@@ -591,7 +591,7 @@
 		)
 		(uuid "779f403a-f3a8-42ea-be01-634a9609b238")
 	)
-	(text "Host MCU, through Connectors\nSPI master, supplies the board"
+	(text "Host MCU, through Connectors\nbus master, supplies the board"
 		(exclude_from_sim no)
 		(at 330.2 85.09 0)
 		(effects
@@ -633,7 +633,7 @@
 		)
 		(uuid "0a5fe36f-ab78-4bca-ab4c-3c2b09edd322")
 	)
-	(text "NTC probes"
+	(text "Inputs"
 		(exclude_from_sim no)
 		(at 109.855 92.71 0)
 		(effects
@@ -674,7 +674,7 @@
 		)
 		(uuid "b37b6d9f-763e-4bf6-bf2d-3051b27c91d1")
 	)
-	(text "N x NTC voltage"
+	(text "N x input signal"
 		(exclude_from_sim no)
 		(at 210.185 92.71 0)
 		(effects
@@ -687,7 +687,7 @@
 		)
 		(uuid "660a74bb-f907-4229-afef-033ea96362fe")
 	)
-	(text "AIN0 ... AIN15"
+	(text "IN0 ... INn"
 		(exclude_from_sim no)
 		(at 210.185 95.88 0)
 		(effects
@@ -741,7 +741,7 @@
 		)
 		(uuid "233137f1-7dc3-4ea8-a675-c0c7485c78af")
 	)
-	(text "SCLK, DIN, DOUT/RDY, CS"
+	(text "bus lines\nto be defined"
 		(exclude_from_sim no)
 		(at 310.515 102.23 0)
 		(effects
@@ -874,7 +874,7 @@
 		)
 		(uuid "04bd5939-7146-415a-bd8f-54abf01781ca")
 	)
-	(text "Analog signal (NTC)"
+	(text "Analog signal"
 		(exclude_from_sim no)
 		(at 40.64 211.455 0)
 		(effects
@@ -924,7 +924,7 @@
 		)
 		(uuid "6315cea5-3125-4c92-8338-93dde9594211")
 	)
-	(text "Digital interface (SPI)"
+	(text "Digital interface"
 		(exclude_from_sim no)
 		(at 40.64 221.615 0)
 		(effects
@@ -1003,7 +1003,7 @@
 		)
 		(uuid "3f2929ac-74e1-4994-87fe-24ac6ebf74c6")
 	)
-	(text "[4]  AD7124-8 ADC"
+	(text "[4]  AD7124-8 - ADC"
 		(exclude_from_sim no)
 		(at 127 226.695 0)
 		(effects
@@ -1017,7 +1017,7 @@
 		)
 		(uuid "d66a0143-b360-4754-9fc0-43f3b04d2aa5")
 	)
-	(text "[5]  NTC Inputs"
+	(text "[5]  NTC - Thermistors"
 		(exclude_from_sim no)
 		(at 127 231.775 0)
 		(effects

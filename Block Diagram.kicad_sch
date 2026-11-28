@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Block Diagram")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -34,7 +34,7 @@
 		)
 		(uuid "5ce41562-edb7-48c3-bec3-c51eda1ace85")
 	)
-	(text_box "SCHÉMA BLOC   ·   CHAÎNE DE MESURE NTC   ·   PRÉLIMINAIRE"
+	(text_box "SCHÉMA BLOC   ·   CHAÎNE PRINCIPALE   ·   PRÉLIMINAIRE"
 		(exclude_from_sim no)
 		(at 27.94 39.37 0)
 		(size 373.38 6.35)
@@ -59,7 +59,7 @@
 		)
 		(uuid "fee2aa74-f88d-4bef-9a4e-7f4d11553945")
 	)
-	(text "NTC PROBES"
+	(text "INPUTS"
 		(exclude_from_sim no)
 		(at 30 55 0)
 		(effects
@@ -73,7 +73,7 @@
 		)
 		(uuid "01ae33ea-8e75-4a2f-8c2e-509b372bf7a2")
 	)
-	(text_box "J?  probe connectors\nNTC 1 ... N"
+	(text_box "J?  input connectors\nchannels 1 ... N"
 		(exclude_from_sim no)
 		(at 30 58 0)
 		(size 46 24)
@@ -110,7 +110,7 @@
 		)
 		(uuid "fc6b4a60-1c87-4934-8844-9de9814b042d")
 	)
-	(text "NTC CHANNELS  (x N)"
+	(text "FRONT-END  (x N)"
 		(exclude_from_sim no)
 		(at 92 55 0)
 		(effects
@@ -124,7 +124,7 @@
 		)
 		(uuid "275261eb-1e51-4f66-a955-7c2c1e03300d")
 	)
-	(text_box "Bridge resistor + NTC\nvoltage divider"
+	(text_box "Signal conditioning\nto be defined"
 		(exclude_from_sim no)
 		(at 92 58 0)
 		(size 52 24)
@@ -198,7 +198,7 @@
 		)
 		(uuid "302402e5-1880-4846-8027-a6b1b424e160")
 	)
-	(text "AIN0 ... AIN15"
+	(text "IN0 ... INn"
 		(exclude_from_sim no)
 		(at 226 68.5 0)
 		(effects
@@ -211,7 +211,7 @@
 		)
 		(uuid "f2a95f11-823a-4fee-b7a0-ed6177d515b5")
 	)
-	(text "DATA ACQUISITION"
+	(text "MAIN FUNCTION"
 		(exclude_from_sim no)
 		(at 240 55 0)
 		(effects
@@ -225,7 +225,7 @@
 		)
 		(uuid "aeae0f48-cb66-454e-8e5d-d5c35651793a")
 	)
-	(text_box "IC1\nAD7124-8\n\n24 bit sigma-delta\n8 diff. / 15 pseudo-diff.\nPGA, internal reference\nexcitation currents"
+	(text_box "IC1\nMAIN IC\n\nfunction\nkey figures\nto be defined"
 		(exclude_from_sim no)
 		(at 240 58 0)
 		(size 52 56)
@@ -289,7 +289,7 @@
 		)
 		(uuid "2553b1cd-dc37-4e7c-822e-be3e771c81d0")
 	)
-	(text "SCLK, DIN,\nDOUT/RDY, CS"
+	(text "bus lines\nto be defined"
 		(exclude_from_sim no)
 		(at 305 74 0)
 		(effects
@@ -302,7 +302,7 @@
 		)
 		(uuid "8d085b4d-6d28-4853-bdd2-8c32a05d17d6")
 	)
-	(text_box "Host MCU\n\nSPI master\nsupply"
+	(text_box "Host MCU\n\nbus master\nsupply"
 		(exclude_from_sim no)
 		(at 318 58 0)
 		(size 44 30)
@@ -462,7 +462,7 @@
 		)
 		(uuid "884ec305-6094-4a4b-8b66-7898d0da4a75")
 	)
-	(text "AD7124-8 analog supply, 2.7 V to 3.6 V"
+	(text "IC1 analog supply, range to be defined"
 		(exclude_from_sim no)
 		(at 200 141.5 0)
 		(effects
@@ -500,7 +500,7 @@
 		)
 		(uuid "366e35a5-0196-44b2-b2a5-9d7a75c0a1c4")
 	)
-	(text_box "Schéma bloc préliminaire, dessiné avant le schéma. Le nombre de voies, la référence et l'alimentation sont à décider (README, DESIGN DECISIONS). Remplacer chaque valeur par celle de la netlist quand les feuilles seront dessinées."
+	(text_box "Schéma bloc préliminaire, dessiné avant le schéma. À redessiner à partir du vrai design : références, valeurs et gains tirés du schéma (README, DESIGN REVIEW)."
 		(exclude_from_sim no)
 		(at 30 182.88 0)
 		(size 120 14)
@@ -548,7 +548,7 @@
 		)
 		(uuid "92d97c01-6cd1-422a-87ca-6676cb87d8e5")
 	)
-	(text "Sensors:"
+	(text "Inputs:"
 		(exclude_from_sim no)
 		(at 320 190 0)
 		(effects
@@ -561,7 +561,7 @@
 		)
 		(uuid "d73b4a2b-ff0a-4350-b1fc-85a8653af462")
 	)
-	(text "NTC thermistors"
+	(text "to be defined"
 		(exclude_from_sim no)
 		(at 345 190 0)
 		(effects
@@ -600,7 +600,7 @@
 		)
 		(uuid "80b419b3-a1c6-4f0f-b5d2-c6f3b0b4001f")
 	)
-	(text "ADC:"
+	(text "Main IC:"
 		(exclude_from_sim no)
 		(at 320 202 0)
 		(effects
@@ -613,7 +613,7 @@
 		)
 		(uuid "f06890d9-4e76-4933-85fe-0477bff96b08")
 	)
-	(text "AD7124-8, 24 bit"
+	(text "to be defined"
 		(exclude_from_sim no)
 		(at 345 202 0)
 		(effects

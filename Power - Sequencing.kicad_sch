@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Power - Sequencing")
-		(date "2026-10-24")
+		(date "2026-11-28")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -111,7 +111,7 @@
 		)
 		(uuid "1b6959ed-9b8f-4ad4-8ff7-73076ef58482")
 	)
-	(text_box "Ordre de montée des rails (page 6), temps d'établissement et délai minimal avant la première conversion de l'AD7124-8. À remplir quand l'alimentation sera dessinée."
+	(text_box "Ordre de montée des rails (page 6), temps d'établissement et délai minimal avant la mise en service de IC1. À remplir quand l'alimentation est dessinée (simulations LTspice)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 7.5)
@@ -159,7 +159,7 @@
 		)
 		(uuid "4d0966bf-16bd-438b-bda2-cdc02865f132")
 	)
-	(text_box "• Rails d'abord, puis reset logiciel de l'AD7124-8 et configuration par SPI.\n• Vérifier les contraintes de séquencement AVDD / IOVDD de la datasheet."
+	(text_box "• Rails d'abord, puis reset et configuration de IC1 par l'hôte.\n• Vérifier les contraintes de séquencement de la fiche technique."
 		(exclude_from_sim no)
 		(at 270.51 60.84 0)
 		(size 102.87 7.5)
@@ -245,7 +245,7 @@
 		)
 		(uuid "178e59e0-63b2-4c81-8c78-2d9914b469f0")
 	)
-	(text "AD7124-8 datasheet"
+	(text "IC1 datasheet"
 		(exclude_from_sim no)
 		(at 265.43 254 0)
 		(effects
@@ -255,7 +255,7 @@
 				(color 0 0 0 1)
 			)
 			(justify left bottom)
-			(href "https://www.analog.com/en/products/ad7124-8.html")
+			(href "https://github.com/foukouda/OPEN_TEMP#specifications")
 		)
 		(uuid "aa3036a0-fc72-4320-9318-9958c3c2086e")
 	)

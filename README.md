@@ -1,5 +1,5 @@
 <p align="center" width="100%">
-  <img alt="Logo" width="33%" src="Logos/LOGO.png">
+  <img alt="Logo" width="33%" src="Logos/LOGO.svg">
 </p>
 
 <h1 align="center">OPEN_TEMP – AD7124-8</h1>

@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-sdx_2lwr/OPEN_TEMP.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-2r8hn8x5/OPEN_TEMP.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -27,9 +27,9 @@
 		(textvar
 			(name "RELEASE_BODY_UNRELEASED") "___________________________________\n\nAdded\n\n-   KiCad 10 project restarted from the kicad-kibot skill (house skeleton, KDT template)\n\n-   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes\n\n-   Doc sheets: block diagram, architecture, sequencing, revisions\n\n-   4x M3 mounting holes H1-H4 to GND\n\n-   JLCPCB 4-layer rules and stackup, self-contained lib/\n\n-   CI: KiBot, DRAFT variant\n\n-   Issue process: forms, labels, milestones, CONTRIBUTING\n\n___________________________________\n\nChanged\n\n___________________________________\n\nFixed\n\n___________________________________\n\nRemoved")
 		(textvar
-			(name "RELEASE_DATE") "28-Nov-2026")
+			(name "RELEASE_DATE") "29-Nov-2026")
 		(textvar
-			(name "RELEASE_DATE_NUM") "2026-11-28")
+			(name "RELEASE_DATE_NUM") "2026-11-29")
 		(textvar
 			(name "RELEASE_TITLE_UNRELEASED") "Version Unreleased")
 		(textvar

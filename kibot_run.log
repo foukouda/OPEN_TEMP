@@ -1,4 +1,4 @@
-DEBUG:KiBot 1.9.2 verbose level: 0 started on 2026-11-28 14:49:48.226937 (kibot - __main__.py:858)
+DEBUG:KiBot 1.9.2 verbose level: 0 started on 2026-11-29 13:41:41.910422 (kibot - __main__.py:858)
 DEBUG:Filtering warnings we always get on CI/CD (kibot - __main__.py:761)
 DEBUG:Command line options: {'--banner': None,
  '--board-file': None,
@@ -3333,7 +3333,7 @@ DEBUG:- PCB Material/s: FR4_7628 / FR4 (kibot.globals - globals.py:609)
 DEBUG:- Copper thickness: 35 / 15 (kibot.globals - globals.py:611)
 DEBUG:Configuring from default: aliases_for_3d_models -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: extra_os -> [] (kibot - optionable.py:381)
-DEBUG:Configuring from default: environment -> <kibot.globals.Environment object at 0x7d28e97b56a0> (kibot - optionable.py:381)
+DEBUG:Configuring from default: environment -> <kibot.globals.Environment object at 0x78f7322d56a0> (kibot - optionable.py:381)
 DEBUG:Configuring from default: field_tolerance -> ['tolerance', 'tol'] (kibot - optionable.py:617)
 DEBUG:Configuring from default: field_voltage -> ['voltage', 'v'] (kibot - optionable.py:617)
 DEBUG:Configuring from default: field_package -> ['package', 'pkg'] (kibot - optionable.py:617)
@@ -3387,7 +3387,7 @@ DEBUG:Adding groups: {'all_group': ['netlist', 'bom', '3d', 'fab', 'assembly', '
 DEBUG:Importing variants from the schematic (kibot - var_kicad.py:74)
 DEBUG:Mapping schematic `OPEN_TEMP.kicad_sch` to UUID `8f7323a2-cd6a-4eae-b718-676dffcb6ec2` found in `/github/workspace/OPEN_TEMP.kicad_pro` (kibot - kiplot.py:369)
 DEBUG:Loading sheet from /github/workspace/OPEN_TEMP.kicad_sch (kibot - v6_sch.py:3015)
-DEBUG:Current text variables: {'ASSEMBLY_NOTES': '', 'BOARD_NAME': 'AD7124-8', 'COMPANY': 'OPEN THRUST LAB', 'DESIGNER': 'SIEBERT DIMITRY', 'FABRICATION_NOTES': '', 'GIT_HASH_PCB': '81d4a5f', 'GIT_HASH_SCH': '81d4a5f', 'GIT_URL': 'https://github.com/foukouda/OPEN_TEMP', 'PROJECT_NAME': 'OPEN_TEMP', 'RELEASE_BODY_UNRELEASED': '', 'RELEASE_DATE': '28-Nov-2026', 'RELEASE_DATE_NUM': '2026-11-28', 'RELEASE_TITLE_UNRELEASED': 'Version Unreleased', 'REVISION': '+ (Unreleased)', 'SHEET_NAME_1': 'Cover Page', 'SHEET_NAME_10': 'Revision History', 'SHEET_NAME_11': '......................................', 'SHEET_NAME_12': '......................................', 'SHEET_NAME_13': '......................................', 'SHEET_NAME_14': '......................................', 'SHEET_NAME_15': '......................................', 'SHEET_NAME_16': '......................................', 'SHEET_NAME_17': '......................................', 'SHEET_NAME_18': '......................................', 'SHEET_NAME_19': '......................................', 'SHEET_NAME_2': 'Block Diagram', 'SHEET_NAME_20': '......................................', 'SHEET_NAME_21': '......................................', 'SHEET_NAME_22': '......................................', 'SHEET_NAME_23': '......................................', 'SHEET_NAME_24': '......................................', 'SHEET_NAME_25': '......................................', 'SHEET_NAME_26': '......................................', 'SHEET_NAME_27': '......................................', 'SHEET_NAME_28': '......................................', 'SHEET_NAME_29': '......................................', 'SHEET_NAME_3': 'Project Architecture', 'SHEET_NAME_30': '......................................', 'SHEET_NAME_31': '......................................', 'SHEET_NAME_32': '......................................', 'SHEET_NAME_33': '......................................', 'SHEET_NAME_34': '......................................', 'SHEET_NAME_35': '......................................', 'SHEET_NAME_36': '......................................', 'SHEET_NAME_37': '......................................', 'SHEET_NAME_38': '......................................', 'SHEET_NAME_39': '......................................', 'SHEET_NAME_4': 'AD7124-8_ADC', 'SHEET_NAME_40': '......................................', 'SHEET_NAME_5': 'NTC_Thermistors', 'SHEET_NAME_6': 'Power_Supply', 'SHEET_NAME_7': 'Connectors', 'SHEET_NAME_8': 'Holes, Fiducials', 'SHEET_NAME_9': 'Power - Sequencing', 'VARIANT': 'DRAFT'} (kibot.gs - gs.py:373)
+DEBUG:Current text variables: {'ASSEMBLY_NOTES': '', 'BOARD_NAME': 'AD7124-8', 'COMPANY': 'OPEN THRUST LAB', 'DESIGNER': 'SIEBERT DIMITRY', 'FABRICATION_NOTES': '', 'GIT_HASH_PCB': 'b0146c6', 'GIT_HASH_SCH': 'b0146c6', 'GIT_URL': 'https://github.com/foukouda/OPEN_TEMP', 'PROJECT_NAME': 'OPEN_TEMP', 'RELEASE_BODY_UNRELEASED': '___________________________________\n\nAdded\n\n-   KiCad 10 project restarted from the kicad-kibot skill (house skeleton, KDT template)\n\n-   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes\n\n-   Doc sheets: block diagram, architecture, sequencing, revisions\n\n-   4x M3 mounting holes H1-H4 to GND\n\n-   JLCPCB 4-layer rules and stackup, self-contained lib/\n\n-   CI: KiBot, DRAFT variant\n\n-   Issue process: forms, labels, milestones, CONTRIBUTING\n\n___________________________________\n\nChanged\n\n___________________________________\n\nFixed\n\n___________________________________\n\nRemoved', 'RELEASE_DATE': '28-Nov-2026', 'RELEASE_DATE_NUM': '2026-11-28', 'RELEASE_TITLE_UNRELEASED': 'Version Unreleased', 'REVISION': '+ (Unreleased)', 'SHEET_NAME_1': 'Cover Page', 'SHEET_NAME_10': 'Revision History', 'SHEET_NAME_11': '......................................', 'SHEET_NAME_12': '......................................', 'SHEET_NAME_13': '......................................', 'SHEET_NAME_14': '......................................', 'SHEET_NAME_15': '......................................', 'SHEET_NAME_16': '......................................', 'SHEET_NAME_17': '......................................', 'SHEET_NAME_18': '......................................', 'SHEET_NAME_19': '......................................', 'SHEET_NAME_2': 'Block Diagram', 'SHEET_NAME_20': '......................................', 'SHEET_NAME_21': '......................................', 'SHEET_NAME_22': '......................................', 'SHEET_NAME_23': '......................................', 'SHEET_NAME_24': '......................................', 'SHEET_NAME_25': '......................................', 'SHEET_NAME_26': '......................................', 'SHEET_NAME_27': '......................................', 'SHEET_NAME_28': '......................................', 'SHEET_NAME_29': '......................................', 'SHEET_NAME_3': 'Project Architecture', 'SHEET_NAME_30': '......................................', 'SHEET_NAME_31': '......................................', 'SHEET_NAME_32': '......................................', 'SHEET_NAME_33': '......................................', 'SHEET_NAME_34': '......................................', 'SHEET_NAME_35': '......................................', 'SHEET_NAME_36': '......................................', 'SHEET_NAME_37': '......................................', 'SHEET_NAME_38': '......................................', 'SHEET_NAME_39': '......................................', 'SHEET_NAME_4': 'AD7124-8_ADC', 'SHEET_NAME_40': '......................................', 'SHEET_NAME_5': 'NTC_Thermistors', 'SHEET_NAME_6': 'Power_Supply', 'SHEET_NAME_7': 'Connectors', 'SHEET_NAME_8': 'Holes, Fiducials', 'SHEET_NAME_9': 'Power - Sequencing', 'VARIANT': 'DRAFT'} (kibot.gs - gs.py:373)
 DEBUG:Replacing KiCad text variables: ${REVISION} -> + (Unreleased) (kibot.gs - gs.py:641)
 DEBUG:Replacing KiCad text variables: ${COMPANY} -> OPEN THRUST LAB (kibot.gs - gs.py:641)
 DEBUG:SCH title: `OPEN_TEMP - AD7124-8` (kibot - v6_sch.py:2570)
@@ -3457,11 +3457,11 @@ DEBUG:SCH title: `Holes - Fiducials` (kibot - v6_sch.py:2570)
 DEBUG:SCH date: `2026-11-28` (kibot - v6_sch.py:2571)
 DEBUG:SCH revision: `${REVISION}` (kibot - v6_sch.py:2572)
 DEBUG:SCH company: `${COMPANY}` (kibot - v6_sch.py:2573)
-DEBUG:- Loaded ?? (GND ) [id 137614669344656]  UUID aa43b39f-613d-41a5-8ecd-0ce58334bc6e original UUID aa43b39f-613d-41a5-8ecd-0ce58334bc6e (kibot - v6_sch.py:3167)
-DEBUG:- Loaded ?? (MountingHole_Pad ) [id 137614665592464]  UUID 231c9389-f60f-4661-aac0-dba07805ef18 original UUID 231c9389-f60f-4661-aac0-dba07805ef18 (kibot - v6_sch.py:3167)
-DEBUG:- Loaded ?? (MountingHole_Pad ) [id 137614665592784]  UUID 7152761a-3d6b-43a4-a878-8308b792264c original UUID 7152761a-3d6b-43a4-a878-8308b792264c (kibot - v6_sch.py:3167)
-DEBUG:- Loaded ?? (MountingHole_Pad ) [id 137614665593104]  UUID 8ad9df40-f10f-44ac-8b0b-db57240c24a7 original UUID 8ad9df40-f10f-44ac-8b0b-db57240c24a7 (kibot - v6_sch.py:3167)
-DEBUG:- Loaded ?? (MountingHole_Pad ) [id 137614665593424]  UUID 2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab original UUID 2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab (kibot - v6_sch.py:3167)
+DEBUG:- Loaded ?? (GND ) [id 133003094093712]  UUID aa43b39f-613d-41a5-8ecd-0ce58334bc6e original UUID aa43b39f-613d-41a5-8ecd-0ce58334bc6e (kibot - v6_sch.py:3167)
+DEBUG:- Loaded ?? (MountingHole_Pad ) [id 133003093765776]  UUID 231c9389-f60f-4661-aac0-dba07805ef18 original UUID 231c9389-f60f-4661-aac0-dba07805ef18 (kibot - v6_sch.py:3167)
+DEBUG:- Loaded ?? (MountingHole_Pad ) [id 133003093766096]  UUID 7152761a-3d6b-43a4-a878-8308b792264c original UUID 7152761a-3d6b-43a4-a878-8308b792264c (kibot - v6_sch.py:3167)
+DEBUG:- Loaded ?? (MountingHole_Pad ) [id 133003093766416]  UUID 8ad9df40-f10f-44ac-8b0b-db57240c24a7 original UUID 8ad9df40-f10f-44ac-8b0b-db57240c24a7 (kibot - v6_sch.py:3167)
+DEBUG:- Loaded ?? (MountingHole_Pad ) [id 133003093766736]  UUID 2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab original UUID 2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab (kibot - v6_sch.py:3167)
 DEBUG:Collected sheet instances (kibot - v6_sch.py:2949)
 DEBUG:- / -> 1 (kibot - v6_sch.py:2951)
 DEBUG:Collected symbol instances (kibot - v6_sch.py:2952)
@@ -3487,20 +3487,20 @@ DEBUG:  - /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1
 DEBUG:  - /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/8ad9df40-f10f-44ac-8b0b-db57240c24a7 -> ?? (MountingHole_Pad ) (kibot - v6_sch.py:2959)
 DEBUG:  - /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab -> ?? (MountingHole_Pad ) (kibot - v6_sch.py:2959)
 DEBUG:Assigning components to instances (kibot - v6_sch.py:3216)
-DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/aa43b39f-613d-41a5-8ecd-0ce58334bc6e -> #PWR02 -> 137614669344656 aa43b39f-613d-41a5-8ecd-0ce58334bc6e (kibot - v6_sch.py:3261)
-DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/231c9389-f60f-4661-aac0-dba07805ef18 -> H1 -> 137614665592464 231c9389-f60f-4661-aac0-dba07805ef18 (kibot - v6_sch.py:3261)
-DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/7152761a-3d6b-43a4-a878-8308b792264c -> H4 -> 137614665592784 7152761a-3d6b-43a4-a878-8308b792264c (kibot - v6_sch.py:3261)
-DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/8ad9df40-f10f-44ac-8b0b-db57240c24a7 -> H2 -> 137614665593104 8ad9df40-f10f-44ac-8b0b-db57240c24a7 (kibot - v6_sch.py:3261)
-DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab -> H3 -> 137614665593424 2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab (kibot - v6_sch.py:3261)
+DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/aa43b39f-613d-41a5-8ecd-0ce58334bc6e -> #PWR02 -> 133003094093712 aa43b39f-613d-41a5-8ecd-0ce58334bc6e (kibot - v6_sch.py:3261)
+DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/231c9389-f60f-4661-aac0-dba07805ef18 -> H1 -> 133003093765776 231c9389-f60f-4661-aac0-dba07805ef18 (kibot - v6_sch.py:3261)
+DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/7152761a-3d6b-43a4-a878-8308b792264c -> H4 -> 133003093766096 7152761a-3d6b-43a4-a878-8308b792264c (kibot - v6_sch.py:3261)
+DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/8ad9df40-f10f-44ac-8b0b-db57240c24a7 -> H2 -> 133003093766416 8ad9df40-f10f-44ac-8b0b-db57240c24a7 (kibot - v6_sch.py:3261)
+DEBUG:- /397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8/2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab -> H3 -> 133003093766736 2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab (kibot - v6_sch.py:3261)
 DEBUG:Schematic dependencies: ['/github/workspace/AD7124-8 - ADC.kicad_sch', '/github/workspace/Block Diagram.kicad_sch', '/github/workspace/Connectors.kicad_sch', '/github/workspace/Holes - Fiducials.kicad_sch', '/github/workspace/NTC - Thermistors.kicad_sch', '/github/workspace/OPEN_TEMP.kicad_sch', '/github/workspace/Power - Sequencing.kicad_sch', '/github/workspace/Power Supply - Analog Rails.kicad_sch', '/github/workspace/Project Architecture.kicad_sch', '/github/workspace/Revision History.kicad_sch'] (kibot - kiplot.py:382)
-DEBUG:Font Arial.ttf already installed (kibot - kiplot.py:1407)
-DEBUG:Font Times New Roman Italic.ttf already installed (kibot - kiplot.py:1407)
+DEBUG:Font Times New Roman Bold Italic.ttf already installed (kibot - kiplot.py:1407)
 DEBUG:Font Arial_Bold.ttf already installed (kibot - kiplot.py:1407)
+DEBUG:Font Arial_Bold_Italic.ttf already installed (kibot - kiplot.py:1407)
+DEBUG:Font Arial.ttf already installed (kibot - kiplot.py:1407)
+DEBUG:Font Times New Roman Bold.ttf already installed (kibot - kiplot.py:1407)
+DEBUG:Font Times New Roman Italic.ttf already installed (kibot - kiplot.py:1407)
 DEBUG:Font Times New Roman.ttf already installed (kibot - kiplot.py:1407)
 DEBUG:Font Arial_Italic.ttf already installed (kibot - kiplot.py:1407)
-DEBUG:Font Arial_Bold_Italic.ttf already installed (kibot - kiplot.py:1407)
-DEBUG:Font Times New Roman Bold.ttf already installed (kibot - kiplot.py:1407)
-DEBUG:Font Times New Roman Bold Italic.ttf already installed (kibot - kiplot.py:1407)
 DEBUG:Color Altium_Theme.json already installed (kibot - kiplot.py:1429)
 DEBUG:Starting outputs for board /github/workspace/OPEN_TEMP.kicad_pcb (kibot - kiplot.py:807)
 DEBUG:Outputs before groups expansion: ['draft_group'] (kibot - kiplot.py:826)
@@ -3551,7 +3551,7 @@ DEBUG:Skipping `draw_fancy_stackup` (kibot - kiplot.py:697)
 DEBUG:Skipping `erc` (kibot - kiplot.py:697)
 DEBUG:Skipping `drc` (kibot - kiplot.py:697)
 DEBUG:Preflight apply set_text_variables (kibot.pre_base - pre_base.py:161)
-DEBUG:- Current variables: {'ASSEMBLY_NOTES': '', 'BOARD_NAME': 'AD7124-8', 'COMPANY': 'OPEN THRUST LAB', 'DESIGNER': 'SIEBERT DIMITRY', 'FABRICATION_NOTES': '', 'GIT_HASH_PCB': '81d4a5f', 'GIT_HASH_SCH': '81d4a5f', 'GIT_URL': 'https://github.com/foukouda/OPEN_TEMP', 'PROJECT_NAME': 'OPEN_TEMP', 'RELEASE_BODY_UNRELEASED': '', 'RELEASE_DATE': '28-Nov-2026', 'RELEASE_DATE_NUM': '2026-11-28', 'RELEASE_TITLE_UNRELEASED': 'Version Unreleased', 'REVISION': '+ (Unreleased)', 'SHEET_NAME_1': 'Cover Page', 'SHEET_NAME_10': 'Revision History', 'SHEET_NAME_11': '......................................', 'SHEET_NAME_12': '......................................', 'SHEET_NAME_13': '......................................', 'SHEET_NAME_14': '......................................', 'SHEET_NAME_15': '......................................', 'SHEET_NAME_16': '......................................', 'SHEET_NAME_17': '......................................', 'SHEET_NAME_18': '......................................', 'SHEET_NAME_19': '......................................', 'SHEET_NAME_2': 'Block Diagram', 'SHEET_NAME_20': '......................................', 'SHEET_NAME_21': '......................................', 'SHEET_NAME_22': '......................................', 'SHEET_NAME_23': '......................................', 'SHEET_NAME_24': '......................................', 'SHEET_NAME_25': '......................................', 'SHEET_NAME_26': '......................................', 'SHEET_NAME_27': '......................................', 'SHEET_NAME_28': '......................................', 'SHEET_NAME_29': '......................................', 'SHEET_NAME_3': 'Project Architecture', 'SHEET_NAME_30': '......................................', 'SHEET_NAME_31': '......................................', 'SHEET_NAME_32': '......................................', 'SHEET_NAME_33': '......................................', 'SHEET_NAME_34': '......................................', 'SHEET_NAME_35': '......................................', 'SHEET_NAME_36': '......................................', 'SHEET_NAME_37': '......................................', 'SHEET_NAME_38': '......................................', 'SHEET_NAME_39': '......................................', 'SHEET_NAME_4': 'AD7124-8_ADC', 'SHEET_NAME_40': '......................................', 'SHEET_NAME_5': 'NTC_Thermistors', 'SHEET_NAME_6': 'Power_Supply', 'SHEET_NAME_7': 'Connectors', 'SHEET_NAME_8': 'Holes, Fiducials', 'SHEET_NAME_9': 'Power - Sequencing', 'VARIANT': 'DRAFT'} (kibot - pre_set_text_variables.py:141)
+DEBUG:- Current variables: {'ASSEMBLY_NOTES': '', 'BOARD_NAME': 'AD7124-8', 'COMPANY': 'OPEN THRUST LAB', 'DESIGNER': 'SIEBERT DIMITRY', 'FABRICATION_NOTES': '', 'GIT_HASH_PCB': 'b0146c6', 'GIT_HASH_SCH': 'b0146c6', 'GIT_URL': 'https://github.com/foukouda/OPEN_TEMP', 'PROJECT_NAME': 'OPEN_TEMP', 'RELEASE_BODY_UNRELEASED': '___________________________________\n\nAdded\n\n-   KiCad 10 project restarted from the kicad-kibot skill (house skeleton, KDT template)\n\n-   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes\n\n-   Doc sheets: block diagram, architecture, sequencing, revisions\n\n-   4x M3 mounting holes H1-H4 to GND\n\n-   JLCPCB 4-layer rules and stackup, self-contained lib/\n\n-   CI: KiBot, DRAFT variant\n\n-   Issue process: forms, labels, milestones, CONTRIBUTING\n\n___________________________________\n\nChanged\n\n___________________________________\n\nFixed\n\n___________________________________\n\nRemoved', 'RELEASE_DATE': '28-Nov-2026', 'RELEASE_DATE_NUM': '2026-11-28', 'RELEASE_TITLE_UNRELEASED': 'Version Unreleased', 'REVISION': '+ (Unreleased)', 'SHEET_NAME_1': 'Cover Page', 'SHEET_NAME_10': 'Revision History', 'SHEET_NAME_11': '......................................', 'SHEET_NAME_12': '......................................', 'SHEET_NAME_13': '......................................', 'SHEET_NAME_14': '......................................', 'SHEET_NAME_15': '......................................', 'SHEET_NAME_16': '......................................', 'SHEET_NAME_17': '......................................', 'SHEET_NAME_18': '......................................', 'SHEET_NAME_19': '......................................', 'SHEET_NAME_2': 'Block Diagram', 'SHEET_NAME_20': '......................................', 'SHEET_NAME_21': '......................................', 'SHEET_NAME_22': '......................................', 'SHEET_NAME_23': '......................................', 'SHEET_NAME_24': '......................................', 'SHEET_NAME_25': '......................................', 'SHEET_NAME_26': '......................................', 'SHEET_NAME_27': '......................................', 'SHEET_NAME_28': '......................................', 'SHEET_NAME_29': '......................................', 'SHEET_NAME_3': 'Project Architecture', 'SHEET_NAME_30': '......................................', 'SHEET_NAME_31': '......................................', 'SHEET_NAME_32': '......................................', 'SHEET_NAME_33': '......................................', 'SHEET_NAME_34': '......................................', 'SHEET_NAME_35': '......................................', 'SHEET_NAME_36': '......................................', 'SHEET_NAME_37': '......................................', 'SHEET_NAME_38': '......................................', 'SHEET_NAME_39': '......................................', 'SHEET_NAME_4': 'AD7124-8_ADC', 'SHEET_NAME_40': '......................................', 'SHEET_NAME_5': 'NTC_Thermistors', 'SHEET_NAME_6': 'Power_Supply', 'SHEET_NAME_7': 'Connectors', 'SHEET_NAME_8': 'Holes, Fiducials', 'SHEET_NAME_9': 'Power - Sequencing', 'VARIANT': 'DRAFT'} (kibot - pre_set_text_variables.py:141)
 DEBUG:  - REVISION -> + (Unreleased) (kibot - pre_set_text_variables.py:173)
 DEBUG:Starting tool check for Git (kibot - dep_downloader.py:867)
 DEBUG:- Checking binary tool Git (kibot - dep_downloader.py:773)
@@ -3577,7 +3577,7 @@ There is NO WARRANTY, to the extent permitted by law.` (kibot - dep_downloader.p
 DEBUG:- Found version (5, 2, 37, 0) (kibot - dep_downloader.py:695)
 DEBUG:- Returning `/usr/bin/bash` (kibot - dep_downloader.py:874)
 DEBUG:Executing: /usr/bin/bash -c '/usr/bin/git log -1 --format="%ad" --date="format:%d-%b-%Y"' (kibot - pre_set_text_variables.py:160)
-DEBUG:  - RELEASE_DATE -> 28-Nov-2026 (kibot - pre_set_text_variables.py:173)
+DEBUG:  - RELEASE_DATE -> 29-Nov-2026 (kibot - pre_set_text_variables.py:173)
 DEBUG:Starting tool check for Git (kibot - dep_downloader.py:867)
 DEBUG:- Checking binary tool Git (kibot - dep_downloader.py:773)
 DEBUG:- Looking for tool `git` at system level (kibot - dep_downloader.py:701)
@@ -3586,7 +3586,7 @@ DEBUG:- No particular version needed (kibot - dep_downloader.py:682)
 DEBUG:- Cached version (2, 47, 3, 0) (kibot - dep_downloader.py:688)
 DEBUG:- Returning `/usr/bin/git` (kibot - dep_downloader.py:874)
 DEBUG:Executing: /usr/bin/bash -c '/usr/bin/git log -1 --format="%ad" --date=short' (kibot - pre_set_text_variables.py:160)
-DEBUG:  - RELEASE_DATE_NUM -> 2026-11-28 (kibot - pre_set_text_variables.py:173)
+DEBUG:  - RELEASE_DATE_NUM -> 2026-11-29 (kibot - pre_set_text_variables.py:173)
 DEBUG:Starting tool check for Git (kibot - dep_downloader.py:867)
 DEBUG:- Checking binary tool Git (kibot - dep_downloader.py:773)
 DEBUG:- Looking for tool `git` at system level (kibot - dep_downloader.py:701)
@@ -3733,10 +3733,10 @@ DEBUG:  - SHEET_NAME_40 -> ...................................... (kibot - pre_s
 DEBUG:- Expanding %X patterns in variables (kibot - pre_set_text_variables.py:175)
 DEBUG:Expanding `+ (Unreleased)` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
 DEBUG:Expanded `+ (Unreleased)` (kibot - optionable.py:558)
-DEBUG:Expanding `28-Nov-2026` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
-DEBUG:Expanded `28-Nov-2026` (kibot - optionable.py:558)
-DEBUG:Expanding `2026-11-28` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
-DEBUG:Expanded `2026-11-28` (kibot - optionable.py:558)
+DEBUG:Expanding `29-Nov-2026` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
+DEBUG:Expanded `29-Nov-2026` (kibot - optionable.py:558)
+DEBUG:Expanding `2026-11-29` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
+DEBUG:Expanded `2026-11-29` (kibot - optionable.py:558)
 DEBUG:Expanding `b0146c6` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
 DEBUG:Expanded `b0146c6` (kibot - optionable.py:558)
 DEBUG:Expanding `b0146c6` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
@@ -3898,7 +3898,7 @@ DEBUG:Expanding `......................................` in SCH context for set_
 DEBUG:Expanded `......................................` (kibot - optionable.py:558)
 DEBUG:Expanding `......................................` in SCH context for set_text_variables (REVISION, RELEASE_DATE, RELEASE_DATE_NUM, GIT_HASH_SCH, GIT_HASH_PCB, GIT_URL, PROJECT_NAME, BOARD_NAME, COMPANY, DESIGNER, VARIANT, RELEASE_TITLE_UNRELEASED, RELEASE_BODY_UNRELEASED, FABRICATION_NOTES, ASSEMBLY_NOTES, SHEET_NAME_1, SHEET_NAME_2, SHEET_NAME_3, SHEET_NAME_4, SHEET_NAME_5, SHEET_NAME_6, SHEET_NAME_7, SHEET_NAME_8, SHEET_NAME_9, SHEET_NAME_10, SHEET_NAME_11, SHEET_NAME_12, SHEET_NAME_13, SHEET_NAME_14, SHEET_NAME_15, SHEET_NAME_16, SHEET_NAME_17, SHEET_NAME_18, SHEET_NAME_19, SHEET_NAME_20, SHEET_NAME_21, SHEET_NAME_22, SHEET_NAME_23, SHEET_NAME_24, SHEET_NAME_25, SHEET_NAME_26, SHEET_NAME_27, SHEET_NAME_28, SHEET_NAME_29, SHEET_NAME_30, SHEET_NAME_31, SHEET_NAME_32, SHEET_NAME_33, SHEET_NAME_34, SHEET_NAME_35, SHEET_NAME_36, SHEET_NAME_37, SHEET_NAME_38, SHEET_NAME_39 and SHEET_NAME_40) parent: None (kibot - optionable.py:512)
 DEBUG:Expanded `......................................` (kibot - optionable.py:558)
-DEBUG:- New list of variables: {'ASSEMBLY_NOTES': '', 'BOARD_NAME': 'AD7124-8', 'COMPANY': 'OPEN THRUST LAB', 'DESIGNER': 'SIEBERT DIMITRY', 'FABRICATION_NOTES': '', 'GIT_HASH_PCB': 'b0146c6', 'GIT_HASH_SCH': 'b0146c6', 'GIT_URL': 'https://github.com/foukouda/OPEN_TEMP', 'PROJECT_NAME': 'OPEN_TEMP', 'RELEASE_BODY_UNRELEASED': '___________________________________\n\nAdded\n\n-   KiCad 10 project restarted from the kicad-kibot skill (house skeleton, KDT template)\n\n-   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes\n\n-   Doc sheets: block diagram, architecture, sequencing, revisions\n\n-   4x M3 mounting holes H1-H4 to GND\n\n-   JLCPCB 4-layer rules and stackup, self-contained lib/\n\n-   CI: KiBot, DRAFT variant\n\n-   Issue process: forms, labels, milestones, CONTRIBUTING\n\n___________________________________\n\nChanged\n\n___________________________________\n\nFixed\n\n___________________________________\n\nRemoved', 'RELEASE_DATE': '28-Nov-2026', 'RELEASE_DATE_NUM': '2026-11-28', 'RELEASE_TITLE_UNRELEASED': 'Version Unreleased', 'REVISION': '+ (Unreleased)', 'SHEET_NAME_1': 'Cover Page', 'SHEET_NAME_10': 'Revision History', 'SHEET_NAME_11': '......................................', 'SHEET_NAME_12': '......................................', 'SHEET_NAME_13': '......................................', 'SHEET_NAME_14': '......................................', 'SHEET_NAME_15': '......................................', 'SHEET_NAME_16': '......................................', 'SHEET_NAME_17': '......................................', 'SHEET_NAME_18': '......................................', 'SHEET_NAME_19': '......................................', 'SHEET_NAME_2': 'Block Diagram', 'SHEET_NAME_20': '......................................', 'SHEET_NAME_21': '......................................', 'SHEET_NAME_22': '......................................', 'SHEET_NAME_23': '......................................', 'SHEET_NAME_24': '......................................', 'SHEET_NAME_25': '......................................', 'SHEET_NAME_26': '......................................', 'SHEET_NAME_27': '......................................', 'SHEET_NAME_28': '......................................', 'SHEET_NAME_29': '......................................', 'SHEET_NAME_3': 'Project Architecture', 'SHEET_NAME_30': '......................................', 'SHEET_NAME_31': '......................................', 'SHEET_NAME_32': '......................................', 'SHEET_NAME_33': '......................................', 'SHEET_NAME_34': '......................................', 'SHEET_NAME_35': '......................................', 'SHEET_NAME_36': '......................................', 'SHEET_NAME_37': '......................................', 'SHEET_NAME_38': '......................................', 'SHEET_NAME_39': '......................................', 'SHEET_NAME_4': 'AD7124-8_ADC', 'SHEET_NAME_40': '......................................', 'SHEET_NAME_5': 'NTC_Thermistors', 'SHEET_NAME_6': 'Power_Supply', 'SHEET_NAME_7': 'Connectors', 'SHEET_NAME_8': 'Holes, Fiducials', 'SHEET_NAME_9': 'Power - Sequencing', 'VARIANT': 'DRAFT'} (kibot - pre_set_text_variables.py:184)
+DEBUG:- New list of variables: {'ASSEMBLY_NOTES': '', 'BOARD_NAME': 'AD7124-8', 'COMPANY': 'OPEN THRUST LAB', 'DESIGNER': 'SIEBERT DIMITRY', 'FABRICATION_NOTES': '', 'GIT_HASH_PCB': 'b0146c6', 'GIT_HASH_SCH': 'b0146c6', 'GIT_URL': 'https://github.com/foukouda/OPEN_TEMP', 'PROJECT_NAME': 'OPEN_TEMP', 'RELEASE_BODY_UNRELEASED': '___________________________________\n\nAdded\n\n-   KiCad 10 project restarted from the kicad-kibot skill (house skeleton, KDT template)\n\n-   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes\n\n-   Doc sheets: block diagram, architecture, sequencing, revisions\n\n-   4x M3 mounting holes H1-H4 to GND\n\n-   JLCPCB 4-layer rules and stackup, self-contained lib/\n\n-   CI: KiBot, DRAFT variant\n\n-   Issue process: forms, labels, milestones, CONTRIBUTING\n\n___________________________________\n\nChanged\n\n___________________________________\n\nFixed\n\n___________________________________\n\nRemoved', 'RELEASE_DATE': '29-Nov-2026', 'RELEASE_DATE_NUM': '2026-11-29', 'RELEASE_TITLE_UNRELEASED': 'Version Unreleased', 'REVISION': '+ (Unreleased)', 'SHEET_NAME_1': 'Cover Page', 'SHEET_NAME_10': 'Revision History', 'SHEET_NAME_11': '......................................', 'SHEET_NAME_12': '......................................', 'SHEET_NAME_13': '......................................', 'SHEET_NAME_14': '......................................', 'SHEET_NAME_15': '......................................', 'SHEET_NAME_16': '......................................', 'SHEET_NAME_17': '......................................', 'SHEET_NAME_18': '......................................', 'SHEET_NAME_19': '......................................', 'SHEET_NAME_2': 'Block Diagram', 'SHEET_NAME_20': '......................................', 'SHEET_NAME_21': '......................................', 'SHEET_NAME_22': '......................................', 'SHEET_NAME_23': '......................................', 'SHEET_NAME_24': '......................................', 'SHEET_NAME_25': '......................................', 'SHEET_NAME_26': '......................................', 'SHEET_NAME_27': '......................................', 'SHEET_NAME_28': '......................................', 'SHEET_NAME_29': '......................................', 'SHEET_NAME_3': 'Project Architecture', 'SHEET_NAME_30': '......................................', 'SHEET_NAME_31': '......................................', 'SHEET_NAME_32': '......................................', 'SHEET_NAME_33': '......................................', 'SHEET_NAME_34': '......................................', 'SHEET_NAME_35': '......................................', 'SHEET_NAME_36': '......................................', 'SHEET_NAME_37': '......................................', 'SHEET_NAME_38': '......................................', 'SHEET_NAME_39': '......................................', 'SHEET_NAME_4': 'AD7124-8_ADC', 'SHEET_NAME_40': '......................................', 'SHEET_NAME_5': 'NTC_Thermistors', 'SHEET_NAME_6': 'Power_Supply', 'SHEET_NAME_7': 'Connectors', 'SHEET_NAME_8': 'Holes, Fiducials', 'SHEET_NAME_9': 'Power - Sequencing', 'VARIANT': 'DRAFT'} (kibot - pre_set_text_variables.py:184)
 DEBUG:Forcing PCB text variables reset (kibot - pre_set_text_variables.py:195)
 DEBUG:Preflight apply update_xml (kibot.pre_base - pre_base.py:161)
 DEBUG:Preflight run update_xml (kibot.pre_base - pre_base.py:165)
@@ -4003,12 +4003,12 @@ DEBUG:Using global `variant`=`DRAFT` (kibot - optionable.py:59)
 DEBUG:Configuring from default: pre_transform -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: exclude_filter -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: dnf_filter -> _null (kibot - optionable.py:381)
-DEBUG:Configuring from default: options -> <kibot.out_netlist.NetlistOptions object at 0x7d28e97b78c0> (kibot - optionable.py:381)
+DEBUG:Configuring from default: options -> <kibot.out_netlist.NetlistOptions object at 0x78f7322d78c0> (kibot - optionable.py:381)
 - 'Schematic netlist in KiCad format' (netlist) [netlist]
-DEBUG:Expanding `/github/workspace/././` in PCB context for <kibot.out_netlist.NetlistOptions object at 0x7d28e97b78c0> parent: 'Schematic netlist in KiCad format' (netlist) [netlist] (kibot - optionable.py:512)
+DEBUG:Expanding `/github/workspace/././` in PCB context for <kibot.out_netlist.NetlistOptions object at 0x78f7322d78c0> parent: 'Schematic netlist in KiCad format' (netlist) [netlist] (kibot - optionable.py:512)
 DEBUG:Expanded `/github/workspace/././` (kibot - optionable.py:558)
 DEBUG:Output destination: /github/workspace (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-%i%I%v.%x` in PCB context for <kibot.out_netlist.NetlistOptions object at 0x7d28e97b78c0> parent: 'Schematic netlist in KiCad format' (netlist) [netlist] (kibot - optionable.py:512)
+DEBUG:Expanding `%f-%i%I%v.%x` in PCB context for <kibot.out_netlist.NetlistOptions object at 0x78f7322d78c0> parent: 'Schematic netlist in KiCad format' (netlist) [netlist] (kibot - optionable.py:512)
 DEBUG:Replacing KiCad text variables: ${REVISION} -> + (Unreleased) (kibot.gs - gs.py:641)
 DEBUG:Replacing KiCad text variables: ${COMPANY} -> OPEN THRUST LAB (kibot.gs - gs.py:641)
 DEBUG:PCB title: `OPEN_TEMP - AD7124-8` (kibot.gs - gs.py:684)
@@ -4083,23 +4083,23 @@ DEBUG:Filters reset (kibot - fil_base.py:197)
 DEBUG:Applying filter `_kibom_dnf_Config` to fitted (kibot - fil_base.py:217)
 DEBUG:Applying filter `_kibom_dnc_Config` to fixed (kibot - fil_base.py:227)
 DEBUG:Applying KiBoM style variants `DRAFT` (kibot - var_kibom.py:91)
-DEBUG:Copying project `/github/workspace/OPEN_TEMP.kicad_pro` to `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/OPEN_TEMP.kicad_pro` (kibot.gs - gs.py:752)
-DEBUG:Copying /github/workspace/Templates/KDT_Template_PCB_GIT_A4.kicad_wks -> /tmp/tmp-kibot-net_sch_print-sdx_2lwr/pcbnew.kicad_wks (kibot - config.py:681)
+DEBUG:Copying project `/github/workspace/OPEN_TEMP.kicad_pro` to `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/OPEN_TEMP.kicad_pro` (kibot.gs - gs.py:752)
+DEBUG:Copying /github/workspace/Templates/KDT_Template_PCB_GIT_A4.kicad_wks -> /tmp/tmp-kibot-net_sch_print-2r8hn8x5/pcbnew.kicad_wks (kibot - config.py:681)
 DEBUG:Replacing page layout Templates/KDT_Template_PCB_GIT_A4.kicad_wks -> pcbnew.kicad_wks (kibot - config.py:684)
-DEBUG:Copying /github/workspace/Templates/KDT_Template_GIT.kicad_wks -> /tmp/tmp-kibot-net_sch_print-sdx_2lwr/schematic.kicad_wks (kibot - config.py:681)
+DEBUG:Copying /github/workspace/Templates/KDT_Template_GIT.kicad_wks -> /tmp/tmp-kibot-net_sch_print-2r8hn8x5/schematic.kicad_wks (kibot - config.py:681)
 DEBUG:Replacing page layout Templates/KDT_Template_GIT.kicad_wks -> schematic.kicad_wks (kibot - config.py:684)
-DEBUG:Saving modified project to /tmp/tmp-kibot-net_sch_print-sdx_2lwr/OPEN_TEMP.kicad_pro (kibot - config.py:700)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/OPEN_TEMP.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/Power - Sequencing.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/Revision History.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/Block Diagram.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/Project Architecture.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/AD7124-8 - ADC.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/NTC - Thermistors.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/Power Supply - Analog Rails.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/Connectors.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-sdx_2lwr/Holes - Fiducials.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:- Executing: kicad-cli sch export netlist --format kicadsexpr --output /github/workspace/OPEN_TEMP-netlist.net /tmp/tmp-kibot-net_sch_print-sdx_2lwr/OPEN_TEMP.kicad_sch (kibot - kiplot.py:164)
+DEBUG:Saving modified project to /tmp/tmp-kibot-net_sch_print-2r8hn8x5/OPEN_TEMP.kicad_pro (kibot - config.py:700)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/OPEN_TEMP.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/Power - Sequencing.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/Revision History.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/Block Diagram.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/Project Architecture.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/AD7124-8 - ADC.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/NTC - Thermistors.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/Power Supply - Analog Rails.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/Connectors.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-net_sch_print-2r8hn8x5/Holes - Fiducials.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:- Executing: kicad-cli sch export netlist --format kicadsexpr --output /github/workspace/OPEN_TEMP-netlist.net /tmp/tmp-kibot-net_sch_print-2r8hn8x5/OPEN_TEMP.kicad_sch (kibot - kiplot.py:164)
 DEBUG:Using global `output`=`%f-%i%I%v.%x` (kibot - optionable.py:59)
 DEBUG:Using global `variant`=`DRAFT` (kibot - optionable.py:59)
 DEBUG:Configuring from default: cost_extra_columns -> [] (kibot - optionable.py:381)
@@ -4109,7 +4109,7 @@ DEBUG:Configuring from default: lcsc_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: logo ->  (kibot - optionable.py:381)
 DEBUG:Configuring from default: extra_info -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: row_colors -> [] (kibot - optionable.py:381)
-DEBUG:Configuring from default: html -> <kibot.out_bom.BoMHTML object at 0x7d28e97b7cb0> (kibot - optionable.py:381)
+DEBUG:Configuring from default: html -> <kibot.out_bom.BoMHTML object at 0x78f7322d7cb0> (kibot - optionable.py:381)
 DEBUG:Configuring from default: digikey_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: mouser_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: lcsc_link -> [] (kibot - optionable.py:381)
@@ -4119,14 +4119,14 @@ DEBUG:Configuring from default: row_colors -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: kicost_api_enable -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: kicost_api_disable -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: specs_columns -> [] (kibot - optionable.py:381)
-DEBUG:Configuring from default: xlsx -> <kibot.out_bom.BoMXLSX object at 0x7d28e97b7b60> (kibot - optionable.py:381)
-DEBUG:Configuring from default: hrtxt -> <kibot.out_bom.BoMTXT object at 0x7d28e97b7e00> (kibot - optionable.py:381)
+DEBUG:Configuring from default: xlsx -> <kibot.out_bom.BoMXLSX object at 0x78f7322d7b60> (kibot - optionable.py:381)
+DEBUG:Configuring from default: hrtxt -> <kibot.out_bom.BoMTXT object at 0x78f7322d7e00> (kibot - optionable.py:381)
 DEBUG:Configuring from default: digikey_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: mouser_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: lcsc_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: logo ->  (kibot - optionable.py:381)
 DEBUG:Configuring from default: extra_info -> [] (kibot - optionable.py:381)
-DEBUG:Configuring from default: json -> <kibot.out_bom.BoMLinkableSimple object at 0x7d28e95c8050> (kibot - optionable.py:381)
+DEBUG:Configuring from default: json -> <kibot.out_bom.BoMLinkableSimple object at 0x78f732440050> (kibot - optionable.py:381)
 DEBUG:Configuring from default: pre_transform -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: exclude_filter -> ['_mechanical'] (kibot - optionable.py:381)
 DEBUG:Configuring from default: dnf_filter -> ['_kibom_dnf_CONFIG_FIELD'] (kibot - optionable.py:381)
@@ -4158,10 +4158,10 @@ DEBUG:Filtered warning: (W062) Invalid column name `Supplier Part Number`. Valid
 DEBUG:Valid columns: ['Row', 'Description', 'Part', 'Part Lib', 'References', 'Value', 'Footprint', 'Footprint Lib', 'Quantity Per PCB', 'Build Quantity', 'Status', 'Datasheet', 'Sheetpath', 'Source BoM', 'Reference'] (15) (kibot - out_bom.py:734)
 DEBUG:Configuring from default: groups -> [] (kibot - optionable.py:381)
 - 'Bill of Materials in CSV format' (csv_bom) [bom]
-DEBUG:Expanding `/github/workspace/./Manufacturing/Assembly` in SCH context for <kibot.out_bom.BoMOptions object at 0x7d28e97b7230> parent: 'Bill of Materials in CSV format' (csv_bom) [bom] (kibot - optionable.py:512)
+DEBUG:Expanding `/github/workspace/./Manufacturing/Assembly` in SCH context for <kibot.out_bom.BoMOptions object at 0x78f7322d7230> parent: 'Bill of Materials in CSV format' (csv_bom) [bom] (kibot - optionable.py:512)
 DEBUG:Expanded `/github/workspace/./Manufacturing/Assembly` (kibot - optionable.py:558)
 DEBUG:Output destination: /github/workspace/Manufacturing/Assembly (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-%i%I%v.%x` in SCH context for <kibot.out_bom.BoMOptions object at 0x7d28e97b7230> parent: 'Bill of Materials in CSV format' (csv_bom) [bom] (kibot - optionable.py:512)
+DEBUG:Expanding `%f-%i%I%v.%x` in SCH context for <kibot.out_bom.BoMOptions object at 0x78f7322d7230> parent: 'Bill of Materials in CSV format' (csv_bom) [bom] (kibot - optionable.py:512)
 DEBUG:Expanded `OPEN_TEMP-bom.csv` (kibot - optionable.py:558)
 DEBUG:Before collapse: (kibot - v5_sch.py:1730)
 DEBUG:After collapse: (kibot - v5_sch.py:1772)
@@ -4256,15 +4256,15 @@ DEBUG:Configuring from default: row_colors -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: kicost_api_enable -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: kicost_api_disable -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: specs_columns -> [] (kibot - optionable.py:381)
-DEBUG:Configuring from default: xlsx -> <kibot.out_bom.BoMXLSX object at 0x7d28e95b6c10> (kibot - optionable.py:381)
-DEBUG:Configuring from default: csv -> <kibot.out_bom.BoMCSV object at 0x7d28e95b6d50> (kibot - optionable.py:381)
-DEBUG:Configuring from default: hrtxt -> <kibot.out_bom.BoMTXT object at 0x7d28e95b6e90> (kibot - optionable.py:381)
+DEBUG:Configuring from default: xlsx -> <kibot.out_bom.BoMXLSX object at 0x78f732476c10> (kibot - optionable.py:381)
+DEBUG:Configuring from default: csv -> <kibot.out_bom.BoMCSV object at 0x78f732476d50> (kibot - optionable.py:381)
+DEBUG:Configuring from default: hrtxt -> <kibot.out_bom.BoMTXT object at 0x78f732476e90> (kibot - optionable.py:381)
 DEBUG:Configuring from default: digikey_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: mouser_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: lcsc_link -> [] (kibot - optionable.py:381)
 DEBUG:Configuring from default: logo ->  (kibot - optionable.py:381)
 DEBUG:Configuring from default: extra_info -> [] (kibot - optionable.py:381)
-DEBUG:Configuring from default: json -> <kibot.out_bom.BoMLinkableSimple object at 0x7d28e95b6fd0> (kibot - optionable.py:381)
+DEBUG:Configuring from default: json -> <kibot.out_bom.BoMLinkableSimple object at 0x78f732476fd0> (kibot - optionable.py:381)
 DEBUG:Configuring from default: pre_transform -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: exclude_filter -> ['_mechanical'] (kibot - optionable.py:381)
 DEBUG:Configuring from default: dnf_filter -> ['_kibom_dnf_CONFIG_FIELD'] (kibot - optionable.py:381)
@@ -4277,7 +4277,7 @@ DEBUG:Configuring from default: no_distributors -> [] (kibot - optionable.py:381
 DEBUG:Configuring from default: sort_field -> ['Reference'] (kibot - optionable.py:381)
 DEBUG:Configuring from default: footprint_populate_values -> ['no', 'yes'] (kibot - optionable.py:381)
 DEBUG:Configuring from default: footprint_type_values -> ['SMD', 'THT', 'VIRTUAL'] (kibot - optionable.py:381)
-DEBUG:Expanding `Bill of Materials` in SCH context for <kibot.out_bom.BoMOptions object at 0x7d28e95b6990> parent: 'Bill of Materials in HTML format' (html_bom) [bom] (kibot - optionable.py:512)
+DEBUG:Expanding `Bill of Materials` in SCH context for <kibot.out_bom.BoMOptions object at 0x78f732476990> parent: 'Bill of Materials in HTML format' (html_bom) [bom] (kibot - optionable.py:512)
 DEBUG:Expanded `Bill of Materials` (kibot - optionable.py:558)
 DEBUG:Valid columns: ['Row', 'Description', 'Part', 'Part Lib', 'References', 'Value', 'Footprint', 'Footprint Lib', 'Quantity Per PCB', 'Build Quantity', 'Status', 'Datasheet', 'Sheetpath', 'Source BoM', 'Reference'] (15) (kibot - out_bom.py:734)
 DEBUG:Filtered warning: (W062) Invalid column name `Manufacturer_Name`. Valid columns are ['Row', 'Description', 'Part', 'Part Lib', 'References', 'Value', 'Footprint', 'Footprint Lib', 'Quantity Per PCB', 'Build Quantity', 'Status', 'Datasheet', 'Sheetpath', 'Source BoM', 'Reference', '${DNP}', '${EXCLUDE_FROM_BOARD}', '${EXCLUDE_FROM_SIM}', 'footprint full', 'Footprint X', 'Footprint Y', 'Footprint Rot', 'Footprint Side', 'Footprint Type', 'Footprint Type NV', 'Footprint Populate', 'Footprint X-Size', 'Footprint Y-Size', '${ITEM_NUMBER}', 'Net Name', 'Net Label', 'Net Class', '${QUANTITY}']. (kibot - log.py:132)
@@ -4286,10 +4286,10 @@ DEBUG:Filtered warning: (W062) Invalid column name `Supplier Part Number`. Valid
 DEBUG:Valid columns: ['Row', 'Description', 'Part', 'Part Lib', 'References', 'Value', 'Footprint', 'Footprint Lib', 'Quantity Per PCB', 'Build Quantity', 'Status', 'Datasheet', 'Sheetpath', 'Source BoM', 'Reference'] (15) (kibot - out_bom.py:734)
 DEBUG:Configuring from default: groups -> [] (kibot - optionable.py:381)
 - 'Bill of Materials in HTML format' (html_bom) [bom]
-DEBUG:Expanding `/github/workspace/./Manufacturing/Assembly` in SCH context for <kibot.out_bom.BoMOptions object at 0x7d28e95b6990> parent: 'Bill of Materials in HTML format' (html_bom) [bom] (kibot - optionable.py:512)
+DEBUG:Expanding `/github/workspace/./Manufacturing/Assembly` in SCH context for <kibot.out_bom.BoMOptions object at 0x78f732476990> parent: 'Bill of Materials in HTML format' (html_bom) [bom] (kibot - optionable.py:512)
 DEBUG:Expanded `/github/workspace/./Manufacturing/Assembly` (kibot - optionable.py:558)
 DEBUG:Output destination: /github/workspace/Manufacturing/Assembly (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-%i%I%v.%x` in SCH context for <kibot.out_bom.BoMOptions object at 0x7d28e95b6990> parent: 'Bill of Materials in HTML format' (html_bom) [bom] (kibot - optionable.py:512)
+DEBUG:Expanding `%f-%i%I%v.%x` in SCH context for <kibot.out_bom.BoMOptions object at 0x78f732476990> parent: 'Bill of Materials in HTML format' (html_bom) [bom] (kibot - optionable.py:512)
 DEBUG:Expanded `OPEN_TEMP-bom.html` (kibot - optionable.py:558)
 DEBUG:Before collapse: (kibot - v5_sch.py:1730)
 DEBUG:After collapse: (kibot - v5_sch.py:1772)
@@ -4343,10 +4343,10 @@ DEBUG:Configuring from default: exclude_filter -> _null (kibot - optionable.py:3
 DEBUG:Configuring from default: dnf_filter -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: groups -> [] (kibot - optionable.py:381)
 - 'Schematic in PDF format' (pdf_schematic) [pdf_sch_print]
-DEBUG:Expanding `/github/workspace/./Schematic` in SCH context for <kibot.out_pdf_sch_print.PDF_SCH_PrintOptions object at 0x7d28e97a16a0> parent: 'Schematic in PDF format' (pdf_schematic) [pdf_sch_print] (kibot - optionable.py:512)
+DEBUG:Expanding `/github/workspace/./Schematic` in SCH context for <kibot.out_pdf_sch_print.PDF_SCH_PrintOptions object at 0x78f7325b16a0> parent: 'Schematic in PDF format' (pdf_schematic) [pdf_sch_print] (kibot - optionable.py:512)
 DEBUG:Expanded `/github/workspace/./Schematic` (kibot - optionable.py:558)
 DEBUG:Output destination: /github/workspace/Schematic (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-%i%I%v.%x` in SCH context for <kibot.out_pdf_sch_print.PDF_SCH_PrintOptions object at 0x7d28e97a16a0> parent: 'Schematic in PDF format' (pdf_schematic) [pdf_sch_print] (kibot - optionable.py:512)
+DEBUG:Expanding `%f-%i%I%v.%x` in SCH context for <kibot.out_pdf_sch_print.PDF_SCH_PrintOptions object at 0x78f7325b16a0> parent: 'Schematic in PDF format' (pdf_schematic) [pdf_sch_print] (kibot - optionable.py:512)
 DEBUG:Expanded `OPEN_TEMP-schematic.pdf` (kibot - optionable.py:558)
 DEBUG:Filters reset (kibot - fil_base.py:197)
 DEBUG:Applying filter `_kibom_dnf_Config` to fitted (kibot - fil_base.py:217)
@@ -4362,187 +4362,12 @@ DEBUG:Configuring from default: pre_transform -> _null (kibot - optionable.py:38
 DEBUG:Configuring from default: exclude_filter -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: dnf_filter -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: groups -> [] (kibot - optionable.py:381)
-DEBUG:Expanding `/github/workspace/./Images` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95c8440> parent: 'Bottom (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_bottom) [render_3d] (kibot - optionable.py:512)
+DEBUG:Expanding `/github/workspace/./Images` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x78f732440440> parent: 'Bottom (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_bottom) [render_3d] (kibot - optionable.py:512)
 DEBUG:Expanded `/github/workspace/./Images` (kibot - optionable.py:558)
 DEBUG:Output destination: /github/workspace/Images (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-angled_bottom%I%v.%x` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95c8440> parent: 'Bottom (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_bottom) [render_3d] (kibot - optionable.py:512)
+DEBUG:Expanding `%f-angled_bottom%I%v.%x` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x78f732440440> parent: 'Bottom (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_bottom) [render_3d] (kibot - optionable.py:512)
 DEBUG:Expanded `OPEN_TEMP-angled_bottom.png` (kibot - optionable.py:558)
 DEBUG:- Related image: /github/workspace/Images/OPEN_TEMP-angled_bottom.png (kibot - out_base.py:1398)
-DEBUG:- Not yet generated, tying to generate it (kibot - out_base.py:1403)
-  - 'Bottom (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_bottom) [render_3d]
-DEBUG:Expanding `/github/workspace/./Images` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95c8440> parent: 'Bottom (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_bottom) [render_3d] (kibot - optionable.py:512)
-DEBUG:Expanded `/github/workspace/./Images` (kibot - optionable.py:558)
-DEBUG:Output destination: /github/workspace/Images (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-angled_bottom%I%v.%x` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95c8440> parent: 'Bottom (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_bottom) [render_3d] (kibot - optionable.py:512)
-DEBUG:Expanded `OPEN_TEMP-angled_bottom.png` (kibot - optionable.py:558)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:H1 (MountingHole_Pad): 1 {'Reference': 'H1', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:H4 (MountingHole_Pad): 1 {'Reference': 'H4', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:H2 (MountingHole_Pad): 1 {'Reference': 'H2', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:H3 (MountingHole_Pad): 1 {'Reference': 'H3', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:H1 (MountingHole_Pad): 1 {'Reference': 'H1', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:H4 (MountingHole_Pad): 1 {'Reference': 'H4', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:H2 (MountingHole_Pad): 1 {'Reference': 'H2', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:H3 (MountingHole_Pad): 1 {'Reference': 'H3', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:Filters reset (kibot - fil_base.py:197)
-DEBUG:Applying filter `_kibom_dnf_Config` to fitted (kibot - fil_base.py:217)
-DEBUG:Applying filter `_kibom_dnc_Config` to fixed (kibot - fil_base.py:227)
-DEBUG:Applying KiBoM style variants `DRAFT` (kibot - var_kibom.py:91)
-DEBUG:Filtered warning: (W143) This output depends on KiCad version, use `blender_export` instead (kibot - log.py:132)
-DEBUG:Starting tool check for ImageMagick (kibot - dep_downloader.py:867)
-DEBUG:- Checking binary tool ImageMagick (kibot - dep_downloader.py:773)
-DEBUG:- Looking for tool `convert` at system level (kibot - dep_downloader.py:701)
-DEBUG:- Checking version for `/usr/bin/convert` (kibot - dep_downloader.py:668)
-DEBUG:- No particular version needed (kibot - dep_downloader.py:682)
-DEBUG:- Running ['/usr/bin/convert', '--version'] (kibot - dep_downloader.py:634)
-DEBUG:- Looking for version in `Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org
-Copyright: (C) 1999 ImageMagick Studio LLC
-License: https://imagemagick.org/script/license.php
-Features: Cipher DPC Modules OpenMP(4.5) 
-Delegates (built-in): bzlib djvu fftw fontconfig freetype heic jbig jng jp2 jpeg lcms lqr ltdl lzma openexr pangocairo png raw tiff webp wmf x xml zlib zstd
-Compiler: gcc (14.2)` (kibot - dep_downloader.py:660)
-DEBUG:- Found version (7, 1, 1, 43) (kibot - dep_downloader.py:695)
-DEBUG:- Returning `/usr/bin/convert` (kibot - dep_downloader.py:874)
-DEBUG:Looking for colors for the 3D render from the stack-up (kibot - out_render_3d.py:354)
-DEBUG:- Core #6D744BD3 -> #6D744BD3 (kibot - out_render_3d.py:365)
-DEBUG:- Solder mask bottom white -> #f5f5f5d4 (kibot - out_render_3d.py:371)
-DEBUG:- Solder mask top white -> #f5f5f5d4 (kibot - out_render_3d.py:375)
-DEBUG:- Silk bottom top black -> #0b0b0bff (kibot - out_render_3d.py:380)
-DEBUG:- Silk screen top black -> #0b0b0bff (kibot - out_render_3d.py:384)
-DEBUG:- Copper Immersion gold -> #b29c00ff (gold) (kibot - out_render_3d.py:393)
-DEBUG:- Solder paste grey -> #808080ff (kibot - out_render_3d.py:403)
-DEBUG:Crossing modules (kibot - out_base.py:390)
-DEBUG:Removing paste, mask and/or glue (kibot - out_base.py:571)
-DEBUG:Disable 3D models that aren't for this variant (kibot - out_base.py:869)
-DEBUG:Removing 3D models that aren't fitted (kibot - out_base.py:763)
-DEBUG:VARIANT* processing (kibot - out_base_3d.py:711)
-DEBUG:Looking for LCSC field name (kibot - optionable.py:711)
-DEBUG:Using LCSC# as LCSC field name (kibot - optionable.py:713)
-DEBUG:Using `/github/home/cache_3d` as dir for downloaded 3D models (kibot - out_base_3d.py:546)
-DEBUG:Writing modified PCB to /github/workspace/kibot_ex0o3vik.kicad_pcb (kibot - gs.py:1549)
-DEBUG:Copying project `/github/workspace/OPEN_TEMP.kicad_pro` to `/github/workspace/kibot_ex0o3vik.kicad_pro` (kibot.gs - gs.py:713)
-DEBUG:Copying project local settings `/github/workspace/OPEN_TEMP.kicad_prl` to `/github/workspace/kibot_ex0o3vik.kicad_prl` (kibot.gs - gs.py:721)
-DEBUG:Copying project custom design rules `/github/workspace/OPEN_TEMP.kicad_dru` to `/github/workspace/kibot_ex0o3vik.kicad_dru` (kibot.gs - gs.py:729)
-DEBUG:Restoring paste, mask and/or glue (kibot - out_base.py:617)
-DEBUG:Enable 3D models that aren't for this variant (kibot - out_base.py:869)
-DEBUG:- Executing: kicad-cli pcb render --output /github/workspace/Images/OPEN_TEMP-angled_bottom.png --width 2016 --height 2016 --side bottom --background transparent --quality high --preset _kibot_preset --pan 0,0,-1 --pivot 0,0,0 --rotate -20,10,10 /github/workspace/kibot_ex0o3vik.kicad_pcb (kibot - kiplot.py:164)
-DEBUG:- Output from command: Loading…
-Build board outline
-Board outline is missing or malformed. Run DRC for a full analysis.
-Create layers
-Create tracks and vias
-Create zones
-Build Tech layers
-Build Tech layer 11
-Build Tech layer 9
-Build Tech layer 15
-Build Tech layer 13
-Build Tech layer 7
-Build Tech layer 5
-Build Tech layer 3
-Build Tech layer 1
-Build Tech layer 17
-Build Tech layer 19
-Build Tech layer 21
-Build Tech layer 23
-Build Tech layer 39
-Build Tech layer 41
-Build Tech layer 43
-Build Tech layer 45
-Build Tech layer 47
-Build Tech layer 49
-Build Tech layer 51
-Build Tech layer 53
-Build Tech layer 55
-Build Tech layer 57
-Build Tech layer 59
-Build Tech layer 61
-Build Tech layer 63
-Build Tech layer 65
-Build Tech layer 67
-Build Tech layer 69
-Build Tech layer 71
-Build Tech layer 73
-Build Tech layer 75
-Build Tech layer 77
-Build Tech layer 79
-Build Tech layer 81
-Build Tech layer 83
-Build Tech layer 85
-Build Tech layer 87
-Build Tech layer 89
-Build Tech layer 91
-Build Tech layer 93
-Build Tech layer 95
-Build Tech layer 97
-Build Tech layer 99
-Build Tech layer 101
-Build Tech layer 103
-Build Tech layer 105
-Build Tech layer 107
-Build Tech layer 109
-Build Tech layer 111
-Build Tech layer 113
-Build Tech layer 115
-Build Tech layer 117
-Build Tech layer 119
-Build Tech layer 121
-Build Tech layer 123
-Build Tech layer 125
-Build Tech layer 127
-Simplifying copper layer polygons
-Calculating plated copper
-Simplify holes contours
-Build BVH for holes and vias
-Load Raytracing: board
-Load Raytracing: layers
-Loading 3D models...
-Reload time 0.001 s
-Rendering: 7 %
-Rendering: 13 %
-Rendering: 18 %
-Rendering: 24 %
-Rendering: 31 %
-Rendering: 37 %
-Rendering: 44 %
-Rendering: 51 %
-Rendering: 58 %
-Rendering: 65 %
-Rendering: 72 %
-Rendering: 78 %
-Rendering: 85 %
-Rendering: 92 %
-Rendering: 99 %
-Rendering: 100 %
-Rendering: Post processing shader
-Rendering time 12.674 s
-Successfully created 3D render image
- (kibot - kiplot.py:155)
-DEBUG:Removing temporal files (kibot - out_base.py:1255)
-DEBUG:- File `/github/workspace/kibot_ex0o3vik.kicad_pcb` (kibot - out_base.py:1258)
-DEBUG:- File `/github/workspace/kibot_ex0o3vik.kicad_pro` (kibot - out_base.py:1258)
-DEBUG:- File `/github/workspace/kibot_ex0o3vik.kicad_prl` (kibot - out_base.py:1258)
-DEBUG:- File `/github/workspace/kibot_ex0o3vik.kicad_dru` (kibot - out_base.py:1258)
-DEBUG:- Executing: /usr/bin/convert /github/workspace/Images/OPEN_TEMP-angled_bottom.png -trim +repage -trim +repage /github/workspace/Images/OPEN_TEMP-angled_bottom.png (kibot - kiplot.py:164)
 DEBUG:- Reading image (kibot - out_base.py:1407)
 DEBUG:Parsing PNG chunks (kibot - misc.py:888)
 DEBUG:- Chunk b'IHDR' (13) (kibot - misc.py:891)
@@ -4568,180 +4393,12 @@ DEBUG:Configuring from default: pre_transform -> _null (kibot - optionable.py:38
 DEBUG:Configuring from default: exclude_filter -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: dnf_filter -> _null (kibot - optionable.py:381)
 DEBUG:Configuring from default: groups -> [] (kibot - optionable.py:381)
-DEBUG:Expanding `/github/workspace/./Images` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95291d0> parent: 'Top (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_top) [render_3d] (kibot - optionable.py:512)
+DEBUG:Expanding `/github/workspace/./Images` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x78f7324311d0> parent: 'Top (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_top) [render_3d] (kibot - optionable.py:512)
 DEBUG:Expanded `/github/workspace/./Images` (kibot - optionable.py:558)
 DEBUG:Output destination: /github/workspace/Images (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-angled_top%I%v.%x` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95291d0> parent: 'Top (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_top) [render_3d] (kibot - optionable.py:512)
+DEBUG:Expanding `%f-angled_top%I%v.%x` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x78f7324311d0> parent: 'Top (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_top) [render_3d] (kibot - optionable.py:512)
 DEBUG:Expanded `OPEN_TEMP-angled_top.png` (kibot - optionable.py:558)
 DEBUG:- Related image: /github/workspace/Images/OPEN_TEMP-angled_top.png (kibot - out_base.py:1398)
-DEBUG:- Not yet generated, tying to generate it (kibot - out_base.py:1403)
-  - 'Top (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_top) [render_3d]
-DEBUG:Expanding `/github/workspace/./Images` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95291d0> parent: 'Top (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_top) [render_3d] (kibot - optionable.py:512)
-DEBUG:Expanded `/github/workspace/./Images` (kibot - optionable.py:558)
-DEBUG:Output destination: /github/workspace/Images (kibot - kiplot.py:706)
-DEBUG:Expanding `%f-angled_top%I%v.%x` in PCB context for <kibot.out_render_3d.Render3DOptions object at 0x7d28e95291d0> parent: 'Top (angled) 3D viewer PCB render in PNG format' (png_3d_viewer_angled_top) [render_3d] (kibot - optionable.py:512)
-DEBUG:Expanded `OPEN_TEMP-angled_top.png` (kibot - optionable.py:558)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:Before collapse: (kibot - v5_sch.py:1730)
-DEBUG:H1 (MountingHole_Pad): 1 {'Reference': 'H1', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:H4 (MountingHole_Pad): 1 {'Reference': 'H4', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:H2 (MountingHole_Pad): 1 {'Reference': 'H2', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:H3 (MountingHole_Pad): 1 {'Reference': 'H3', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1733)
-DEBUG:After collapse: (kibot - v5_sch.py:1772)
-DEBUG:H1 (MountingHole_Pad): 1 {'Reference': 'H1', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:H4 (MountingHole_Pad): 1 {'Reference': 'H4', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:H2 (MountingHole_Pad): 1 {'Reference': 'H2', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:H3 (MountingHole_Pad): 1 {'Reference': 'H3', 'Value': 'MountingHole_Pad', 'Footprint': 'OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via', 'Datasheet': '', 'Description': 'Mounting Hole with connection', 'part': 'MountingHole_Pad'} (kibot - v5_sch.py:1775)
-DEBUG:Filters reset (kibot - fil_base.py:197)
-DEBUG:Applying filter `_kibom_dnf_Config` to fitted (kibot - fil_base.py:217)
-DEBUG:Applying filter `_kibom_dnc_Config` to fixed (kibot - fil_base.py:227)
-DEBUG:Applying KiBoM style variants `DRAFT` (kibot - var_kibom.py:91)
-DEBUG:Filtered warning: (W143) This output depends on KiCad version, use `blender_export` instead (kibot - log.py:132)
-DEBUG:Starting tool check for ImageMagick (kibot - dep_downloader.py:867)
-DEBUG:- Checking binary tool ImageMagick (kibot - dep_downloader.py:773)
-DEBUG:- Looking for tool `convert` at system level (kibot - dep_downloader.py:701)
-DEBUG:- Checking version for `/usr/bin/convert` (kibot - dep_downloader.py:668)
-DEBUG:- No particular version needed (kibot - dep_downloader.py:682)
-DEBUG:- Cached version (7, 1, 1, 43) (kibot - dep_downloader.py:688)
-DEBUG:- Returning `/usr/bin/convert` (kibot - dep_downloader.py:874)
-DEBUG:Looking for colors for the 3D render from the stack-up (kibot - out_render_3d.py:354)
-DEBUG:- Core #6D744BD3 -> #6D744BD3 (kibot - out_render_3d.py:365)
-DEBUG:- Solder mask bottom white -> #f5f5f5d4 (kibot - out_render_3d.py:371)
-DEBUG:- Solder mask top white -> #f5f5f5d4 (kibot - out_render_3d.py:375)
-DEBUG:- Silk bottom top black -> #0b0b0bff (kibot - out_render_3d.py:380)
-DEBUG:- Silk screen top black -> #0b0b0bff (kibot - out_render_3d.py:384)
-DEBUG:- Copper Immersion gold -> #b29c00ff (gold) (kibot - out_render_3d.py:393)
-DEBUG:- Solder paste grey -> #808080ff (kibot - out_render_3d.py:403)
-DEBUG:Crossing modules (kibot - out_base.py:390)
-DEBUG:Removing paste, mask and/or glue (kibot - out_base.py:571)
-DEBUG:Disable 3D models that aren't for this variant (kibot - out_base.py:869)
-DEBUG:Removing 3D models that aren't fitted (kibot - out_base.py:763)
-DEBUG:VARIANT* processing (kibot - out_base_3d.py:711)
-DEBUG:Looking for LCSC field name (kibot - optionable.py:711)
-DEBUG:Using LCSC# as LCSC field name (kibot - optionable.py:713)
-DEBUG:Using `/github/home/cache_3d` as dir for downloaded 3D models (kibot - out_base_3d.py:546)
-DEBUG:Writing modified PCB to /github/workspace/kibot_g4pm78e0.kicad_pcb (kibot - gs.py:1549)
-DEBUG:Copying project `/github/workspace/OPEN_TEMP.kicad_pro` to `/github/workspace/kibot_g4pm78e0.kicad_pro` (kibot.gs - gs.py:713)
-DEBUG:Copying project local settings `/github/workspace/OPEN_TEMP.kicad_prl` to `/github/workspace/kibot_g4pm78e0.kicad_prl` (kibot.gs - gs.py:721)
-DEBUG:Copying project custom design rules `/github/workspace/OPEN_TEMP.kicad_dru` to `/github/workspace/kibot_g4pm78e0.kicad_dru` (kibot.gs - gs.py:729)
-DEBUG:Restoring paste, mask and/or glue (kibot - out_base.py:617)
-DEBUG:Enable 3D models that aren't for this variant (kibot - out_base.py:869)
-DEBUG:- Executing: kicad-cli pcb render --output /github/workspace/Images/OPEN_TEMP-angled_top.png --width 2016 --height 2016 --side top --background transparent --quality high --preset _kibot_preset --pan 0,0,-1 --pivot 0,0,0 --rotate -20,10,-10 /github/workspace/kibot_g4pm78e0.kicad_pcb (kibot - kiplot.py:164)
-DEBUG:- Output from command: Loading…
-Build board outline
-Board outline is missing or malformed. Run DRC for a full analysis.
-Create layers
-Create tracks and vias
-Create zones
-Build Tech layers
-Build Tech layer 11
-Build Tech layer 9
-Build Tech layer 15
-Build Tech layer 13
-Build Tech layer 7
-Build Tech layer 5
-Build Tech layer 3
-Build Tech layer 1
-Build Tech layer 17
-Build Tech layer 19
-Build Tech layer 21
-Build Tech layer 23
-Build Tech layer 39
-Build Tech layer 41
-Build Tech layer 43
-Build Tech layer 45
-Build Tech layer 47
-Build Tech layer 49
-Build Tech layer 51
-Build Tech layer 53
-Build Tech layer 55
-Build Tech layer 57
-Build Tech layer 59
-Build Tech layer 61
-Build Tech layer 63
-Build Tech layer 65
-Build Tech layer 67
-Build Tech layer 69
-Build Tech layer 71
-Build Tech layer 73
-Build Tech layer 75
-Build Tech layer 77
-Build Tech layer 79
-Build Tech layer 81
-Build Tech layer 83
-Build Tech layer 85
-Build Tech layer 87
-Build Tech layer 89
-Build Tech layer 91
-Build Tech layer 93
-Build Tech layer 95
-Build Tech layer 97
-Build Tech layer 99
-Build Tech layer 101
-Build Tech layer 103
-Build Tech layer 105
-Build Tech layer 107
-Build Tech layer 109
-Build Tech layer 111
-Build Tech layer 113
-Build Tech layer 115
-Build Tech layer 117
-Build Tech layer 119
-Build Tech layer 121
-Build Tech layer 123
-Build Tech layer 125
-Build Tech layer 127
-Simplifying copper layer polygons
-Calculating plated copper
-Simplify holes contours
-Build BVH for holes and vias
-Load Raytracing: board
-Load Raytracing: layers
-Loading 3D models...
-Reload time 0.001 s
-Rendering: 7 %
-Rendering: 14 %
-Rendering: 18 %
-Rendering: 24 %
-Rendering: 31 %
-Rendering: 38 %
-Rendering: 45 %
-Rendering: 51 %
-Rendering: 58 %
-Rendering: 65 %
-Rendering: 72 %
-Rendering: 78 %
-Rendering: 85 %
-Rendering: 92 %
-Rendering: 99 %
-Rendering: 100 %
-Rendering: Post processing shader
-Rendering time 12.669 s
-Successfully created 3D render image
- (kibot - kiplot.py:155)
-DEBUG:Removing temporal files (kibot - out_base.py:1255)
-DEBUG:- File `/github/workspace/kibot_g4pm78e0.kicad_pcb` (kibot - out_base.py:1258)
-DEBUG:- File `/github/workspace/kibot_g4pm78e0.kicad_pro` (kibot - out_base.py:1258)
-DEBUG:- File `/github/workspace/kibot_g4pm78e0.kicad_prl` (kibot - out_base.py:1258)
-DEBUG:- File `/github/workspace/kibot_g4pm78e0.kicad_dru` (kibot - out_base.py:1258)
-DEBUG:- Executing: /usr/bin/convert /github/workspace/Images/OPEN_TEMP-angled_top.png -trim +repage -trim +repage /github/workspace/Images/OPEN_TEMP-angled_top.png (kibot - kiplot.py:164)
 DEBUG:- Reading image (kibot - out_base.py:1407)
 DEBUG:Parsing PNG chunks (kibot - misc.py:888)
 DEBUG:- Chunk b'IHDR' (13) (kibot - misc.py:891)
@@ -4758,25 +4415,25 @@ DEBUG:- Chunk b'IEND' (0) (kibot - misc.py:891)
 DEBUG:- PNG: 538x534 px 300 PPIs 45.550666666666665x45.211999999999996 mm (kibot - out_base.py:1429)
 DEBUG:- Box: 22.86,166.37 +69.85,78.74 mm (kibot - out_base.py:1430)
 DEBUG:- Scale 1.533457249070632 (kibot - out_base.py:1432)
-DEBUG:Copying project `/github/workspace/OPEN_TEMP.kicad_pro` to `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/OPEN_TEMP.kicad_pro` (kibot.gs - gs.py:752)
-DEBUG:Copying /github/workspace/Templates/KDT_Template_PCB_GIT_A4.kicad_wks -> /tmp/tmp-kibot-pdf_sch_print-de9upqb7/pcbnew.kicad_wks (kibot - config.py:681)
+DEBUG:Copying project `/github/workspace/OPEN_TEMP.kicad_pro` to `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/OPEN_TEMP.kicad_pro` (kibot.gs - gs.py:752)
+DEBUG:Copying /github/workspace/Templates/KDT_Template_PCB_GIT_A4.kicad_wks -> /tmp/tmp-kibot-pdf_sch_print-0mwelw2s/pcbnew.kicad_wks (kibot - config.py:681)
 DEBUG:Replacing page layout Templates/KDT_Template_PCB_GIT_A4.kicad_wks -> pcbnew.kicad_wks (kibot - config.py:684)
-DEBUG:Copying /github/workspace/Templates/KDT_Template_GIT.kicad_wks -> /tmp/tmp-kibot-pdf_sch_print-de9upqb7/schematic.kicad_wks (kibot - config.py:681)
+DEBUG:Copying /github/workspace/Templates/KDT_Template_GIT.kicad_wks -> /tmp/tmp-kibot-pdf_sch_print-0mwelw2s/schematic.kicad_wks (kibot - config.py:681)
 DEBUG:Replacing page layout Templates/KDT_Template_GIT.kicad_wks -> schematic.kicad_wks (kibot - config.py:684)
-DEBUG:Saving modified project to /tmp/tmp-kibot-pdf_sch_print-de9upqb7/OPEN_TEMP.kicad_pro (kibot - config.py:700)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/OPEN_TEMP.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/Power - Sequencing.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/Revision History.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/Block Diagram.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/Project Architecture.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/AD7124-8 - ADC.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/NTC - Thermistors.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/Power Supply - Analog Rails.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/Connectors.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-de9upqb7/Holes - Fiducials.kicad_sch` (kibot - v6_sch.py:2787)
-DEBUG:- Executing: kicad-cli sch export pdf -o /github/workspace/Schematic/OPEN_TEMP-schematic.pdf --theme Altium_Theme --no-background-color --default-font 'Times New Roman' /tmp/tmp-kibot-pdf_sch_print-de9upqb7/OPEN_TEMP.kicad_sch (kibot - kiplot.py:164)
+DEBUG:Saving modified project to /tmp/tmp-kibot-pdf_sch_print-0mwelw2s/OPEN_TEMP.kicad_pro (kibot - config.py:700)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/OPEN_TEMP.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/Power - Sequencing.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/Revision History.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/Block Diagram.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/Project Architecture.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/AD7124-8 - ADC.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/NTC - Thermistors.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/Power Supply - Analog Rails.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/Connectors.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:Saving schematic: `/tmp/tmp-kibot-pdf_sch_print-0mwelw2s/Holes - Fiducials.kicad_sch` (kibot - v6_sch.py:2787)
+DEBUG:- Executing: kicad-cli sch export pdf -o /github/workspace/Schematic/OPEN_TEMP-schematic.pdf --theme Altium_Theme --no-background-color --default-font 'Times New Roman' /tmp/tmp-kibot-pdf_sch_print-0mwelw2s/OPEN_TEMP.kicad_sch (kibot - kiplot.py:164)
 DEBUG:- Output from command: Plotted to '/github/workspace/Schematic/OPEN_TEMP-schematic.pdf'.
 Done.
  (kibot - kiplot.py:155)
 DEBUG:Restoring images in schematic (kibot - out_base.py:1480)
-Found 1 unique warning/s (12 total, 10 filtered)
+Found 1 unique warning/s (10 total, 8 filtered)

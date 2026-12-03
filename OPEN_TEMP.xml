@@ -9,8 +9,8 @@
     <textvar name="COMPANY">OPEN THRUST LAB</textvar>
     <textvar name="DESIGNER">SIEBERT DIMITRY</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">b0146c6</textvar>
-    <textvar name="GIT_HASH_SCH">b0146c6</textvar>
+    <textvar name="GIT_HASH_PCB">904641c</textvar>
+    <textvar name="GIT_HASH_SCH">6e8df08</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_TEMP</textvar>
     <textvar name="PROJECT_NAME">OPEN_TEMP</textvar>
     <textvar name="RELEASE_BODY_UNRELEASED">___________________________________
@@ -35,6 +35,8 @@ ___________________________________
 
 Changed
 
+-   NTC3/4 and NTC7/8 wired and placed as mirrors of NTC2/1 and NTC6/5 around RN1 / RN2: J3, J4, J7, J8 pin 1 = TAP, pin 2 = VEXC
+
 ___________________________________
 
 Fixed
@@ -42,8 +44,8 @@ Fixed
 ___________________________________
 
 Removed</textvar>
-    <textvar name="RELEASE_DATE">29-Nov-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-11-29</textvar>
+    <textvar name="RELEASE_DATE">03-Dec-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-03</textvar>
     <textvar name="RELEASE_TITLE_UNRELEASED">Version Unreleased</textvar>
     <textvar name="REVISION">+ (Unreleased)</textvar>
     <textvar name="SHEET_NAME_1">Cover Page</textvar>
@@ -269,6 +271,2438 @@ Removed</textvar>
     </sheet>
   </design>
   <components>
+    <comp ref="C9">
+      <value>0.1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71H104KA93D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>93f613f4-ccaf-54c9-a2c7-4b4e151fb883</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>0.1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71H104KA93D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>2faeeeef-c1cc-58cd-9526-f795bb3f456e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71E105KA12D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71E105KA12D"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>84f78d3b-0bc1-55a8-92c3-c89fdbfd11f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>0.1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71H104KA93D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>f1d2d87b-1201-5bda-a30e-3b2200052c78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71E105KA12D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71E105KA12D"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>0cd475cc-b2e7-5f8e-88f9-04fd5f1427c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>0.1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71H104KA93D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>bbde8886-292f-55a7-b671-aa38d3fac12a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>0.1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71H104KA93D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>4511b491-11b4-522e-8735-9de9db500c62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>3ad2dca0-1a8c-5812-8a46-8876dbb24b9a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC1">
+      <value>AD7124-8BCPZ</value>
+      <footprint>OPEN_TEMP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm_ThermalVias</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf</datasheet>
+      <description>24-bit sigma-delta ADC, 8 diff. / 15 pseudo-diff. inputs, internal 2.5 V reference, SPI</description>
+      <fields>
+        <field name="Manufacturer_Name">Analog Devices</field>
+        <field name="Manufacturer_Part_Number">AD7124-8BCPZ</field>
+        <field name="Footprint">OPEN_TEMP:LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm_ThermalVias</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf</field>
+        <field name="Description">24-bit sigma-delta ADC, 8 diff. / 15 pseudo-diff. inputs, internal 2.5 V reference, SPI</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="AD7124-8BCPZ" description="24-bit sigma-delta ADC, 8 differential / 15 pseudo-differential inputs, internal 2.5 V reference, SPI, LFCSP-32 5 x 5 mm (CP-32-12)"/>
+      <property name="Manufacturer_Name" value="Analog Devices"/>
+      <property name="Manufacturer_Part_Number" value="AD7124-8BCPZ"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="ADC sigma-delta 24bit RTD thermocouple thermistor"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>ef2747ae-50f9-58d0-ad1b-5a23b9f30f94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="24"/>
+            <pin num="26"/>
+            <pin num="23"/>
+            <pin num="33"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="32"/>
+            <pin num="30"/>
+            <pin num="29"/>
+            <pin num="28"/>
+            <pin num="27"/>
+            <pin num="31"/>
+            <pin num="25"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>100Ω</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-07100RL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-07100RL"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>ceffe2d4-a3b6-580b-8ef3-c7cf9c35674c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>100kΩ</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-07100KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>a551f6e1-8c30-5d94-9a76-d950388d9ab2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>100kΩ</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-07100KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>122fae77-705e-5cb8-a831-5c0f6d019559</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>ac651de1-66ac-5654-8906-b4aae6541583</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>f9ec29d7-6c6d-5d10-bcb6-0711b65eeb20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>2dfcb462-beb4-5fda-8301-ed482660491a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>1kΩ</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-071KL"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>826bdec1-4f0d-5f27-962f-3f6343aab0e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RN3">
+      <value>RP_100Ω</value>
+      <footprint>OPEN_TEMP:R_Array_Concave_4x0603</footprint>
+      <description>4 resistor network, parallel topology</description>
+      <fields>
+        <field name="Manufacturer_Name">Bourns</field>
+        <field name="Manufacturer_Part_Number">CAT16-101J4LF</field>
+        <field name="Footprint">OPEN_TEMP:R_Array_Concave_4x0603</field>
+        <field name="Datasheet"/>
+        <field name="Description">4 resistor network, parallel topology</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R_Pack04" description="4 resistor network, parallel topology"/>
+      <property name="Manufacturer_Name" value="Bourns"/>
+      <property name="Manufacturer_Part_Number" value="CAT16-101J4LF"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="ki_keywords" value="R network parallel topology isolated"/>
+      <property name="ki_fp_filters" value="DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>50c824d2-9855-4d08-a95f-9cc29db0eb3f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>TestPoint</value>
+      <footprint>OPEN_TEMP:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">OPEN_TEMP:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>a36e0638-d19c-5a7c-951b-b47999866f50</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>TestPoint</value>
+      <footprint>OPEN_TEMP:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">OPEN_TEMP:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="AD7124-8_ADC"/>
+      <property name="Sheetfile" value="AD7124-8 - ADC.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/AD7124-8_ADC/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/7dcd968e-d5b7-4599-965f-81dd567c982d/"/>
+      <tstamps>bfdee893-b367-50ce-b1ac-6ff9f44e6f5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>319d27ed-ceef-5723-ad0e-c1476d66efd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>17a6ab48-439b-5bf7-92e6-404ab82452ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>8d9383e6-18ea-5913-9f93-94cd877901c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>b28cde69-b50f-594c-b385-4b5740297b97</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>17468723-a2d9-59f7-b41c-c999d6a5ad3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>37c84480-b01a-52b2-9db2-5592761a0a3f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>f4f9f4e4-e034-5553-a8f8-b2d257c36803</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF C0G</value>
+      <footprint>OPEN_TEMP:C_1206_3216Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM31C5C1H104JA01L</field>
+        <field name="Footprint">OPEN_TEMP:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM31C5C1H104JA01L"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>9a7fc525-bf35-5747-92bb-d3a96f972ba3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>c5f44ab7-76c5-5a54-b5f2-01dea30abd71</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>04c41281-d5e8-5529-8819-875931861329</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>8d3e7063-a825-5b77-b56a-03fb18506ac2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>13bdefaa-863d-58f5-bf0e-e9f03854fe26</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>00a36f0d-5c3e-51df-a164-275d28e921b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>94a45cea-4fcd-533a-a65e-9a4b3858fbed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>6134b257-b5cb-5eb9-be5d-e82330049d2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>1.00kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB071KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB071KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>55e4a671-294a-55fd-bbb9-94b6eeeb0340</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>dfa944d0-c0ae-54b3-908c-7840d3cc3add</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>0a38ffc2-8b30-5fd7-b31b-d04c8dcde811</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>4a149190-8b29-56d5-a6c1-285552ab06a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>af7ee057-7f24-5281-889a-132e3fa96439</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>1bc1895e-2991-5f03-82e5-de2698d36d25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>dc647d99-0db3-5c1f-8106-465c81047c8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>dda1d9ac-fdd3-5290-8395-180adef0ba07</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>10.0kΩ 0.05%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603WRB0710KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603WRB0710KL"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>c34efcf3-8dd3-543d-a00e-30f3a09d7b7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RN1">
+      <value>RP_1kΩ</value>
+      <footprint>OPEN_TEMP:R_Array_Concave_4x0603</footprint>
+      <description>4 resistor network, parallel topology</description>
+      <fields>
+        <field name="Manufacturer_Name">Bourns</field>
+        <field name="Manufacturer_Part_Number">CAT16-102J4LF</field>
+        <field name="Footprint">OPEN_TEMP:R_Array_Concave_4x0603</field>
+        <field name="Datasheet"/>
+        <field name="Description">4 resistor network, parallel topology</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R_Pack04" description="4 resistor network, parallel topology"/>
+      <property name="Manufacturer_Name" value="Bourns"/>
+      <property name="Manufacturer_Part_Number" value="CAT16-102J4LF"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R network parallel topology isolated"/>
+      <property name="ki_fp_filters" value="DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>05f7105d-2943-49f3-9d9f-7e376d86787b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RN2">
+      <value>RP_1kΩ</value>
+      <footprint>OPEN_TEMP:R_Array_Concave_4x0603</footprint>
+      <description>4 resistor network, parallel topology</description>
+      <fields>
+        <field name="Manufacturer_Name">Bourns</field>
+        <field name="Manufacturer_Part_Number">CAT16-102J4LF</field>
+        <field name="Footprint">OPEN_TEMP:R_Array_Concave_4x0603</field>
+        <field name="Datasheet"/>
+        <field name="Description">4 resistor network, parallel topology</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R_Pack04" description="4 resistor network, parallel topology"/>
+      <property name="Manufacturer_Name" value="Bourns"/>
+      <property name="Manufacturer_Part_Number" value="CAT16-102J4LF"/>
+      <property name="Sheetname" value="NTC_Thermistors"/>
+      <property name="Sheetfile" value="NTC - Thermistors.kicad_sch"/>
+      <property name="ki_keywords" value="R network parallel topology isolated"/>
+      <property name="ki_fp_filters" value="DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*"/>
+      <sheetpath names="/Project Architecture/NTC_Thermistors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5cf8a963-37d9-4cf5-8212-00500da0179e/"/>
+      <tstamps>a6988b29-1b61-43dc-9954-6356075e178d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="7"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>10µF</value>
+      <footprint>OPEN_TEMP:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Samsung</field>
+        <field name="Manufacturer_Part_Number">CL21B106KOQNNNE</field>
+        <field name="Footprint">OPEN_TEMP:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Samsung"/>
+      <property name="Manufacturer_Part_Number" value="CL21B106KOQNNNE"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>dd96f364-9df9-59a8-9395-1575aae98b30</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>10µF</value>
+      <footprint>OPEN_TEMP:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Samsung</field>
+        <field name="Manufacturer_Part_Number">CL21B106KOQNNNE</field>
+        <field name="Footprint">OPEN_TEMP:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Samsung"/>
+      <property name="Manufacturer_Part_Number" value="CL21B106KOQNNNE"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>6a7be7d0-78d4-51c7-a444-f901885b547b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10nF C0G</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM1885C1H103JA01D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM1885C1H103JA01D"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>45d74469-a15c-50b7-907b-da2b9b851732</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>10nF C0G</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM1885C1H103JA01D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM1885C1H103JA01D"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>74be0249-fe70-5a16-83d1-1007407d4e30</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>0.1µF</value>
+      <footprint>OPEN_TEMP:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">GRM188R71H104KA93D</field>
+        <field name="Footprint">OPEN_TEMP:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="GRM188R71H104KA93D"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>0231a920-96bd-56c1-a6fc-5f1649b59a40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>LED</value>
+      <footprint>OPEN_TEMP:LED_0603_1608Metric</footprint>
+      <description>LED 0603 red</description>
+      <fields>
+        <field name="Manufacturer_Name">Wurth Elektronik</field>
+        <field name="Manufacturer_Part_Number">150060RS75000</field>
+        <field name="Footprint">OPEN_TEMP:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">LED 0603 red</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="LED" description="Light emitting diode"/>
+      <property name="Manufacturer_Name" value="Wurth Elektronik"/>
+      <property name="Manufacturer_Part_Number" value="150060RS75000"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>757e2291-7f8d-5615-b914-bb5e47d378a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>LED</value>
+      <footprint>OPEN_TEMP:LED_0603_1608Metric</footprint>
+      <description>LED 0603 bright green</description>
+      <fields>
+        <field name="Manufacturer_Name">Wurth Elektronik</field>
+        <field name="Manufacturer_Part_Number">150060VS75000</field>
+        <field name="Footprint">OPEN_TEMP:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">LED 0603 bright green</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="LED" description="Light emitting diode"/>
+      <property name="Manufacturer_Name" value="Wurth Elektronik"/>
+      <property name="Manufacturer_Part_Number" value="150060VS75000"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>3c5bdbb1-5ba0-5033-87e4-1f14d4bcb546</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>LED</value>
+      <footprint>OPEN_TEMP:LED_0603_1608Metric</footprint>
+      <description>LED 0603 yellow</description>
+      <fields>
+        <field name="Manufacturer_Name">Wurth Elektronik</field>
+        <field name="Manufacturer_Part_Number">150060YS75000</field>
+        <field name="Footprint">OPEN_TEMP:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">LED 0603 yellow</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="LED" description="Light emitting diode"/>
+      <property name="Manufacturer_Name" value="Wurth Elektronik"/>
+      <property name="Manufacturer_Part_Number" value="150060YS75000"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>bf11886b-735e-536d-877f-afd746a0f550</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC6">
+      <value>TPS7A9001DSKR</value>
+      <footprint>OPEN_TEMP:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps7a90.pdf</datasheet>
+      <description>500 mA LDO, 1 % over line, load and temperature, 4.7 uVrms, power good, WSON-10</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPS7A9001DSKR</field>
+        <field name="Footprint">OPEN_TEMP:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a90.pdf</field>
+        <field name="Description">500 mA LDO, 1 % over line, load and temperature, 4.7 uVrms, power good, WSON-10</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TPS7A9001DSKR" description="500 mA LDO, 1 % accuracy over line, load and temperature, 4.7 uVrms, adjustable, power good, WSON-10 2.5 x 2.5 mm (DSK)"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TPS7A9001DSKR"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="LDO low noise high accuracy power good"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>4ae85bcf-99ac-50a8-8ad1-6521431e4eb5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="4"/>
+            <pin num="11"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC7">
+      <value>SN74LVC2G04DBVR</value>
+      <footprint>OPEN_TEMP:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74lvc2g04.pdf</datasheet>
+      <description>Dual inverter gate, SOT-23-6</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">SN74LVC2G04DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lvc2g04.pdf</field>
+        <field name="Description">Dual inverter gate, SOT-23-6</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="SN74LVC2G04DBVR" description="Dual inverter gate, 1.65 V to 5.5 V, SOT-23-6"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="SN74LVC2G04DBVR"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="inverter NOT gate LVC"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>5add9169-26a7-5f21-80d4-bf5b369ac3a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>1.5kΩ</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-071K5L</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-071K5L"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>7da9fd2b-4fab-57ae-9615-42beba513bea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>3.16kΩ 0.1%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603BRD073K16L</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603BRD073K16L"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>138b6dd4-741c-5923-8df9-6f2b42dd30b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>1.15kΩ 0.1%</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RT0603BRD071K15L</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RT0603BRD071K15L"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>31f16a0e-d83b-5c6e-932c-486831931d1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>100kΩ</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-07100KL</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-07100KL"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>cb7ca4ea-0d04-55d9-8f10-af059e02c70b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>1.5kΩ</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-071K5L</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-071K5L"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>92abd461-4e8b-5dd3-a0cc-aa5e31a7538c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>1.5kΩ</value>
+      <footprint>OPEN_TEMP:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Manufacturer_Name">Yageo</field>
+        <field name="Manufacturer_Part_Number">RC0603FR-071K5L</field>
+        <field name="Footprint">OPEN_TEMP:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
+      <property name="Manufacturer_Name" value="Yageo"/>
+      <property name="Manufacturer_Part_Number" value="RC0603FR-071K5L"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>a74eaaa5-cac0-5b81-914f-09b5a12a36f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>TestPoint</value>
+      <footprint>OPEN_TEMP:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">OPEN_TEMP:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>2ede4a18-5ae2-5324-b45f-36beced6e3e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>TestPoint</value>
+      <footprint>OPEN_TEMP:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">OPEN_TEMP:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>60b5594e-a9e9-5ce4-9446-7fea0cda10ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>TestPoint</value>
+      <footprint>OPEN_TEMP:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">OPEN_TEMP:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>aef276e8-d84b-57ff-8ec9-995aa6cc6428</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>TestPoint</value>
+      <footprint>OPEN_TEMP:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">OPEN_TEMP:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Supply"/>
+      <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Power_Supply/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72/"/>
+      <tstamps>cc77801e-085b-5b63-9653-bdad37def769</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FB1">
+      <value>600Ω</value>
+      <footprint>OPEN_TEMP:L_0603_1608Metric</footprint>
+      <datasheet>https://www.murata.com/en-us/products/productdetail?partno=BLM18AG601SN1%23</datasheet>
+      <description>Ferrite bead, 600 ohm at 100 MHz, 0.5 A, 0603</description>
+      <fields>
+        <field name="Manufacturer_Name">Murata</field>
+        <field name="Manufacturer_Part_Number">BLM18AG601SN1D</field>
+        <field name="Footprint">OPEN_TEMP:L_0603_1608Metric</field>
+        <field name="Datasheet">https://www.murata.com/en-us/products/productdetail?partno=BLM18AG601SN1%23</field>
+        <field name="Description">Ferrite bead, 600 ohm at 100 MHz, 0.5 A, 0603</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="FerriteBead" description="Ferrite bead"/>
+      <property name="Manufacturer_Name" value="Murata"/>
+      <property name="Manufacturer_Part_Number" value="BLM18AG601SN1D"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="L ferrite bead inductor filter"/>
+      <property name="ki_fp_filters" value="Inductor_* L_* *Ferrite*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>0ce3d420-431b-570d-9a25-bd54cfd3afe7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC2">
+      <value>TPD4E1U06DBVR</value>
+      <footprint>OPEN_TEMP:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</datasheet>
+      <description>Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPD4E1U06DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</field>
+        <field name="Description">Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TPD4E1U06DBVR" description="Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TPD4E1U06DBVR"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="ESD TVS protection array"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>eff704b8-547e-5c02-a3bb-67a0e459c453</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC3">
+      <value>TPD4E1U06DBVR</value>
+      <footprint>OPEN_TEMP:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</datasheet>
+      <description>Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPD4E1U06DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</field>
+        <field name="Description">Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TPD4E1U06DBVR" description="Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TPD4E1U06DBVR"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="ESD TVS protection array"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>0b5c69f7-2c14-5417-b2cd-8fd449fe127d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC4">
+      <value>TPD4E1U06DBVR</value>
+      <footprint>OPEN_TEMP:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</datasheet>
+      <description>Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPD4E1U06DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</field>
+        <field name="Description">Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TPD4E1U06DBVR" description="Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TPD4E1U06DBVR"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="ESD TVS protection array"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>b8d9aaef-f1bc-5148-b4dd-fda540554b2f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC5">
+      <value>TPD4E1U06DBVR</value>
+      <footprint>OPEN_TEMP:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</datasheet>
+      <description>Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPD4E1U06DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</field>
+        <field name="Description">Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TPD4E1U06DBVR" description="Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TPD4E1U06DBVR"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="ESD TVS protection array"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>12cf123a-8cc3-549e-859c-03da48f56206</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC8">
+      <value>TPD4E1U06DBVR</value>
+      <footprint>OPEN_TEMP:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</datasheet>
+      <description>Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPD4E1U06DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</field>
+        <field name="Description">Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TPD4E1U06DBVR" description="Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TPD4E1U06DBVR"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="ESD TVS protection array"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>59ed4f1b-7aea-5e02-a678-da94fbcf528d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC9">
+      <value>TPD4E1U06DBVR</value>
+      <footprint>OPEN_TEMP:SOT-23-6</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</datasheet>
+      <description>Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</description>
+      <fields>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPD4E1U06DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</field>
+        <field name="Description">Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="TPD4E1U06DBVR" description="Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6"/>
+      <property name="Manufacturer_Name" value="Texas Instruments"/>
+      <property name="Manufacturer_Part_Number" value="TPD4E1U06DBVR"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="ESD TVS protection array"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>3fe811f2-1064-576b-a93b-998ee49fb335</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>0bc6b384-b7a2-5134-acee-86ca41d3a306</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>4a5b8eaf-2f40-5746-916f-bc85d7ec65d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>009eb142-c292-5612-96be-81d3d88b443b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>18c6e842-985a-5d6d-853a-ce2373d95683</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>2cc002c3-3347-5ac4-bbbb-33a1892758ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>7d13c94f-137b-5915-a1c8-d66e9e546693</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>3bcb5198-8ec1-58c4-bfac-b79df992977c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>S2B-PH-K-S</value>
+      <footprint>OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <description>JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</description>
+      <fields>
+        <field name="Manufacturer_Name">JST</field>
+        <field name="Manufacturer_Part_Number">S2B-PH-K-S(LF)(SN)</field>
+        <field name="Footprint">OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">JST PH 2.00 mm, 2 pins, right angle (side entry), through hole</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="JST"/>
+      <property name="Manufacturer_Part_Number" value="S2B-PH-K-S(LF)(SN)"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>6a3600ff-6242-55da-9092-1a3b8e6a254f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>PinHeader_2x05</value>
+      <footprint>OPEN_TEMP:PinHeader_2x05_P2.54mm_Horizontal</footprint>
+      <description>Host header 2x05, 2.54 mm, right angle</description>
+      <fields>
+        <field name="Manufacturer_Name">Wurth Elektronik</field>
+        <field name="Manufacturer_Part_Number">61301021021</field>
+        <field name="Footprint">OPEN_TEMP:PinHeader_2x05_P2.54mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Host header 2x05, 2.54 mm, right angle</field>
+      </fields>
+      <libsource lib="OPEN_TEMP" part="Conn_02x05_Odd_Even" description="Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer_Name" value="Wurth Elektronik"/>
+      <property name="Manufacturer_Part_Number" value="61301021021"/>
+      <property name="Sheetname" value="Connectors"/>
+      <property name="Sheetfile" value="Connectors.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_2x??_*"/>
+      <sheetpath names="/Project Architecture/Connectors/" tstamps="/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599/"/>
+      <tstamps>638d5566-0a02-5ad7-a178-0d284d6472bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
     <comp ref="H1">
       <value>MountingHole_Pad</value>
       <footprint>OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via</footprint>
@@ -371,6 +2805,152 @@ Removed</textvar>
     </comp>
   </components>
   <libparts>
+    <libpart lib="OPEN_TEMP" part="AD7124-8BCPZ">
+      <description>24-bit sigma-delta ADC, 8 differential / 15 pseudo-differential inputs, internal 2.5 V reference, SPI, LFCSP-32 5 x 5 mm (CP-32-12)</description>
+      <docs>https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">AD7124-8BCPZ</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf</field>
+        <field name="Description">24-bit sigma-delta ADC, 8 differential / 15 pseudo-differential inputs, internal 2.5 V reference, SPI, LFCSP-32 5 x 5 mm (CP-32-12)</field>
+        <field name="Manufacturer_Name">Analog Devices</field>
+        <field name="Manufacturer_Part_Number">AD7124-8BCPZ</field>
+      </fields>
+      <pins>
+        <pin num="1" name="REGCAPD" type="passive"/>
+        <pin num="2" name="IOVDD" type="power_in"/>
+        <pin num="3" name="DGND" type="power_in"/>
+        <pin num="4" name="AIN0" type="input"/>
+        <pin num="5" name="AIN1" type="input"/>
+        <pin num="6" name="AIN2" type="input"/>
+        <pin num="7" name="AIN3" type="input"/>
+        <pin num="8" name="AIN4" type="input"/>
+        <pin num="9" name="AIN5" type="input"/>
+        <pin num="10" name="AIN6" type="input"/>
+        <pin num="11" name="AIN7" type="input"/>
+        <pin num="12" name="REFIN1(+)" type="input"/>
+        <pin num="13" name="REFIN1(-)" type="input"/>
+        <pin num="14" name="AIN8" type="input"/>
+        <pin num="15" name="AIN9" type="input"/>
+        <pin num="16" name="AIN10" type="input"/>
+        <pin num="17" name="AIN11" type="input"/>
+        <pin num="18" name="AIN12" type="input"/>
+        <pin num="19" name="AIN13" type="input"/>
+        <pin num="20" name="AIN14/REFIN2(+)" type="input"/>
+        <pin num="21" name="AIN15/REFIN2(-)" type="input"/>
+        <pin num="22" name="REFOUT" type="output"/>
+        <pin num="23" name="AVSS" type="power_in"/>
+        <pin num="24" name="REGCAPA" type="passive"/>
+        <pin num="25" name="PSW" type="passive"/>
+        <pin num="26" name="AVDD" type="power_in"/>
+        <pin num="27" name="~{SYNC}" type="input"/>
+        <pin num="28" name="DOUT/~{RDY}" type="output"/>
+        <pin num="29" name="DIN" type="input"/>
+        <pin num="30" name="SCLK" type="input"/>
+        <pin num="31" name="CLK" type="bidirectional"/>
+        <pin num="32" name="~{CS}" type="input"/>
+        <pin num="33" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="Conn_02x05_Odd_Even">
+      <description>Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x05_Odd_Even</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="FerriteBead">
+      <description>Ferrite bead</description>
+      <footprints>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+        <fp>*Ferrite*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">FB</field>
+        <field name="Value">FerriteBead</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Ferrite bead</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="OPEN_TEMP" part="MountingHole_Pad">
       <description>Mounting Hole with connection</description>
       <footprints>
@@ -387,6 +2967,135 @@ Removed</textvar>
         <pin num="1" name="1" type="input"/>
       </pins>
     </libpart>
+    <libpart lib="OPEN_TEMP" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="R_Pack04">
+      <description>4 resistor network, parallel topology</description>
+      <footprints>
+        <fp>DIP*</fp>
+        <fp>SOIC*</fp>
+        <fp>R*Array*Concave*</fp>
+        <fp>R*Array*Convex*</fp>
+        <fp>MSOP*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">RN</field>
+        <field name="Value">R_Pack04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">4 resistor network, parallel topology</field>
+      </fields>
+      <pins>
+        <pin num="1" name="R1.1" type="passive"/>
+        <pin num="2" name="R2.1" type="passive"/>
+        <pin num="3" name="R3.1" type="passive"/>
+        <pin num="4" name="R4.1" type="passive"/>
+        <pin num="5" name="R4.2" type="passive"/>
+        <pin num="6" name="R3.2" type="passive"/>
+        <pin num="7" name="R2.2" type="passive"/>
+        <pin num="8" name="R1.2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="SN74LVC2G04DBVR">
+      <description>Dual inverter gate, 1.65 V to 5.5 V, SOT-23-6</description>
+      <docs>https://www.ti.com/lit/ds/symlink/sn74lvc2g04.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">SN74LVC2G04DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lvc2g04.pdf</field>
+        <field name="Description">Dual inverter gate, 1.65 V to 5.5 V, SOT-23-6</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">SN74LVC2G04DBVR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="2A" type="input"/>
+        <pin num="4" name="2Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+        <pin num="6" name="1Y" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="TPD4E1U06DBVR">
+      <description>Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">TPD4E1U06DBVR</field>
+        <field name="Footprint">OPEN_TEMP:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf</field>
+        <field name="Description">Quad-channel ESD protection, 0.8 pF, 10 nA leakage, VRWM 5.5 V, SOT-23-6</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPD4E1U06DBVR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="D1+" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="D2+" type="passive"/>
+        <pin num="4" name="D2-" type="passive"/>
+        <pin num="5" name="NC" type="no_connect"/>
+        <pin num="6" name="D1-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="TPS7A9001DSKR">
+      <description>500 mA LDO, 1 % accuracy over line, load and temperature, 4.7 uVrms, adjustable, power good, WSON-10 2.5 x 2.5 mm (DSK)</description>
+      <docs>https://www.ti.com/lit/ds/symlink/tps7a90.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">TPS7A9001DSKR</field>
+        <field name="Footprint">OPEN_TEMP:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps7a90.pdf</field>
+        <field name="Description">500 mA LDO, 1 % accuracy over line, load and temperature, 4.7 uVrms, adjustable, power good, WSON-10 2.5 x 2.5 mm (DSK)</field>
+        <field name="Manufacturer_Name">Texas Instruments</field>
+        <field name="Manufacturer_Part_Number">TPS7A9001DSKR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT" type="power_out"/>
+        <pin num="2" name="OUT" type="passive"/>
+        <pin num="3" name="FB" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="PG" type="open_collector"/>
+        <pin num="6" name="SS_CTRL" type="input"/>
+        <pin num="7" name="EN" type="input"/>
+        <pin num="8" name="NR/SS" type="passive"/>
+        <pin num="9" name="IN" type="power_in"/>
+        <pin num="10" name="IN" type="passive"/>
+        <pin num="11" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="OPEN_TEMP" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
   </libparts>
   <libraries>
     <library logical="OPEN_TEMP">
@@ -394,11 +3103,395 @@ Removed</textvar>
     </library>
   </libraries>
   <nets>
-    <net code="1" name="GND" class="Default">
+    <net code="1" name="+3.0VA" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="26" pinfunction="AVDD_26" pintype="power_in"/>
+      <node ref="IC6" pin="1" pinfunction="OUT_1" pintype="power_out"/>
+      <node ref="IC6" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="+3.3V" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="FB1" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="2" pinfunction="IOVDD_2" pintype="power_in"/>
+      <node ref="IC6" pin="10" pinfunction="IN_10" pintype="passive"/>
+      <node ref="IC6" pin="7" pinfunction="EN_7" pintype="input"/>
+      <node ref="IC6" pin="9" pinfunction="IN_9" pintype="power_in"/>
+      <node ref="IC7" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/Project Architecture/AD7124-8_ADC/CAL_TAP" class="Default">
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="R40" pin="1" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/Project Architecture/AD7124-8_ADC/DIN" class="Default">
+      <node ref="IC1" pin="29" pinfunction="DIN_29" pintype="input"/>
+      <node ref="RN3" pin="3" pinfunction="R3.1_3" pintype="passive"/>
+    </net>
+    <net code="5" name="/Project Architecture/AD7124-8_ADC/DOUT" class="Default">
+      <node ref="IC1" pin="28" pinfunction="DOUT/~{RDY}_28" pintype="output"/>
+      <node ref="RN3" pin="4" pinfunction="R4.1_4" pintype="passive"/>
+    </net>
+    <net code="6" name="/Project Architecture/AD7124-8_ADC/SCLK" class="Default">
+      <node ref="IC1" pin="30" pinfunction="SCLK_30" pintype="input"/>
+      <node ref="RN3" pin="2" pinfunction="R2.1_2" pintype="passive"/>
+    </net>
+    <net code="7" name="/Project Architecture/AD7124-8_ADC/~{CS}" class="Default">
+      <node ref="IC1" pin="32" pinfunction="~{CS}_32" pintype="input"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="RN3" pin="1" pinfunction="R1.1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="/Project Architecture/AD7124-8_ADC/~{SYNC}" class="Default">
+      <node ref="IC1" pin="27" pinfunction="~{SYNC}_27" pintype="input"/>
+      <node ref="R29" pin="1" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/Project Architecture/Connectors/+3V3_J9" class="Default">
+      <node ref="FB1" pin="2" pintype="passive"/>
+      <node ref="IC9" pin="3" pinfunction="D2+_3" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+    </net>
+    <net code="10" name="/Project Architecture/Power_Supply/PG_3V0A" class="Default">
+      <node ref="IC6" pin="5" pinfunction="PG_5" pintype="open_collector"/>
+      <node ref="IC7" pin="1" pinfunction="1A_1" pintype="input"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="ADC_CAL" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="15" pinfunction="AIN9_15" pintype="input"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+    </net>
+    <net code="12" name="ADC_DIN" class="Default">
+      <node ref="IC8" pin="6" pinfunction="D1-_6" pintype="passive"/>
+      <node ref="J9" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
+      <node ref="RN3" pin="6" pinfunction="R3.2_6" pintype="passive"/>
+    </net>
+    <net code="13" name="ADC_DOUT_~{RDY}" class="Default">
+      <node ref="IC8" pin="3" pinfunction="D2+_3" pintype="passive"/>
+      <node ref="J9" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
+      <node ref="RN3" pin="5" pinfunction="R4.2_5" pintype="passive"/>
+    </net>
+    <net code="14" name="ADC_NTC1" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="4" pinfunction="AIN0_4" pintype="input"/>
+      <node ref="RN1" pin="8" pinfunction="R1.2_8" pintype="passive"/>
+    </net>
+    <net code="15" name="ADC_NTC2" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="5" pinfunction="AIN1_5" pintype="input"/>
+      <node ref="RN1" pin="7" pinfunction="R2.2_7" pintype="passive"/>
+    </net>
+    <net code="16" name="ADC_NTC3" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="6" pinfunction="AIN2_6" pintype="input"/>
+      <node ref="RN1" pin="6" pinfunction="R3.2_6" pintype="passive"/>
+    </net>
+    <net code="17" name="ADC_NTC4" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="7" pinfunction="AIN3_7" pintype="input"/>
+      <node ref="RN1" pin="5" pinfunction="R4.2_5" pintype="passive"/>
+    </net>
+    <net code="18" name="ADC_NTC5" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="8" pinfunction="AIN4_8" pintype="input"/>
+      <node ref="RN2" pin="8" pinfunction="R1.2_8" pintype="passive"/>
+    </net>
+    <net code="19" name="ADC_NTC6" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="9" pinfunction="AIN5_9" pintype="input"/>
+      <node ref="RN2" pin="7" pinfunction="R2.2_7" pintype="passive"/>
+    </net>
+    <net code="20" name="ADC_NTC7" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="10" pinfunction="AIN6_10" pintype="input"/>
+      <node ref="RN2" pin="6" pinfunction="R3.2_6" pintype="passive"/>
+    </net>
+    <net code="21" name="ADC_NTC8" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="11" pinfunction="AIN7_11" pintype="input"/>
+      <node ref="RN2" pin="5" pinfunction="R4.2_5" pintype="passive"/>
+    </net>
+    <net code="22" name="ADC_SCLK" class="Default">
+      <node ref="IC8" pin="1" pinfunction="D1+_1" pintype="passive"/>
+      <node ref="J9" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="RN3" pin="7" pinfunction="R2.2_7" pintype="passive"/>
+    </net>
+    <net code="23" name="ADC_~{CS}" class="Default">
+      <node ref="IC7" pin="3" pinfunction="2A_3" pintype="input"/>
+      <node ref="IC8" pin="4" pinfunction="D2-_4" pintype="passive"/>
+      <node ref="J9" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
+      <node ref="RN3" pin="8" pinfunction="R1.2_8" pintype="passive"/>
+    </net>
+    <net code="24" name="ADC_~{SYNC}" class="Default">
+      <node ref="IC9" pin="1" pinfunction="D1+_1" pintype="passive"/>
+      <node ref="J9" pin="10" pinfunction="Pin_10_10" pintype="passive"/>
+      <node ref="R29" pin="2" pintype="passive"/>
+    </net>
+    <net code="25" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="H1" pin="1" pinfunction="1_1" pintype="input"/>
       <node ref="H2" pin="1" pinfunction="1_1" pintype="input"/>
       <node ref="H3" pin="1" pinfunction="1_1" pintype="input"/>
       <node ref="H4" pin="1" pinfunction="1_1" pintype="input"/>
+      <node ref="IC1" pin="13" pinfunction="REFIN1(-)_13" pintype="input"/>
+      <node ref="IC1" pin="14" pinfunction="AIN8_14" pintype="input"/>
+      <node ref="IC1" pin="23" pinfunction="AVSS_23" pintype="power_in"/>
+      <node ref="IC1" pin="3" pinfunction="DGND_3" pintype="power_in"/>
+      <node ref="IC1" pin="33" pinfunction="EP_33" pintype="power_in"/>
+      <node ref="IC2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="IC3" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="IC4" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="IC5" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="IC6" pin="11" pinfunction="GND_11" pintype="passive"/>
+      <node ref="IC6" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="IC6" pin="6" pinfunction="SS_CTRL_6" pintype="input"/>
+      <node ref="IC7" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="IC8" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="IC9" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="J9" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J9" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="J9" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
+      <node ref="J9" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R40" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="26" name="NTC1_H" class="Default">
+      <node ref="IC2" pin="6" pinfunction="D1-_6" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="27" name="NTC1_L" class="Default">
+      <node ref="IC2" pin="1" pinfunction="D1+_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="RN1" pin="1" pinfunction="R1.1_1" pintype="passive"/>
+    </net>
+    <net code="28" name="NTC2_H" class="Default">
+      <node ref="IC2" pin="3" pinfunction="D2+_3" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="29" name="NTC2_L" class="Default">
+      <node ref="IC2" pin="4" pinfunction="D2-_4" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="RN1" pin="2" pinfunction="R2.1_2" pintype="passive"/>
+    </net>
+    <net code="30" name="NTC3_H" class="Default">
+      <node ref="IC3" pin="1" pinfunction="D1+_1" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="31" name="NTC3_L" class="Default">
+      <node ref="IC3" pin="6" pinfunction="D1-_6" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="RN1" pin="3" pinfunction="R3.1_3" pintype="passive"/>
+    </net>
+    <net code="32" name="NTC4_H" class="Default">
+      <node ref="IC3" pin="4" pinfunction="D2-_4" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="NTC4_L" class="Default">
+      <node ref="IC3" pin="3" pinfunction="D2+_3" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="RN1" pin="4" pinfunction="R4.1_4" pintype="passive"/>
+    </net>
+    <net code="34" name="NTC5_H" class="Default">
+      <node ref="IC4" pin="6" pinfunction="D1-_6" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="35" name="NTC5_L" class="Default">
+      <node ref="IC4" pin="1" pinfunction="D1+_1" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="RN2" pin="1" pinfunction="R1.1_1" pintype="passive"/>
+    </net>
+    <net code="36" name="NTC6_H" class="Default">
+      <node ref="IC4" pin="3" pinfunction="D2+_3" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="37" name="NTC6_L" class="Default">
+      <node ref="IC4" pin="4" pinfunction="D2-_4" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="RN2" pin="2" pinfunction="R2.1_2" pintype="passive"/>
+    </net>
+    <net code="38" name="NTC7_H" class="Default">
+      <node ref="IC5" pin="1" pinfunction="D1+_1" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+    </net>
+    <net code="39" name="NTC7_L" class="Default">
+      <node ref="IC5" pin="6" pinfunction="D1-_6" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="RN2" pin="3" pinfunction="R3.1_3" pintype="passive"/>
+    </net>
+    <net code="40" name="NTC8_H" class="Default">
+      <node ref="IC5" pin="4" pinfunction="D2-_4" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+    </net>
+    <net code="41" name="NTC8_L" class="Default">
+      <node ref="IC5" pin="3" pinfunction="D2+_3" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="RN2" pin="4" pinfunction="R4.1_4" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+    </net>
+    <net code="44" name="Net-(D2-K)" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="IC7" pin="6" pinfunction="1Y_6" pintype="output"/>
+    </net>
+    <net code="45" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R37" pin="2" pintype="passive"/>
+    </net>
+    <net code="46" name="Net-(IC1-REGCAPA)" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="24" pinfunction="REGCAPA_24" pintype="passive"/>
+    </net>
+    <net code="47" name="Net-(IC1-REGCAPD)" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="1" pinfunction="REGCAPD_1" pintype="passive"/>
+    </net>
+    <net code="48" name="Net-(IC6-FB)" class="Default">
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="IC6" pin="3" pinfunction="FB_3" pintype="input"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+    </net>
+    <net code="49" name="Net-(IC6-NR/SS)" class="Default">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="IC6" pin="8" pinfunction="NR/SS_8" pintype="passive"/>
+    </net>
+    <net code="50" name="Net-(IC7-2Y)" class="Default">
+      <node ref="IC7" pin="4" pinfunction="2Y_4" pintype="output"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+    </net>
+    <net code="51" name="Net-(R38-Pad2)" class="Default">
+      <node ref="R38" pin="2" pintype="passive"/>
+      <node ref="R39" pin="1" pintype="passive"/>
+    </net>
+    <net code="52" name="VEXC" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="12" pinfunction="REFIN1(+)_12" pintype="input"/>
+      <node ref="IC1" pin="22" pinfunction="REFOUT_22" pintype="output"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="53" name="unconnected-(IC1-AIN10-Pad16)" class="Default">
+      <node ref="IC1" pin="16" pinfunction="AIN10_16" pintype="input+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(IC1-AIN11-Pad17)" class="Default">
+      <node ref="IC1" pin="17" pinfunction="AIN11_17" pintype="input+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(IC1-AIN12-Pad18)" class="Default">
+      <node ref="IC1" pin="18" pinfunction="AIN12_18" pintype="input+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(IC1-AIN13-Pad19)" class="Default">
+      <node ref="IC1" pin="19" pinfunction="AIN13_19" pintype="input+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(IC1-AIN14/REFIN2(+)-Pad20)" class="Default">
+      <node ref="IC1" pin="20" pinfunction="AIN14/REFIN2(+)_20" pintype="input+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(IC1-AIN15/REFIN2(-)-Pad21)" class="Default">
+      <node ref="IC1" pin="21" pinfunction="AIN15/REFIN2(-)_21" pintype="input+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(IC1-CLK-Pad31)" class="Default">
+      <node ref="IC1" pin="31" pinfunction="CLK_31" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(IC1-PSW-Pad25)" class="Default">
+      <node ref="IC1" pin="25" pinfunction="PSW_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(IC2-NC-Pad5)" class="Default">
+      <node ref="IC2" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(IC3-NC-Pad5)" class="Default">
+      <node ref="IC3" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(IC4-NC-Pad5)" class="Default">
+      <node ref="IC4" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(IC5-NC-Pad5)" class="Default">
+      <node ref="IC5" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(IC8-NC-Pad5)" class="Default">
+      <node ref="IC8" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(IC9-D1--Pad6)" class="Default">
+      <node ref="IC9" pin="6" pinfunction="D1-_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(IC9-D2--Pad4)" class="Default">
+      <node ref="IC9" pin="4" pinfunction="D2-_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(IC9-NC-Pad5)" class="Default">
+      <node ref="IC9" pin="5" pinfunction="NC_5" pintype="no_connect"/>
     </net>
   </nets>
 </export>

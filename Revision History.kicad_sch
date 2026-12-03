@@ -83,8 +83,7 @@
 	)
 	(polyline
 		(pts
-			(xy 289.56 39.37)
-			(xy 289.56 240.03)
+			(xy 289.56 39.37) (xy 289.56 240.03)
 		)
 		(stroke
 			(width 0.3)
@@ -95,32 +94,18 @@
 	)
 	(polyline
 		(pts
-			(xy 208.28 39.37)
-			(xy 208.28 240.03)
+			(xy 127 39.37) (xy 127 240.03)
 		)
 		(stroke
 			(width 0.3)
 			(type solid)
 			(color 190 190 190 1)
 		)
-		(uuid "ea2009a9-6311-406f-8af0-a9939f1c2f03")
+		(uuid "66ff4a4a-8ea8-41e2-becf-7e9b2554e3f2")
 	)
 	(polyline
 		(pts
-			(xy 370.84 39.37)
-			(xy 370.84 240.03)
-		)
-		(stroke
-			(width 0.3)
-			(type solid)
-			(color 190 190 190 1)
-		)
-		(uuid "e617c0f3-ba45-4ca0-afc8-ffc288005125")
-	)
-	(polyline
-		(pts
-			(xy 45.72 39.37)
-			(xy 45.72 240.03)
+			(xy 45.72 39.37) (xy 45.72 240.03)
 		)
 		(stroke
 			(width 0.3)
@@ -131,14 +116,24 @@
 	)
 	(polyline
 		(pts
-			(xy 127 39.37)
-			(xy 127 240.03)
+			(xy 370.84 39.37) (xy 370.84 240.03)
 		)
 		(stroke
 			(width 0.3)
 			(type solid)
 			(color 190 190 190 1)
 		)
-		(uuid "66ff4a4a-8ea8-41e2-becf-7e9b2554e3f2")
+		(uuid "e617c0f3-ba45-4ca0-afc8-ffc288005125")
+	)
+	(polyline
+		(pts
+			(xy 208.28 39.37) (xy 208.28 240.03)
+		)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 190 190 190 1)
+		)
+		(uuid "ea2009a9-6311-406f-8af0-a9939f1c2f03")
 	)
 )

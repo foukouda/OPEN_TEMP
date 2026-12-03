@@ -11,6 +11,656 @@
 		(company "${COMPANY}")
 	)
 	(lib_symbols)
+	(polyline
+		(pts
+			(xy 40 154) (xy 40 176) (xy 62 176)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 42 120 214 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0a7fcb6d-046d-55d4-a7a0-9e8cc3275851")
+	)
+	(polyline
+		(pts
+			(xy 367.8 69.99) (xy 370 69) (xy 367.8 68.01)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "19d332d1-b79a-5254-b57f-cfc7938bedd4")
+	)
+	(polyline
+		(pts
+			(xy 89.8 69.99) (xy 92 69) (xy 89.8 68.01)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1efd60b0-8654-5cfe-831c-06ed05df5f1a")
+	)
+	(polyline
+		(pts
+			(xy 56 176) (xy 62 176) (xy 59.8 176.99) (xy 62 176) (xy 59.8 175.01)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 42 120 214 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "213e14ba-5727-5b30-96cb-305eb6bb71e8")
+	)
+	(polyline
+		(pts
+			(xy 142 69) (xy 162 69) (xy 159.8 69.99) (xy 162 69) (xy 159.8 68.01)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 74 153 204 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "38248482-205b-5732-b933-a592b608fe39")
+	)
+	(polyline
+		(pts
+			(xy 360.2 68.01) (xy 358 69) (xy 360.2 69.99)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "45e93a08-f0d0-594d-a3a0-9b6a2e532e9d")
+	)
+	(polyline
+		(pts
+			(xy 220 69) (xy 236 69) (xy 233.8 69.99) (xy 236 69) (xy 233.8 68.01)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 74 153 204 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8830a127-a547-5c78-ae15-015323fdcc82")
+	)
+	(polyline
+		(pts
+			(xy 288 69) (xy 312 69) (xy 309.8 69.99) (xy 312 69) (xy 309.8 68.01)
+		)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 74 153 204 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ac75b52e-8bb9-5e0c-9567-be85a07f6792")
+	)
+	(polyline
+		(pts
+			(xy 112 176) (xy 330 176) (xy 330 140) (xy 330.99 142.2) (xy 330 140) (xy 329.01 142.2)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 27 175 122 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bcec053d-eeaf-518f-9697-de9b19a4b174")
+	)
+	(polyline
+		(pts
+			(xy 312 120) (xy 166 120) (xy 166 82) (xy 166.99 84.2) (xy 166 82) (xy 165.01 84.2)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 237 161 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ed2f3e73-b4d4-53b2-a810-0b2c246d3c6d")
+	)
+	(polyline
+		(pts
+			(xy 30 154) (xy 345 154) (xy 345 140) (xy 345.99 142.2) (xy 345 140) (xy 344.01 142.2)
+		)
+		(stroke
+			(width 0.9)
+			(type solid)
+			(color 42 120 214 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f104abff-a16a-5aa6-9909-9d98d954d9b3")
+	)
+	(text "Channels:"
+		(exclude_from_sim no)
+		(at 320 188 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "048ecff2-8b92-5317-a21d-87ad1644deae")
+	)
+	(text "POWER SUPPLY"
+		(exclude_from_sim no)
+		(at 30 146 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 150 110 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ff8573a-d486-54f1-abb2-441d7ca4eab4")
+	)
+	(text "NTC CHANNELS  (x8)"
+		(exclude_from_sim no)
+		(at 162 54 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 74 153 204 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "211eea0b-8954-5d06-adaf-c49c01c974ea")
+	)
+	(text "AIN0 … AIN7"
+		(exclude_from_sim no)
+		(at 300 67.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify bottom)
+		)
+		(uuid "21b6ab49-b788-5713-bc72-0d720b5911ef")
+	)
+	(text "IC1 AVDD (2.9 … 3.6 V in full power mode)"
+		(exclude_from_sim no)
+		(at 134 174.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "25b0f561-8a8d-5c82-844e-22c903a2b74b")
+	)
+	(text "ADC:"
+		(exclude_from_sim no)
+		(at 320 224 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "27bbce9f-0b81-588d-90bb-bd0883ba1f4e")
+	)
+	(text "INPUTS"
+		(exclude_from_sim no)
+		(at 92 54 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 122 82 170 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "34c821aa-f521-5195-864f-44989e3deb6d")
+	)
+	(text "Range:"
+		(exclude_from_sim no)
+		(at 320 200 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3615eb21-ea18-57ab-ad30-65e8098ff67f")
+	)
+	(text "pins 1, 2"
+		(exclude_from_sim no)
+		(at 152 67.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify bottom)
+		)
+		(uuid "5750e639-2b9a-5577-8f1b-8a7805438452")
+	)
+	(text "SPI mode 3, ≤ 5 MHz"
+		(exclude_from_sim no)
+		(at 345 230 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "59fa4d75-73ef-555e-abcd-c320406dab83")
+	)
+	(text "Rref, AINCOM (AIN8) and REFIN1(−) return to the same GND plane (one via)"
+		(exclude_from_sim no)
+		(at 172 92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 105 105 105 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "61ce4530-7826-5bf0-b484-32de9140de8d")
+	)
+	(text "SPI"
+		(exclude_from_sim no)
+		(at 364 67.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify bottom)
+		)
+		(uuid "6d33f6d6-a1b5-5754-a0b9-54c96ccea3c1")
+	)
+	(text "3.3 V, ≤ 10 mA"
+		(exclude_from_sim no)
+		(at 345 218 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "71a42fa1-72b5-55a8-9688-7a1101149dc5")
+	)
+	(text "−30 … +155 °C (probe limit)"
+		(exclude_from_sim no)
+		(at 345 200 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7512674a-836e-55f9-9af6-8d8aefe08d21")
+	)
+	(text "PROBES  (x8)"
+		(exclude_from_sim no)
+		(at 30 54 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 110 110 110 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "766569a9-db73-5900-aca9-90105a2690a0")
+	)
+	(text "ACQUISITION"
+		(exclude_from_sim no)
+		(at 312 54 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 26 150 30 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b12ff96-599e-5282-9e67-0d6eebf9a408")
+	)
+	(text "Method:"
+		(exclude_from_sim no)
+		(at 320 206 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8639bb99-e252-5b3d-b017-87038387ad5f")
+	)
+	(text "8 NTC + 1 check channel"
+		(exclude_from_sim no)
+		(at 345 188 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "870abcfb-685b-52d1-b9ba-a1bd23a963fb")
+	)
+	(text "IC1 IOVDD (host logic level), IC7, LEDs D1 … D3"
+		(exclude_from_sim no)
+		(at 250 152.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d4220cf-1e04-5cd2-8420-c6c4e2bc79d6")
+	)
+	(text "Interface:"
+		(exclude_from_sim no)
+		(at 320 230 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "97d97b57-b1a7-5368-a38c-f171b5c9fe16")
+	)
+	(text "ratiometric, VEXC = 2.5 V"
+		(exclude_from_sim no)
+		(at 345 206 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "aeb4175f-f1bc-585b-a177-cbed287bc0ee")
+	)
+	(text "2-wire cable"
+		(exclude_from_sim no)
+		(at 84 67.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify bottom)
+		)
+		(uuid "b18e4162-0457-56f7-b990-56b26b72c31d")
+	)
+	(text "IC1 REFOUT (0.1 µF), also REFIN1(+) by a Kelvin trace  ·  ≤ 1.9 mA, 10 mA max"
+		(exclude_from_sim no)
+		(at 172 124 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "b9d6d78a-9916-58df-b8a3-fb93a3ee8c64")
+	)
+	(text "≤ 142 µW per probe"
+		(exclude_from_sim no)
+		(at 345 212 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8a298d3-9cde-505a-a433-ff5de858ca5c")
+	)
+	(text "Supply:"
+		(exclude_from_sim no)
+		(at 320 218 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca6d042d-d0c2-5971-bd49-09e357b723d8")
+	)
+	(text "AD7124-8, 24 bit Σ-Δ"
+		(exclude_from_sim no)
+		(at 345 224 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd31bc2f-fd0a-5336-8949-8ae15f07d619")
+	)
+	(text "+3.0VA"
+		(exclude_from_sim no)
+		(at 116 174.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 27 175 122 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce161dbe-4587-5a16-a601-f7a91168443d")
+	)
+	(text "NTC 10 kΩ ±1 %"
+		(exclude_from_sim no)
+		(at 345 194 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0478027-084d-58ba-b134-597924c1f2f4")
+	)
+	(text "from the host (J9 pin 1)"
+		(exclude_from_sim no)
+		(at 46 152.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6ad3df1-50c8-5aea-ae57-bd4a3c317a15")
+	)
+	(text "Channel n: NTC n on Jn  →  TAPn  →  AIN(n−1),  n = 1 … 8"
+		(exclude_from_sim no)
+		(at 172 88 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 105 105 105 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8c0505a-2a46-5af7-aa1e-b85b0dfbde15")
+	)
+	(text "Self-heating:"
+		(exclude_from_sim no)
+		(at 320 212 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d935586b-d14f-50b8-942f-727b81220a30")
+	)
+	(text "VEXC  2.5 V"
+		(exclude_from_sim no)
+		(at 172 118.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 237 161 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8c8961c-c9e3-5813-b99c-4c1538dd3488")
+	)
+	(text "+3.3V"
+		(exclude_from_sim no)
+		(at 31 152.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(bold yes)
+				(color 42 120 214 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef59a3e5-5bec-54af-a9ac-576d05cfba52")
+	)
+	(text "Probes:"
+		(exclude_from_sim no)
+		(at 320 194 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f65f0f48-f3c1-5799-a9f6-386781f19fbd")
+	)
+	(text "TAP1 … 8"
+		(exclude_from_sim no)
+		(at 228 67.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify bottom)
+		)
+		(uuid "f7c9f7a3-f417-5a7e-9747-3624083a4c48")
+	)
+	(text_box "DESIGN NOTE   ·   MESURE RATIOMÉTRIQUE"
+		(exclude_from_sim no)
+		(at 27.94 196.85 0)
+		(size 180.34 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 205 100 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "12448a6c-8ebc-580f-865f-6b43c84f8958")
+	)
 	(text_box "[${#}] ${TITLE}"
 		(exclude_from_sim no)
 		(at 144.78 20.32 0)
@@ -34,100 +684,10 @@
 		)
 		(uuid "5ce41562-edb7-48c3-bec3-c51eda1ace85")
 	)
-	(text_box "SCHÉMA BLOC   ·   CHAÎNE PRINCIPALE   ·   PRÉLIMINAIRE"
+	(text_box "RN1, RN2 / C1 … C8  (x8)\n1 kΩ, 100 nF C0G\n\n-3 dB from 150 Hz (-30 °C)\nto 780 Hz (155 °C)"
 		(exclude_from_sim no)
-		(at 27.94 39.37 0)
-		(size 373.38 6.35)
-		(margins 1.6 1.6 1.6 1.6)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 162 22 34 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(thickness 0.36)
-				(bold yes)
-				(color 255 255 255 1)
-			)
-			(justify left)
-		)
-		(uuid "fee2aa74-f88d-4bef-9a4e-7f4d11553945")
-	)
-	(text "INPUTS"
-		(exclude_from_sim no)
-		(at 30 55 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.2 2.2)
-				(bold yes)
-				(color 122 82 170 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "01ae33ea-8e75-4a2f-8c2e-509b372bf7a2")
-	)
-	(text_box "J?  input connectors\nchannels 1 ... N"
-		(exclude_from_sim no)
-		(at 30 58 0)
-		(size 46 24)
-		(margins 1.5 1.5 1.5 1.5)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 122 82 170 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 255 255 255 1)
-			)
-		)
-		(uuid "77588f3b-b66d-4951-9482-1d2c0745cb56")
-	)
-	(polyline
-		(pts
-			(xy 76 70)
-			(xy 92 70)
-			(xy 89.8 70.99)
-			(xy 92 70)
-			(xy 89.8 69.01)
-		)
-		(stroke
-			(width 0.9)
-			(type solid)
-			(color 122 82 170 1)
-		)
-		(uuid "fc6b4a60-1c87-4934-8844-9de9814b042d")
-	)
-	(text "FRONT-END  (x N)"
-		(exclude_from_sim no)
-		(at 92 55 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.2 2.2)
-				(bold yes)
-				(color 74 153 204 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "275261eb-1e51-4f66-a955-7c2c1e03300d")
-	)
-	(text_box "Signal conditioning\nto be defined"
-		(exclude_from_sim no)
-		(at 92 58 0)
-		(size 52 24)
+		(at 236 56 0)
+		(size 52 26)
 		(margins 1.5 1.5 1.5 1.5)
 		(stroke
 			(width -0.0001)
@@ -144,91 +704,12 @@
 				(color 255 255 255 1)
 			)
 		)
-		(uuid "c7499401-b33d-4540-80ac-f19de03e0cf6")
+		(uuid "6606a8b5-ddbe-5cf3-a497-385543b7fe85")
 	)
-	(polyline
-		(pts
-			(xy 144 70)
-			(xy 160 70)
-			(xy 157.8 70.99)
-			(xy 160 70)
-			(xy 157.8 69.01)
-		)
-		(stroke
-			(width 0.5)
-			(type solid)
-			(color 74 153 204 1)
-		)
-		(uuid "e21bbfdb-2a73-4d2e-9ac8-6b0b8fbc03a9")
-	)
-	(text_box "RC input filter\nanti-aliasing, ESD"
+	(text_box "IC1\nAD7124-8BCPZ\n\n24 bit Σ-Δ\nLFCSP-32\n\n8 pseudo-diff. inputs\nAIN0 … AIN7\nAINCOM = AIN8\nAIN9 = check channel\n\nREFIN1 = VEXC\nratiometric\n\nREFOUT 2.5 V\n= VEXC"
 		(exclude_from_sim no)
-		(at 160 58 0)
-		(size 52 24)
-		(margins 1.5 1.5 1.5 1.5)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 74 153 204 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 255 255 255 1)
-			)
-		)
-		(uuid "3410ac4b-002a-45b4-bb37-b9280db720bf")
-	)
-	(polyline
-		(pts
-			(xy 212 70)
-			(xy 240 70)
-			(xy 237.8 70.99)
-			(xy 240 70)
-			(xy 237.8 69.01)
-		)
-		(stroke
-			(width 0.5)
-			(type solid)
-			(color 74 153 204 1)
-		)
-		(uuid "302402e5-1880-4846-8027-a6b1b424e160")
-	)
-	(text "IN0 ... INn"
-		(exclude_from_sim no)
-		(at 226 68.5 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6 1.6)
-				(color 0 0 0 1)
-			)
-			(justify bottom)
-		)
-		(uuid "f2a95f11-823a-4fee-b7a0-ed6177d515b5")
-	)
-	(text "MAIN FUNCTION"
-		(exclude_from_sim no)
-		(at 240 55 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.2 2.2)
-				(bold yes)
-				(color 26 150 30 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "aeae0f48-cb66-454e-8e5d-d5c35651793a")
-	)
-	(text_box "IC1\nMAIN IC\n\nfunction\nkey figures\nto be defined"
-		(exclude_from_sim no)
-		(at 240 58 0)
-		(size 52 56)
+		(at 312 56 0)
+		(size 46 84)
 		(margins 1.5 1.5 1.5 1.5)
 		(stroke
 			(width -0.0001)
@@ -242,178 +723,16 @@
 			(font
 				(face "Arial")
 				(size 2.2 2.2)
+				(bold yes)
 				(color 255 255 255 1)
 			)
 		)
-		(uuid "88ec7583-d54a-4b4d-b3af-801ba8513dfd")
+		(uuid "66735c52-4460-5bce-b99c-f92d8ee7f469")
 	)
-	(polyline
-		(pts
-			(xy 292 72)
-			(xy 318 72)
-			(xy 315.8 72.99)
-			(xy 318 72)
-			(xy 315.8 71.01)
-		)
-		(stroke
-			(width 0.5)
-			(type solid)
-			(color 110 110 110 1)
-		)
-		(uuid "d17c9456-8271-433d-bb19-ee39ee4fc253")
-	)
-	(polyline
-		(pts
-			(xy 294.2 71.01)
-			(xy 292 72)
-			(xy 294.2 72.99)
-		)
-		(stroke
-			(width 0.5)
-			(type solid)
-			(color 110 110 110 1)
-		)
-		(uuid "605bf093-3fe4-4897-8377-5a6f7c148eb3")
-	)
-	(text "SPI"
+	(text_box "IC6  TPS7A90\nLDO ±1 %, 4.7 µVrms\n+3.3V → +3.0VA"
 		(exclude_from_sim no)
-		(at 305 70.5 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-				(color 0 0 0 1)
-			)
-			(justify bottom)
-		)
-		(uuid "2553b1cd-dc37-4e7c-822e-be3e771c81d0")
-	)
-	(text "bus lines\nto be defined"
-		(exclude_from_sim no)
-		(at 305 74 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.4 1.4)
-				(color 0 0 0 1)
-			)
-			(justify top)
-		)
-		(uuid "8d085b4d-6d28-4853-bdd2-8c32a05d17d6")
-	)
-	(text_box "Host MCU\n\nbus master\nsupply"
-		(exclude_from_sim no)
-		(at 318 58 0)
-		(size 44 30)
-		(margins 1.5 1.5 1.5 1.5)
-		(stroke
-			(width 0.3)
-			(type solid)
-			(color 110 110 110 1)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 110 110 110 1)
-			)
-		)
-		(uuid "2f4c1dd1-a091-47be-a8a3-52298a727561")
-	)
-	(polyline
-		(pts
-			(xy 330 88)
-			(xy 330 106)
-			(xy 292 106)
-			(xy 294.2 105.01)
-			(xy 292 106)
-			(xy 294.2 106.99)
-		)
-		(stroke
-			(width 0.6)
-			(type solid)
-			(color 42 120 214 1)
-		)
-		(uuid "60432249-b7f2-465c-9b08-3e400ff2727a")
-	)
-	(text "IOVDD"
-		(exclude_from_sim no)
-		(at 296 105 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(bold yes)
-				(color 42 120 214 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d2ddb6ad-d8b3-4e0b-8c4f-9c9a2331d5aa")
-	)
-	(text "POWER SUPPLY"
-		(exclude_from_sim no)
-		(at 30 128 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.2 2.2)
-				(bold yes)
-				(color 150 110 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2b858883-ca84-43ae-8d12-1753b4050320")
-	)
-	(text "Host supply"
-		(exclude_from_sim no)
-		(at 31 139 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.2 2.2)
-				(bold yes)
-				(color 42 120 214 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2a6a0f7a-e651-4f31-ad8e-f8f5a518532e")
-	)
-	(text "voltage to be defined"
-		(exclude_from_sim no)
-		(at 31 143 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6 1.6)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "66d57e8b-14fd-4057-956f-91737de16d1e")
-	)
-	(polyline
-		(pts
-			(xy 56 140)
-			(xy 68 140)
-			(xy 65.8 140.99)
-			(xy 68 140)
-			(xy 65.8 139.01)
-		)
-		(stroke
-			(width 0.9)
-			(type solid)
-			(color 42 120 214 1)
-		)
-		(uuid "2a73a1f1-55ef-4d35-8db6-e55fca0d315f")
-	)
-	(text_box "AVDD regulator\nlow-noise, to be defined"
-		(exclude_from_sim no)
-		(at 68 130 0)
-		(size 52 20)
+		(at 62 165 0)
+		(size 50 22)
 		(margins 1.5 1.5 1.5 1.5)
 		(stroke
 			(width -0.0001)
@@ -430,98 +749,7 @@
 				(color 0 0 0 1)
 			)
 		)
-		(uuid "32f9e1c8-921c-416a-a3f9-8769f89b6e12")
-	)
-	(polyline
-		(pts
-			(xy 120 140)
-			(xy 266 140)
-			(xy 266 114)
-			(xy 266.99 116.2)
-			(xy 266 114)
-			(xy 265.01 116.2)
-		)
-		(stroke
-			(width 0.9)
-			(type solid)
-			(color 27 175 122 1)
-		)
-		(uuid "b41c97c1-e56c-466b-bea8-28e3bb3e66e3")
-	)
-	(text "AVDD"
-		(exclude_from_sim no)
-		(at 200 138.5 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2.2 2.2)
-				(bold yes)
-				(color 27 175 122 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "884ec305-6094-4a4b-8b66-7898d0da4a75")
-	)
-	(text "IC1 analog supply, range to be defined"
-		(exclude_from_sim no)
-		(at 200 141.5 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6 1.6)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "f78c26db-5690-4101-9d73-c4b76dbf2a0c")
-	)
-	(text_box "NOTE"
-		(exclude_from_sim no)
-		(at 30 176.53 0)
-		(size 120 6.35)
-		(margins 1.6 1.6 1.6 1.6)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 205 100 0 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(thickness 0.36)
-				(bold yes)
-				(color 255 255 255 1)
-			)
-			(justify left)
-		)
-		(uuid "366e35a5-0196-44b2-b2a5-9d7a75c0a1c4")
-	)
-	(text_box "Schéma bloc préliminaire, dessiné avant le schéma. À redessiner à partir du vrai design : références, valeurs et gains tirés du schéma (README, DESIGN REVIEW)."
-		(exclude_from_sim no)
-		(at 30 182.88 0)
-		(size 120 14)
-		(margins 1.3525 1.3525 1.3525 1.3525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 253 241 226 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.6 1.6)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "b059308d-4925-4996-8663-c66eba40ae59")
+		(uuid "80170a03-f1bf-5a73-b018-5ba6884736c5")
 	)
 	(text_box "SPÉCIFICATIONS CIBLES"
 		(exclude_from_sim no)
@@ -546,162 +774,223 @@
 			)
 			(justify left)
 		)
-		(uuid "92d97c01-6cd1-422a-87ca-6676cb87d8e5")
+		(uuid "a74ae277-ba81-5855-91f2-5f2795cb3be6")
 	)
-	(text "Inputs:"
+	(text_box "SCHÉMA BLOC   ·   8 VOIES NTC RATIOMÉTRIQUES   ·   ALIMENTATION ET INTERFACE HÔTE"
 		(exclude_from_sim no)
-		(at 320 190 0)
+		(at 27.94 39.37 0)
+		(size 373.38 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 162 22 34 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "ab430231-fe4d-51cd-a302-862e7fcb93b8")
+	)
+	(text_box "CALCULS & BUDGET"
+		(exclude_from_sim no)
+		(at 212.09 196.85 0)
+		(size 101.6 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 46 125 50 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "ae7483c7-329b-58f4-900a-d3dbdc3e30ba")
+	)
+	(text_box "Host interface\nJ9, 2x5 2.54 mm\n(Dupont)\n\nSPI mode 3\n≤ 5 MHz\n\nSCLK, DIN,\nDOUT/RDY,\nCS, SYNC\n\nESD IC8, IC9\n+3.3V via FB1"
+		(exclude_from_sim no)
+		(at 370 56 0)
+		(size 30 46)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.3)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
 		(effects
 			(font
 				(face "Arial")
 				(size 2 2)
-				(color 0 0 0 1)
+				(color 110 110 110 1)
 			)
-			(justify left bottom)
 		)
-		(uuid "d73b4a2b-ff0a-4350-b1fc-85a8653af462")
+		(uuid "b0d67a2b-1575-5669-8c71-2e7f983405c6")
 	)
-	(text "to be defined"
+	(text_box "J1 … J8  JST PH 2 mm\nB2B-PH-K-S, 2 pins\n\nESD: IC2 … IC5\nTPD4E1U06, 16 lines"
 		(exclude_from_sim no)
-		(at 345 190 0)
+		(at 92 56 0)
+		(size 50 26)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 122 82 170 1)
+		)
 		(effects
 			(font
 				(face "Arial")
 				(size 2 2)
-				(color 0 0 0 1)
+				(color 255 255 255 1)
 			)
-			(justify left bottom)
 		)
-		(uuid "4679e620-832d-46a8-9ef3-f35a8b6cf342")
+		(uuid "e6d73ae3-8b3f-5536-a471-ea4a0b3075ba")
 	)
-	(text "Channels:"
+	(text_box "NTC probes  x8\n(external)\n\nTDK B57861S0103F040\nor Murata NXFT15XH103FA2B\n10 kΩ ±1 %"
 		(exclude_from_sim no)
-		(at 320 196 0)
+		(at 30 56 0)
+		(size 46 26)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width 0.3)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(fill
+			(type none)
+		)
 		(effects
 			(font
 				(face "Arial")
 				(size 2 2)
+				(color 110 110 110 1)
+			)
+		)
+		(uuid "ed3e2625-45ee-5e48-a697-325b8b213e4d")
+	)
+	(text_box "• Mesure ratiométrique : la même tension VEXC (REFOUT de IC1, 2.5 V) alimente les 8 demi-ponts et sert de référence (REFIN1). Le code ne dépend que des résistances : RNTC = Rref × (2^24 / code − 1) − Rs. La valeur et la dérive de la référence s'annulent.\n• NTC en haut, Rref en bas : à chaud, TAP monte vers 2.24 V au lieu de tomber vers 0 V. L'entrée tamponnée de IC1 demande AVSS + 0.1 V … AVDD − 0.1 V (Table 3). NTC en bas, la voie sortirait de cette plage dès 114 °C (TDK) ; NTC en haut, la limite passe à −32 °C au froid, et à chaud c'est la sonde qui limite (155 °C).\n• Rs 1.00 kΩ : si le fil côté VEXC touche la masse, le courant reste à 2.5 mA (REFOUT : 10 mA max). Valeur connue à 0.05 %, retirée par le firmware.\n• Auto-échauffement : P = RNTC × I² ≤ 2.5² / (4 × 11 kΩ) = 142 µW (à 25 °C), 31 µW à 100 °C.\n• AINM = AIN8 relié à GND, tampon AIN_BUFM coupé (0 V est hors de la plage tamponnée) ; AIN_BUFP et REF_BUFP actifs.\n• Sondes : TDK B57861S (B25/100 = 3988, jusqu'à 155 °C) pour le moteur ; Murata NXFT15 (B25/50 = 3380, jusqu'à 125 °C) pour l'ESC et la batterie. Repères de pièces provisoires, fixés au dessin du schéma."
+		(exclude_from_sim no)
+		(at 27.94 203.2 0)
+		(size 180.34 27.94)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 253 241 226 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
 				(color 0 0 0 1)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "39d662c5-938b-443c-842d-535196384d5d")
+		(uuid "f454f14e-16a9-524e-98cb-4707971314f6")
 	)
-	(text "to be defined"
+	(text_box "Plage de TAP (TDK, Rref 10 kΩ, Rs 1 kΩ)\n   TAP = 2.5 V × 10 kΩ / (11 kΩ + RNTC)\n   −30 °C : 206 kΩ → 0.115 V   ·   150 °C : 192 Ω → 2.234 V\nCharge de VEXC\n   8 × 2.5 V / 11 kΩ + 2.5 V / 21 kΩ (contrôle) = 1.94 mA max\n   fil VEXC à la masse : 2.5 mA + 7 × 0.23 mA + 0.12 mA = 4.2 mA\nFiltre d'entrée\n   f = 1 / (2π × (1 kΩ + Rref || (Rs + RNTC)) × 100 nF)\n   = 150 Hz (−30 °C) … 780 Hz (155 °C)\nSensibilité : 25.4 mV/°C à 25 °C, 0.85 mV/°C à 150 °C"
 		(exclude_from_sim no)
-		(at 345 196 0)
+		(at 212.09 203.2 0)
+		(size 101.6 33.02)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 232 245 233 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f79b1467-12cd-5573-be9d-daaa9e92defc")
+	)
+	(text_box "Half-bridge, from VEXC:\nR1 … R8  Rs 1.00 kΩ 0.05 %\n→ NTC (J pin 1 → pin 2) → TAP\nR9 … R16  Rref 10.0 kΩ 0.05 %\n\nratio = Rref / (Rref + Rs + RNTC)"
+		(exclude_from_sim no)
+		(at 162 56 0)
+		(size 58 26)
+		(margins 1.5 1.5 1.5 1.5)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 74 153 204 1)
+		)
 		(effects
 			(font
 				(face "Arial")
 				(size 2 2)
-				(color 0 0 0 1)
+				(color 255 255 255 1)
 			)
-			(justify left bottom)
 		)
-		(uuid "80b419b3-a1c6-4f0f-b5d2-c6f3b0b4001f")
+		(uuid "ff81612a-53f4-5967-91a5-2b33c96f0d47")
 	)
-	(text "Main IC:"
-		(exclude_from_sim no)
-		(at 320 202 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
+	(polyline
+		(pts
+			(xy 318 236.22) (xy 400 236.22)
 		)
-		(uuid "f06890d9-4e76-4933-85fe-0477bff96b08")
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "92b18d83-c068-5bc8-8e1e-7dfbceed2224")
 	)
-	(text "to be defined"
-		(exclude_from_sim no)
-		(at 345 202 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
+	(polyline
+		(pts
+			(xy 76 69) (xy 92 69)
 		)
-		(uuid "223d0e40-7efd-4b1c-80ae-11b1ca1554ab")
+		(stroke
+			(width 0.5)
+			(type dash)
+			(color 110 110 110 1)
+		)
+		(uuid "9d0d583c-6e39-5e95-9286-b7dbbc688fd8")
 	)
-	(text "Interface:"
-		(exclude_from_sim no)
-		(at 320 208 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
+	(polyline
+		(pts
+			(xy 358 69) (xy 370 69)
 		)
-		(uuid "a36e8f5d-b985-4c1b-b8fa-3f0afdef9f9d")
-	)
-	(text "SPI"
-		(exclude_from_sim no)
-		(at 345 208 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
+		(stroke
+			(width 0.5)
+			(type dash)
+			(color 110 110 110 1)
 		)
-		(uuid "35c030e8-b074-4d13-8548-4b7d9eca73f6")
-	)
-	(text "Supply:"
-		(exclude_from_sim no)
-		(at 320 214 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d11006ae-653d-4516-ad4d-d6ace2464ae4")
-	)
-	(text "to be defined"
-		(exclude_from_sim no)
-		(at 345 214 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "ec13a39a-e2f7-459b-a329-ead08dbc6dbc")
-	)
-	(text "Accuracy:"
-		(exclude_from_sim no)
-		(at 320 220 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0f3c63ba-1ac4-4578-ac1a-e98cc15427f5")
-	)
-	(text "to be defined"
-		(exclude_from_sim no)
-		(at 345 220 0)
-		(effects
-			(font
-				(face "Arial")
-				(size 2 2)
-				(color 0 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3d2108b-cd92-4ee6-b331-5ce7f4f05daf")
+		(uuid "d3d0635a-06a0-5e47-98b5-1cde32737ed2")
 	)
 )

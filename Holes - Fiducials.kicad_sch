@@ -216,12 +216,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -297,30 +292,28 @@
 		)
 		(uuid "f0dc32ec-b585-45e5-b8f2-9fc1b2db514c")
 	)
-	(text_box "TEST POINTS"
+	(text_box "• Empreinte MountingHole_3.2mm_M3_Pad_Via : perçage 3.2 mm, pastille Ø6.4 mm, 8 vias Ø0.5 mm autour pour relier toutes les couches.\n• Reliés au GND : la vis met la masse de la carte au potentiel du support. Pour garder une masse flottante, utiliser des entretoises isolantes.\n• Fiducials : aucun pour l'instant ; à ajouter (3 en coin, 1 mm de cuivre, 2 mm d'ouverture de vernis) si l'assembleur les demande."
 		(exclude_from_sim no)
-		(at 45.72 243 0)
-		(size 172.72 6.35)
-		(margins 1.6 1.6 1.6 1.6)
+		(at 270.51 63.34 0)
+		(size 102.87 22)
+		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
 			(type solid)
 		)
 		(fill
 			(type color)
-			(color 106 27 154 1)
+			(color 253 241 226 1)
 		)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.8 1.8)
-				(thickness 0.36)
-				(bold yes)
-				(color 255 255 255 1)
+				(size 1.27 1.27)
+				(color 0 0 0 1)
 			)
-			(justify left)
+			(justify left top)
 		)
-		(uuid "e1e8d125-866b-4cf6-ae31-cb14f323c5a9")
+		(uuid "0bed1f69-dc56-4f96-9b57-4d327d351d2c")
 	)
 	(text_box "CALCULS & BUDGET"
 		(exclude_from_sim no)
@@ -347,32 +340,9 @@
 		)
 		(uuid "183de3d2-f296-49f1-abdf-cd136cb8991b")
 	)
-	(text_box "Quatre trous de fixation M3 (H1 à H4), métallisés et reliés au GND. Ils tiennent la carte et peuvent ramener sa masse au support quand celui-ci est conducteur.\nPas de fiducial sur cette révision."
+	(text_box "DESIGN NOTE · FIXATION"
 		(exclude_from_sim no)
-		(at 270.51 45.72 0)
-		(size 102.87 10)
-		(margins 1.3525 1.3525 1.3525 1.3525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 230 243 245 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "9e054e0e-a875-4c77-a623-3f39598d055d")
-	)
-	(text_box "DESCRIPTION"
-		(exclude_from_sim no)
-		(at 270.51 39.37 0)
+		(at 270.51 56.99 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -381,7 +351,7 @@
 		)
 		(fill
 			(type color)
-			(color 0 105 120 1)
+			(color 205 100 0 1)
 		)
 		(effects
 			(font
@@ -393,7 +363,30 @@
 			)
 			(justify left)
 		)
-		(uuid "e5549444-6ac4-47e9-94ef-75560d929f55")
+		(uuid "2417a5a1-371d-4117-ae97-bf08c8674858")
+	)
+	(text_box "Zone réservée aux test points. Les pastilles GND des trous peuvent servir de point de masse pour la sonde."
+		(exclude_from_sim no)
+		(at 45.72 249.35 0)
+		(size 172.72 35.65)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 243 232 246 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 110 90 120 1)
+			)
+			(justify left top)
+		)
+		(uuid "2e419383-4d93-4014-a92b-195e3c7fc463")
 	)
 	(text_box "TROUS DE FIXATION   ·   H1 À H4, M3, RELIÉS AU GND"
 		(exclude_from_sim no)
@@ -468,30 +461,51 @@
 		)
 		(uuid "75c3f257-44e1-42f4-bd0d-0f98a71c29f4")
 	)
-	(text_box "DESIGN NOTE · FIXATION"
+	(text_box "• Garder libre l'appui de la tête de vis et de la rondelle autour de chaque trou.\n• Pas de composant sensible aux contraintes mécaniques près des trous (référence, ADC)."
 		(exclude_from_sim no)
-		(at 270.51 56.99 0)
-		(size 102.87 6.35)
-		(margins 1.6 1.6 1.6 1.6)
+		(at 270.51 92.96 0)
+		(size 102.87 9)
+		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
 			(type solid)
 		)
 		(fill
 			(type color)
-			(color 205 100 0 1)
+			(color 228 238 250 1)
 		)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.8 1.8)
-				(thickness 0.36)
-				(bold yes)
-				(color 255 255 255 1)
+				(size 1.27 1.27)
+				(color 0 0 0 1)
 			)
-			(justify left)
+			(justify left top)
 		)
-		(uuid "2417a5a1-371d-4117-ae97-bf08c8674858")
+		(uuid "92df76fb-1ea8-4b2b-af2f-aabb34e6c137")
+	)
+	(text_box "Quatre trous de fixation M3 (H1 à H4), métallisés et reliés au GND. Ils tiennent la carte et peuvent ramener sa masse au support quand celui-ci est conducteur.\nPas de fiducial sur cette révision."
+		(exclude_from_sim no)
+		(at 270.51 45.72 0)
+		(size 102.87 10)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 230 243 245 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9e054e0e-a875-4c77-a623-3f39598d055d")
 	)
 	(text_box "Vis M3\n   Tête bombée ISO 7380 : Ø5.7 mm ; tête cylindrique ISO 4762 : Ø5.5 mm\n   Rondelle M3 (ISO 7089) : Ø7 mm → anneau libre de Ø7 mm autour de chaque trou\n   Pastille Ø6.4 mm : la rondelle appuie sur le cuivre GND"
 		(exclude_from_sim no)
@@ -516,33 +530,10 @@
 		)
 		(uuid "d12cb2e8-952a-4e11-b0f4-db0b41855b2b")
 	)
-	(text_box "• Empreinte MountingHole_3.2mm_M3_Pad_Via : perçage 3.2 mm, pastille Ø6.4 mm, 8 vias Ø0.5 mm autour pour relier toutes les couches.\n• Reliés au GND : la vis met la masse de la carte au potentiel du support. Pour garder une masse flottante, utiliser des entretoises isolantes.\n• Fiducials : aucun pour l'instant ; à ajouter (3 en coin, 1 mm de cuivre, 2 mm d'ouverture de vernis) si l'assembleur les demande."
+	(text_box "TEST POINTS"
 		(exclude_from_sim no)
-		(at 270.51 63.34 0)
-		(size 102.87 22)
-		(margins 1.3525 1.3525 1.3525 1.3525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 253 241 226 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "0bed1f69-dc56-4f96-9b57-4d327d351d2c")
-	)
-	(text_box "Zone réservée aux test points. Les pastilles GND des trous peuvent servir de point de masse pour la sonde."
-		(exclude_from_sim no)
-		(at 45.72 249.35 0)
-		(size 172.72 35.65)
+		(at 45.72 243 0)
+		(size 172.72 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
 			(width -0.0001)
@@ -550,40 +541,44 @@
 		)
 		(fill
 			(type color)
-			(color 243 232 246 1)
+			(color 106 27 154 1)
 		)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.27 1.27)
-				(color 110 90 120 1)
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
 			)
-			(justify left top)
+			(justify left)
 		)
-		(uuid "2e419383-4d93-4014-a92b-195e3c7fc463")
+		(uuid "e1e8d125-866b-4cf6-ae31-cb14f323c5a9")
 	)
-	(text_box "• Garder libre l'appui de la tête de vis et de la rondelle autour de chaque trou.\n• Pas de composant sensible aux contraintes mécaniques près des trous (référence, ADC)."
+	(text_box "DESCRIPTION"
 		(exclude_from_sim no)
-		(at 270.51 92.96 0)
-		(size 102.87 9)
-		(margins 1.3525 1.3525 1.3525 1.3525)
+		(at 270.51 39.37 0)
+		(size 102.87 6.35)
+		(margins 1.6 1.6 1.6 1.6)
 		(stroke
 			(width -0.0001)
 			(type solid)
 		)
 		(fill
 			(type color)
-			(color 228 238 250 1)
+			(color 0 105 120 1)
 		)
 		(effects
 			(font
 				(face "Arial")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
 			)
-			(justify left top)
+			(justify left)
 		)
-		(uuid "92df76fb-1ea8-4b2b-af2f-aabb34e6c137")
+		(uuid "e5549444-6ac4-47e9-94ef-75560d929f55")
 	)
 	(junction
 		(at 152.4 144.78)
@@ -592,21 +587,20 @@
 		(uuid "0b340c3e-6075-4866-bf48-3e5309c9bd23")
 	)
 	(junction
-		(at 156.21 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cffdbd51-0b6e-4ee0-94e0-46ebde156787")
-	)
-	(junction
 		(at 160.02 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6d3a53c-de2a-4052-ae98-d48f1e4806e0")
 	)
+	(junction
+		(at 156.21 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cffdbd51-0b6e-4ee0-94e0-46ebde156787")
+	)
 	(wire
 		(pts
-			(xy 144.78 144.78)
-			(xy 152.4 144.78)
+			(xy 144.78 144.78) (xy 152.4 144.78)
 		)
 		(stroke
 			(width 0)
@@ -616,8 +610,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 144.78)
-			(xy 167.64 144.78)
+			(xy 160.02 144.78) (xy 167.64 144.78)
 		)
 		(stroke
 			(width 0)
@@ -627,8 +620,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 144.78)
-			(xy 160.02 144.78)
+			(xy 156.21 144.78) (xy 160.02 144.78)
 		)
 		(stroke
 			(width 0)
@@ -638,92 +630,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 144.78)
-			(xy 156.21 144.78)
+			(xy 152.4 144.78) (xy 156.21 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d0313395-51aa-499a-a576-4466ee6efef5")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 156.21 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aa43b39f-613d-41a5-8ecd-0ce58334bc6e")
-		(property "Reference" "#PWR02"
-			(at 156.21 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 156.21 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 156.21 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 156.21 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76d6877d-651f-48f2-b31c-9e1d8cafa297")
-		)
-		(instances
-			(project "OPEN_TEMP"
-				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "OPEN_TEMP:MountingHole_Pad")
@@ -800,6 +713,86 @@
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OPEN_TEMP:MountingHole_Pad")
+		(at 160.02 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab")
+		(property "Reference" "H3"
+			(at 162.56 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via"
+			(at 160.02 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 160.02 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8d65102-3699-430b-a34a-2af7c06464cf")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -966,30 +959,19 @@
 		)
 	)
 	(symbol
-		(lib_id "OPEN_TEMP:MountingHole_Pad")
-		(at 160.02 142.24 0)
+		(lib_id "power:GND")
+		(at 156.21 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2cfcf24f-b5eb-433d-b7f7-dd765eaa2fab")
-		(property "Reference" "H3"
-			(at 162.56 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 162.56 142.24 0)
+		(uuid "aa43b39f-613d-41a5-8ecd-0ce58334bc6e")
+		(property "Reference" "#PWR02"
+			(at 156.21 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -997,11 +979,20 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:MountingHole_3.2mm_M3_Pad_Via"
-			(at 160.02 142.24 0)
+		(property "Value" "GND"
+			(at 156.21 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1012,7 +1003,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 142.24 0)
+			(at 156.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1022,8 +1013,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 160.02 142.24 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 156.21 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1034,12 +1025,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a8d65102-3699-430b-a34a-2af7c06464cf")
+			(uuid "76d6877d-651f-48f2-b31c-9e1d8cafa297")
 		)
 		(instances
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/a8e0b98f-d666-4dd4-ad81-b7e53fa1aee8"
-					(reference "H3")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)

@@ -24,6 +24,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 ### Changed
 
+-   NTC3/4 and NTC7/8 wired and placed as mirrors of NTC2/1 and NTC6/5 around RN1 / RN2: J3, J4, J7, J8 pin 1 = TAP, pin 2 = VEXC
+
 ### Fixed
 
 ### Removed

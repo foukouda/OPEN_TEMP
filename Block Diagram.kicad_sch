@@ -938,7 +938,7 @@
 		)
 		(uuid "f79b1467-12cd-5573-be9d-daaa9e92defc")
 	)
-	(text_box "Half-bridge, from VEXC:\nR1 … R8  Rs 1.00 kΩ 0.05 %\n→ NTC (J pin 1 → pin 2) → TAP\nR9 … R16  Rref 10.0 kΩ 0.05 %\n\nratio = Rref / (Rref + Rs + RNTC)"
+	(text_box "Half-bridge, from VEXC:\nR1 … R8  Rs 1.00 kΩ 0.05 %\n→ NTC (J pin 1 → pin 2) → TAP\n(J3, J4, J7, J8: pin 2 → pin 1)\nR9 … R16  Rref 10.0 kΩ 0.05 %\nratio = Rref / (Rref + Rs + RNTC)"
 		(exclude_from_sim no)
 		(at 162 56 0)
 		(size 58 26)

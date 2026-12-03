@@ -993,7 +993,7 @@
 		)
 		(uuid "24bec734-6795-5740-94b9-e37a321ce267")
 	)
-	(text "Voie 8 · J8 · sonde entre NTC8_H (J8.1) et NTC8_L (J8.2)"
+	(text "Voie 8 · J8 · sonde entre NTC8_H (J8.2) et NTC8_L (J8.1)"
 		(exclude_from_sim no)
 		(at 166.37 227.33 0)
 		(effects
@@ -1167,7 +1167,7 @@
 		)
 		(uuid "aa18355b-7149-5033-b7e6-266a243591f6")
 	)
-	(text "Voie 3 · J3 · sonde entre NTC3_H (J3.1) et NTC3_L (J3.2)"
+	(text "Voie 3 · J3 · sonde entre NTC3_H (J3.2) et NTC3_L (J3.1)"
 		(exclude_from_sim no)
 		(at 55.88 180.34 0)
 		(effects
@@ -1220,7 +1220,7 @@
 		)
 		(uuid "cffd417b-b633-5afb-9738-e71440ee9762")
 	)
-	(text "Voie 4 · J4 · sonde entre NTC4_H (J4.1) et NTC4_L (J4.2)"
+	(text "Voie 4 · J4 · sonde entre NTC4_H (J4.2) et NTC4_L (J4.1)"
 		(exclude_from_sim no)
 		(at 55.88 227.33 0)
 		(effects
@@ -1233,7 +1233,7 @@
 		)
 		(uuid "da07b035-1cb6-5523-8fb9-09a19ae16a34")
 	)
-	(text "Voie 7 · J7 · sonde entre NTC7_H (J7.1) et NTC7_L (J7.2)"
+	(text "Voie 7 · J7 · sonde entre NTC7_H (J7.2) et NTC7_L (J7.1)"
 		(exclude_from_sim no)
 		(at 166.37 180.34 0)
 		(effects
@@ -1395,7 +1395,7 @@
 		)
 		(uuid "3e44143b-eb00-4e5b-8fb0-3336608d59a8")
 	)
-	(text_box "Chaque voie est un demi-pont alimenté par VEXC (REFOUT de IC1, 2.5 V) : VEXC → Rs → Jn broche 1 → sonde NTC → Jn broche 2 → NTCn_L (le TAP) → Rref → GND.\nLe TAP passe par un filtre RC (Rf, Cf) vers AIN0 … AIN7 de IC1 (page 4). Connecteurs et protection ESD : page 7.\nLe firmware calcule RNTC = Rref × (2²⁴ / code − 1) − Rs, puis la température (Steinhart-Hart ou table du fabricant de la sonde).\nUne 9ᵉ voie, de contrôle, sans sonde : page 4 (AIN9)."
+	(text_box "Chaque voie est un demi-pont alimenté par VEXC (REFOUT de IC1, 2.5 V) : VEXC → Rs → Jn broche 1 → sonde NTC → Jn broche 2 → NTCn_L (le TAP) → Rref → GND. J3, J4, J7, J8 : broches 1 et 2 inversées (page 7).\nLe TAP passe par un filtre RC (Rf, Cf) vers AIN0 … AIN7 de IC1 (page 4). Connecteurs et protection ESD : page 7.\nLe firmware calcule RNTC = Rref × (2²⁴ / code − 1) − Rs, puis la température (Steinhart-Hart ou table du fabricant de la sonde).\nUne 9ᵉ voie, de contrôle, sans sonde : page 4 (AIN9)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 13.24)
@@ -1539,7 +1539,7 @@
 		)
 		(uuid "974a9a94-4757-5816-a9c2-efdeee6d23d6")
 	)
-	(text_box "Pas de test point sur cette page : le TAP de chaque voie se mesure sur Jn broche 2 (NTCn_L), sonde branchée. 1.19 V attendus à 25 °C, 2.27 V broches 1 et 2 en court-circuit, 0 V sonde débranchée."
+	(text_box "Pas de test point sur cette page : le TAP de chaque voie se mesure sur Jn broche 2 (broche 1 pour J3, J4, J7, J8), sonde branchée. 1.19 V attendus à 25 °C, 2.27 V broches 1 et 2 en court-circuit, 0 V sonde débranchée."
 		(exclude_from_sim no)
 		(at 45.72 249.35 0)
 		(size 172.72 35.65)

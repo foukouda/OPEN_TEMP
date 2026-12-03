@@ -1461,9 +1461,9 @@
 		)
 		(uuid "5dfee003-00ca-4786-bd2d-a2fd5abe5d4f")
 	)
-	(text "La sonde n'a pas de polarité ; la carte en a une : broche 1 = VEXC."
+	(text "La sonde n'a pas de polarité ; la carte en a une : broche 1 = VEXC sur J1, J2, J5, J6.\nJ3, J4, J7, J8 : broche 1 = TAP, broche 2 = VEXC, en miroir de J2, J1, J6, J5 :\nroutage symétrique autour de RN1 et de RN2."
 		(exclude_from_sim no)
-		(at 175.26 222.25 0)
+		(at 175.26 227.33 0)
 		(effects
 			(font
 				(face "Arial")
@@ -1690,7 +1690,7 @@
 	)
 	(text_box "CALCULS & BUDGET"
 		(exclude_from_sim no)
-		(at 270.51 141.52 0)
+		(at 270.51 148.02 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -1904,7 +1904,7 @@
 		)
 		(uuid "399c9df2-31e0-4871-b0ff-37cbd8aa1195")
 	)
-	(text_box "• JST PH 2 mm coudé traversant (S2B-PH-K-S) : entrée par le côté, le câble arrive à plat, parallèle à la carte, sans dépasser en hauteur ; côté sonde boîtier PHR-2 et contacts SPH-002T-P0.5S. Pas de verrou : maintenir le câble sur un banc qui vibre.\n• Sondes 10 kΩ ±1 % : TDK B57861S0103F040 (moteur, jusqu'à 155 °C) ou Murata NXFT15XH103FA2B (ESC, batterie, jusqu'à 125 °C). Coefficients B à confirmer sur les fiches.\n• Une sonde n'a pas de polarité ; la carte en a une : broche 1 = VEXC."
+	(text_box "• JST PH 2 mm coudé traversant (S2B-PH-K-S) : entrée par le côté, le câble arrive à plat, parallèle à la carte, sans dépasser en hauteur ; côté sonde boîtier PHR-2 et contacts SPH-002T-P0.5S. Pas de verrou : maintenir le câble sur un banc qui vibre.\n• Sondes 10 kΩ ±1 % : TDK B57861S0103F040 (moteur, jusqu'à 155 °C) ou Murata NXFT15XH103FA2B (ESC, batterie, jusqu'à 125 °C). Coefficients B à confirmer sur les fiches.\n• Une sonde n'a pas de polarité ; la carte en a une : broche 1 = VEXC, sauf J3, J4, J7, J8 (LAYOUT NOTE)."
 		(exclude_from_sim no)
 		(at 270.51 64.44 0)
 		(size 102.87 13.24)
@@ -2163,7 +2163,7 @@
 		)
 		(uuid "766392a4-15fa-53d9-a62e-d0a7bfa5b800")
 	)
-	(text_box "J1 … J8   ·   BROCHAGE D'UNE SONDE (JST PH 2 MM)"
+	(text_box "J1 … J8   ·   BROCHAGE D'UNE SONDE (JST PH 2 MM)   ·   J3, J4, J7, J8 : 1 ↔ 2"
 		(exclude_from_sim no)
 		(at 175.26 200.66 0)
 		(size 86.36 5.08)
@@ -2309,10 +2309,10 @@
 		)
 		(uuid "9de0a29d-fa5e-5c09-b926-972179845403")
 	)
-	(text_box "• IC2 … IC5 au plus près de J1 … J8, avant tout autre composant ; GND par un via direct au plan.\n• J1 … J8 sur un même bord, J9 sur le bord opposé, loin des entrées NTC.\n• NTCn_H et NTCn_L d'une voie routées côte à côte.\n• IC8, IC9 et FB1 contre J9, avant RN3 et R29 (page 4)."
+	(text_box "• IC2 … IC5 au plus près de J1 … J8, avant tout autre composant ; GND par un via direct au plan.\n• J1 … J8 sur un même bord, J9 sur le bord opposé, loin des entrées NTC.\n• NTCn_H et NTCn_L d'une voie routées côte à côte.\n• IC8, IC9 et FB1 contre J9, avant RN3 et R29 (page 4).\n• Voies 3 · 4 en miroir des voies 2 · 1 autour de RN1, voies 7 · 8 en miroir des voies 6 · 5 autour de RN2 : broche 1 = TAP sur J3, J4, J7, J8, IC3 et IC5 retournés, Rs / Rref permutées sur le PCB (R3 / R11, R4 / R12, R7 / R15, R8 / R16). Chaque moitié se route comme l'autre, retournée."
 		(exclude_from_sim no)
 		(at 270.51 129.15 0)
-		(size 102.87 11.1)
+		(size 102.87 17.6)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -2501,7 +2501,7 @@
 	)
 	(text_box "Courant pris sur +3.3V par J9 : 9.7 mA maximum (page 6)\n   IC6 6.8 mA (dont 1.94 mA pour les ponts), IC1 IOVDD 0.08 mA, D1 … D3 2.7 mA\n   Chute dans FB1 : 9.7 mA × 0.38 Ω = 3.7 mV\nImpédance vue du TAP : Rref || (Rs + RNTC) = 5.2 kΩ à 25 °C, 1.07 kΩ à 150 °C, 9.5 kΩ à −30 °C"
 		(exclude_from_sim no)
-		(at 270.51 147.87 0)
+		(at 270.51 154.37 0)
 		(size 102.87 15.68)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
@@ -2785,7 +2785,7 @@
 		)
 		(uuid "eebb5433-f87f-430d-a968-e130e641fbdd")
 	)
-	(text_box "J1 … J8 reçoivent les 8 sondes NTC (2 fils) : broche 1 côté VEXC par Rs, broche 2 = TAP (page 5). IC2 … IC5 protègent les 16 lignes contre les décharges électrostatiques au branchement.\nJ9 relie la carte à l'hôte : +3.3V (par la ferrite FB1), GND et le bus SPI de IC1 (page 4). IC8, IC9 protègent ses 5 lignes SPI et son +3.3V."
+	(text_box "J1 … J8 reçoivent les 8 sondes NTC (2 fils) : broche 1 côté VEXC par Rs, broche 2 = TAP (page 5), l'inverse sur J3, J4, J7, J8. IC2 … IC5 protègent les 16 lignes contre les décharges électrostatiques au branchement.\nJ9 relie la carte à l'hôte : +3.3V (par la ferrite FB1), GND et le bus SPI de IC1 (page 4). IC8, IC9 protègent ses 5 lignes SPI et son +3.3V."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 11.1)
@@ -4244,7 +4244,7 @@
 		)
 		(uuid "89309593-8e14-490d-adcb-f5bcced044d1")
 	)
-	(global_label "NTC8_L"
+	(global_label "NTC8_H"
 		(shape passive)
 		(at 248.92 130.81 0)
 		(fields_autoplaced yes)
@@ -4340,7 +4340,7 @@
 			)
 		)
 	)
-	(global_label "NTC4_L"
+	(global_label "NTC4_H"
 		(shape passive)
 		(at 248.92 86.36 0)
 		(fields_autoplaced yes)
@@ -4436,7 +4436,7 @@
 			)
 		)
 	)
-	(global_label "NTC3_L"
+	(global_label "NTC3_H"
 		(shape passive)
 		(at 248.92 55.88 0)
 		(fields_autoplaced yes)
@@ -4484,7 +4484,7 @@
 			)
 		)
 	)
-	(global_label "NTC8_H"
+	(global_label "NTC8_L"
 		(shape passive)
 		(at 248.92 128.27 0)
 		(fields_autoplaced yes)
@@ -4556,7 +4556,7 @@
 			)
 		)
 	)
-	(global_label "NTC4_H"
+	(global_label "NTC4_L"
 		(shape passive)
 		(at 248.92 83.82 0)
 		(fields_autoplaced yes)
@@ -4580,7 +4580,7 @@
 			)
 		)
 	)
-	(global_label "NTC7_H"
+	(global_label "NTC7_L"
 		(shape passive)
 		(at 248.92 97.79 0)
 		(fields_autoplaced yes)
@@ -4628,7 +4628,7 @@
 			)
 		)
 	)
-	(global_label "NTC3_H"
+	(global_label "NTC3_L"
 		(shape passive)
 		(at 248.92 53.34 0)
 		(fields_autoplaced yes)
@@ -4652,7 +4652,7 @@
 			)
 		)
 	)
-	(global_label "NTC7_L"
+	(global_label "NTC7_H"
 		(shape passive)
 		(at 248.92 100.33 0)
 		(fields_autoplaced yes)

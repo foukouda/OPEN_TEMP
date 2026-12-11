@@ -8,6 +8,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 ### Added
 
+-   LTspice simulations in Simulation/LTspice (start-up, 5 V host clamp, host noise, input filters, VEXC settling, resistor tolerances) with behavioral models of the TPS259521 and TPS7A90, figures in Images/Simulation
+
 -   KiCad 10 project restarted from the kicad-kibot skill (house skeleton, KDT template)
 
 -   Sheets: AD7124-8 ADC, NTC inputs, power, connectors, holes
@@ -22,9 +24,43 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 -   Issue process: forms, labels, milestones, CONTRIBUTING
 
+-   Edge frame as on OPEN_WEIGHT / OPEN_PHASE: 3.25 mm solder-mask openings over GND copper (top side cut at J9 and at the J1-J8 row, full loop on the bottom side) and 66 GND stitching vias 0.6/0.3 mm 1.75 mm from the edge
+
+-   Filter on REFIN1(+): R42 1 kΩ + C22 33 nF C0G (4.82 kHz), so VEXC noise is filtered on the reference as well as on the taps
+
+-   Second check channel on AIN10 (R43-R46, C23), equivalent to a probe at 150 °C; AIN9 stays the 25 °C check
+
+-   Test pads TP7-TP13 on the hot check tap, on the unused inputs AIN11-AIN15 and on CLK
+
+-   5 V host protection: IC10 TPS259521 between FB1 and +3.3V (new net +3V3_FB), R47 4.42 kΩ (0.49 A limit), C24 0.1 µF. +3.3V is held at 3.6 V when the host supplies 5 V
+
+-   Power - Sequencing sheet filled: rail table, start-up timeline, recommended host sequence (calculated from the datasheets, not measured)
+
+-   LCSC number ("Supplier Part Number") on every part
+
+-   PCB updated from the schematic and every part placed inside the outline (host entry and protection under J9, LDO between J9 and IC1, reference and check channels on the right); routing still to do
+
 ### Changed
 
 -   NTC3/4 and NTC7/8 wired and placed as mirrors of NTC2/1 and NTC6/5 around RN1 / RN2: J3, J4, J7, J8 pin 1 = TAP, pin 2 = VEXC
+
+-   Probe connectors J1-J8: JST PH S2B-PH-K-S (no lock) replaced by JST GH SM02B-GHS-TB (positive lock) for the vibrating test bench; same slots, In2.Cu tracks now reach the SMD pads through 8 vias
+
+-   J9 moved 0.62 mm inward so the bottom-side edge frame runs straight past its pads (0.56 mm mask web)
+
+-   C9 on REFOUT: 0.1 µF X7R 0603 replaced by 100 nF C0G 1206 (no voltage coefficient, no microphonics)
+
+-   Bridge resistors R1-R16 and check resistors: Panasonic ERA-3VRW 0.05 % 10 ppm/°C (in stock) instead of the Yageo references
+
+-   J9: plain pin header replaced by a keyed 2 x 5 box header (Würth WR-BHD), same pinout
+
+-   Smaller passives on the power supply and around IC1, values checked against the TI datasheets (TPS7A90 SBVS324B, TPS2595 SLVSE57C): C16, C17 10 µF X7R 0805 → 22 µF X5R 0603 (CL10A226MQ8NRNC); C10-C15, C18-C20, C24 and R29-R37, R41, R42, R46, R47 0603 → 0402 (C18, C19 now X7R); mostly JLCPCB basic parts. Footprints swapped in place on the PCB, R32/R36/R37 tracks extended to the new pads; the project 0402 footprints have no silkscreen bars (KiCad's sit 0.10 mm from the pads, JLC rule 0.15 mm). Start-up inrush now 0.38 A nominal (limit 0.46 A minimum)
+
+-   Filter capacitors C1-C8, C21-C23: 100 nF C0G 1206 → 33 nF C0G 0805 (TDK C2012C0G1H333JT000N, LCSC C76628), the largest C0G made in 0805; 100 nF C0G only exists in 1206. Channel corner now 458 Hz (−30 °C) to 2.35 kHz (155 °C), REFIN1(+) 4.82 kHz; ESC noise at 20 kHz still −28 dB at 25 °C, and the AD7124-8 only needs anti-aliasing around its 614.4 kHz modulator. Placed in head-to-tail pairs just above RN1 / RN2 with one GND via per pair, C21-C23 at the east corner of IC1, and routed to IC1 (DRC: no new item, 114 → 84 unconnected). C9 stays 100 nF C0G 1206, still unplaced
+
+-   Power supply and IC1 support parts placed as in the datasheet layout examples (TPS7A90 SBVS324B Fig. 7-5, TPS2595 SLVSE57C Fig. 68, AD7124-8 layout notes): C9-C19, C24, IC6, IC10, R29-R31, R33, R34, R38-R47 and test pads TP1-TP13 moved; three +3V3_FB segments at IC10 replaced by one. DRC: 84 → 63 unconnected, no new error; 14 new silkscreen warnings (TP rings over their own pad, C17 pad under the IC6 outline). Routing still to do
+
+-   README rewritten for the captured schematic
 
 ### Fixed
 

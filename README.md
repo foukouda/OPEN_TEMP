@@ -52,33 +52,34 @@ It follows the same tooling as its sister boards [OPEN_PHASE](https://github.com
 
 ## STATUS
 
-This revision is **at the very beginning**. What is in the repository today:
+The schematic is **captured**; the PCB layout is **in progress** and has to be updated from the schematic.
 
 | Area | State |
 | --- | --- |
-| Schematic | Sheet structure and documentation pages in place, functional sheets **not drawn yet** |
-| Mounting holes | 4 × M3 (H1–H4) to GND, drawn |
-| PCB | Empty board: KDT drawing pages, JLCPCB 4-layer stackup and design rules, **no outline yet** |
-| Libraries | `lib/` created (mounting hole); AD7124-8 symbol, footprint and 3D model to add |
+| Schematic | 10 sheets drawn, ERC clean (0 violation). Every part carries a manufacturer part number and an LCSC number. |
+| PCB | 4-layer board with outline, every part placed and in sync with the schematic (0 parity issue). **Routing in progress**: only the NTC input stage is routed. |
+| Libraries | `lib/` holds every symbol and footprint used |
 | CI | KiBot runs the `DRAFT` variant (schematic PDF, netlist, BoM, this README) |
-
-See [DESIGN DECISIONS](#design-decisions) for what has to be decided before drawing the schematic.
+| Validation | Nothing measured yet. Every figure below is calculated from the datasheets. |
 
 ***
 
 ## SPECIFICATIONS
 
-### Electrical specifications (target)
+### Electrical specifications (target, calculated)
 
 | Parameter | Value |
 | --- | --- |
-| Sensors | NTC thermistors |
-| Number of channels | To be defined (AD7124-8: up to 8 differential or 15 pseudo-differential inputs) |
-| ADC | AD7124-8, 24-bit sigma-delta, PGA, internal reference, SPI |
-| Measurement | To be defined (ratiometric divider recommended, see [DESIGN DECISIONS](#design-decisions)) |
-| Temperature range and accuracy | To be defined |
-| Supply | To be defined (AD7124-8 AVDD: 2.7 V to 3.6 V) |
-| Host interface | SPI (SCLK, DIN, DOUT/RDY, CS), connector to be defined |
+| Sensors | 8 NTC thermistors 10 kΩ ±1 %, 2-wire (TDK B57861S0103F040 or Murata NXFT15XH103FA2B) |
+| Channels | 8 NTC channels (AIN0–AIN7 against AIN8) + 2 on-board check channels (AIN9 at 25 °C, AIN10 at 150 °C equivalent) |
+| ADC | AD7124-8BCPZ, 24-bit sigma-delta, internal clock, SPI |
+| Measurement | Ratiometric half-bridge: VEXC (REFOUT 2.5 V, also REFIN1) → Rs 1.00 kΩ → NTC → TAP → Rref 10.0 kΩ → GND. Rs and Rref 0.05 %, 10 ppm/°C. |
+| Range | −30 °C to +155 °C (probe limit) |
+| Input filter | 1 kΩ + 33 nF C0G 0805 per channel (−3 dB at 458 Hz to 2.35 kHz), ESD protection on every connector pin (TPD4E1U06) |
+| Self-heating of a probe | ≤ 142 µW |
+| Supply | 3.3 V from the host, ≤ 11 mA. Clamped to 3.6 V if the host supplies 5 V by mistake (TPS259521, protected up to 5.5 V). |
+| Analog rail | +3.0VA from a TPS7A90 LDO (±1 %, 4.7 µVrms) |
+| Host interface | SPI mode 3, ≤ 5 MHz: SCLK, DIN, DOUT/RDY, CS, SYNC on a keyed 2 × 5 box header, 2.54 mm |
 
 ### Physical specifications
 
@@ -102,28 +103,106 @@ Five functional hierarchical sheets (under `Project Architecture`), plus the doc
 
 | Sheet (file) | Description |
 | --- | --- |
-| `AD7124-8_ADC` (`AD7124-8 - ADC.kicad_sch`) | IC1 AD7124-8 (LFCSP-32, 5 × 5 mm): supplies, decoupling, reference, clock, SPI to the host connector. To draw. |
-| `NTC_Inputs` (`NTC - Thermistors.kicad_sch`) | One channel per NTC: bridge resistor + NTC divider, RC input filter, to the AIN inputs of the AD7124-8. To draw. |
-| `Power_Supply` (`Power Supply - Analog Rails.kicad_sch`) | AVDD analog rail and IOVDD digital rail of the AD7124-8, from the host supply. To draw. |
-| `Connectors` (`Connectors.kicad_sch`) | NTC probe connectors and host connector (SPI, supply, GND). To draw. |
+| `AD7124-8_ADC` (`AD7124-8 - ADC.kicad_sch`) | IC1 AD7124-8 (LFCSP-32): decoupling, REFOUT as bridge excitation, filtered REFIN1, two check channels built from precision resistors, SPI series resistors and pull-ups, test pads on the unused inputs. |
+| `NTC_Inputs` (`NTC - Thermistors.kicad_sch`) | Eight half-bridges: Rs 1.00 kΩ, NTC, Rref 10.0 kΩ, then 1 kΩ + 33 nF C0G to AIN0–AIN7. |
+| `Power_Supply` (`Power Supply - Analog Rails.kicad_sch`) | IC10 TPS259521 (5 V host protection), IC6 TPS7A90 (+3.0VA), status LEDs D1–D3 driven by IC7. |
+| `Connectors` (`Connectors.kicad_sch`) | J1–J8 JST GH locking probe connectors, J9 keyed host header, ESD arrays IC2–IC5 on the probe inputs, ferrite FB1. |
 | `Holes, Fiducials` (`Holes - Fiducials.kicad_sch`) | Four M3 mounting holes H1–H4 connected to GND. |
+| `Power - Sequencing` (`Power - Sequencing.kicad_sch`) | Rail order, start-up timeline and the recommended host start-up sequence. |
 
 ***
 
 ## DESIGN DECISIONS
 
-To decide before drawing the schematic, then to record in the sheet notes and in this README:
+The reasons are written in the notes of each schematic sheet (in French).
 
-| # | Decision | Notes |
+| # | Decision | Choice |
 | --- | --- | --- |
-| 1 | Number of NTC channels | Sets the AIN allocation and the connector count. |
-| 2 | NTC part (resistance at 25 °C, B coefficient) and temperature range | Sets the bridge resistor value and the resolution in °C. |
-| 3 | Bridge resistor: value, tolerance, temperature coefficient | Dominates the accuracy once the ADC is calibrated. |
-| 4 | Reference: ratiometric or internal | Ratiometric: the dividers are supplied by the voltage used as ADC reference, so supply drift cancels out. |
-| 5 | RC input filter and protection | Corner frequency against the chosen output data rate; ESD if the probes are on long cables. |
-| 6 | Power: host supply voltage, AVDD regulator, IOVDD level | AVDD 2.7 V to 3.6 V. |
-| 7 | Host connector and pinout | SPI, optional SYNC, supply, GND. |
-| 8 | Board size and mounting | Fits the OPEN THRUST LAB test bench. |
+| 1 | Number of NTC channels | 8, one JST GH connector each |
+| 2 | Probe | NTC 10 kΩ ±1 %, −30 °C to +155 °C |
+| 3 | Bridge resistors | Rs 1.00 kΩ and Rref 10.0 kΩ, 0.05 %, 10 ppm/°C (Panasonic ERA-3VRW) |
+| 4 | Reference | Ratiometric: REFOUT 2.5 V feeds the bridges and REFIN1, so its value and drift cancel out |
+| 5 | Input filter and protection | 1 kΩ + 33 nF C0G, TPD4E1U06 on every connector pin |
+| 6 | Power | 3.3 V host supply for IOVDD, TPS7A90 for +3.0VA (AVDD), TPS259521 clamp against a 5 V host |
+| 7 | Host connector | Keyed 2 × 5 box header, a ground wire next to every signal |
+| 8 | Self-check | Two fixed resistor channels (AIN9, AIN10) read at every cycle |
+| 9 | Board size and mounting | 4 × M3 to GND; dimensions set by the layout |
+
+Open points: the calibration memory is not fitted; the timings of the sequencing sheet have to be confirmed with a scope; the Würth part number of J9 (61201021721) has to be checked against its datasheet.
+
+***
+
+## SIMULATION (LTspice)
+
+The power chain and the analog front end are simulated with **LTspice 26** in [`Simulation/LTspice/`](Simulation/LTspice). Every component value comes from the KiCad netlist and keeps its reference designator, so the simulation schematics can be read side by side with the KiCad sheets.
+
+| File | Analysis | What it checks |
+| --- | --- | --- |
+| `01_Power_Chain_Startup.asc` | `.tran` 12 ms, 2 runs | Host 3.3 V → FB1 → IC10 → +3.3V → IC6 → +3.0VA: timings of the sequencing sheet, inrush current, PG and LEDs, with C16 and C17 nominal and after DC-bias loss |
+| `02_Host_5V_Clamp.asc` | `.tran` 3 ms, 4 runs | Hot plug of a 3.3 V, 3.47 V, 5 V or 5.5 V host: clamp of +3.3V at 3.6 V, overshoot on +3V3_FB, IC10 dissipation |
+| `03_Host_Noise_Filter.asc` | `.ac` 10 Hz – 10 MHz | Host noise reaching +3.3V through FB1 and the capacitors, bead inductance stepped from 0.5 to 3 µH |
+| `04_Input_Filters_AC.asc` | `.ac` 1 Hz – 1 MHz | TAP filters at −30, 25 and 150 °C, and how a disturbance on VEXC cancels between the TAP and REFIN1(+) |
+| `05_VEXC_Settling.asc` | `.tran` 12 ms, 3 runs | Time for V(AIN) / V(REFIN1) to settle within 1 LSB after REF_EN = 1 |
+| `06_Ratiometric_Tolerances.asc` | `.dc`, 900 runs | Monte Carlo on the 0.05 % resistors: temperature error, control codes AIN9 and AIN10, independence from VEXC |
+
+**Models**
+
+- **TPS259521 (IC10), TPS7A90 (IC6)**: TI does not provide LTspice models, so `TPS259521_behav.sub` / `.asy` and `TPS7A90_behav.sub` / `.asy` are **behavioral models** written for this project from the datasheets. TPS259521 (SLVSE57C): 2.54 V input UVLO, 1.2 V EN/UVLO, 147 µs turn-on delay, 16.3 V/ms ramp with dVdt open, 36 mΩ, current monitor 276 µA/A with the limit at 0.6 V on ILM (0.49 A with R47), 3.6 V output clamp above 3.87 V. TPS7A90 (SBVS324B): 1.31 V UVLO, 0.8 V reference, NR/SS charged at 6.2 µA up to 97 % then through RNR 280 kΩ, PG at 90.9 %, 1.1 A limit; the 0.3 ms start-up delay is fitted on Figure 5-33 and the error amplifier is an estimate. Not modelled: thermal shutdown, PSRR and noise of IC6, the fast-trip comparator of IC10.
+- **AD7124-8 (IC1)**: loads only. AVDD 675 µA and IOVDD 80 µA (maximum figures), REFOUT as an ideal 2.5 V source, 3.3 nA buffered input current on each analog input.
+- **FB1** (BLM18AG601SN1D): 1.5 µH, 0.25 Ω, 600 Ω in parallel, an estimate (Murata does not publish the low-frequency inductance). **Host ribbon**: 100 nH, 50 mΩ (assumption). **LEDs**: diodes fitted to 1.8 V (red) and 2.0 V (green, yellow) at 1 mA. **IC7**: ideal inverters.
+- Ceramic capacitors use their nominal value, except the second run of simulation 01 (C16 and C17 at 45 %).
+
+**Results**
+
+| Quantity | Simulated | Notes |
+| --- | --- | --- |
+| +3.3V reaches 99 % | 0.43 ms | from the start of a 100 µs host ramp: 2.54 V at 77 µs, then 147 µs delay and 3.3 V / 16.3 V/ms |
+| Inrush current drawn from the host | 0.38 A, 0.44 A peak | the peak is a 10 µs ring of FB1 with C24 when IC10 starts its ramp; IC10 limit 0.49 A typ., 0.46 A min., 250 µs response; 0.18 A with C16, C17 at 45 % |
+| PG_3V0A goes high | 1.79 ms | 1.53 ms on the sequencing sheet, which leaves out the host ramp and the 0.3 ms start-up delay of IC6 (Figure 5-33) |
+| +3.0VA above 2.9 V | 1.90 ms | minimum AVDD of IC1 in full-power mode |
+| +3.0VA at 99 % / at 10 ms | 3.94 ms / 2.9930 V | the last 3 % of NR/SS charge through RNR 280 kΩ × C18 (τ = 2.8 ms, datasheet section 6.3.6); no effect on the ratiometric reading |
+| +3.3V with a 5 V or 5.5 V host | 3.600 V | below the 3.96 V absolute maximum of IOVDD; IC10 dissipates 8.8 mW / 12 mW |
+| +3V3_FB peak at hot plug | 5.5 V (3.3 V host), 8.3 V (5 V host) | 1 µs edge, ring of the ribbon and FB1 with C24 (0.1 µF); with a 5 V host it exceeds the 7 V absolute maximum of EN/UVLO, which is tied to IN; 6.3 V at most with a 10 µs edge |
+| Host noise → +3.3V | −23 dB at 100 kHz, −62 dB at 1 MHz | FB1 1.5 µH; +1.3 dB of peaking at most (3 µH) |
+| Host noise → +3.0VA | −73 dB at 100 kHz | +3.3V result minus the IC6 PSRR read on Figure 5-6 (estimate, not simulated) |
+| TAP filter cut-off | 457 Hz / 771 Hz / 2.33 kHz | at −30 / 25 / 150 °C; −33 / −28 / −19 dB at 20 kHz |
+| VEXC disturbance → code | cancelled below 100 Hz, −1.7 dB near 1.5 kHz | the TAP and REFIN1(+) filters differ; the sinc filter of IC1 removes that band |
+| Settling within 1 LSB after REF_EN = 1 | 5.8 ms (−30 °C), 3.5 ms (25 °C), 1.2 ms (150 °C) | inside the 10 ms wait of the start-up procedure (ln 2²⁴ = 16.6 time constants) |
+| Temperature error from R1, R9 (0.05 %) | 14 m°C at 25 °C, 0.25 °C at 150 °C | worst of 300 runs; the probe tolerance is not included |
+| AIN9 / AIN10 codes | 7 988 976 ± 489 ppm / 14 979 591 ± 106 ppm | expected 7 989 150 and 14 979 657; the 3.3 nA input current shifts the mean by 22 ppm and 4 ppm |
+| Code change for VEXC from 2.4 to 2.6 V | 19 LSB at most | only the input current does not scale with VEXC |
+
+<p align="center">
+  <img alt="Power chain start-up" src="Images/Simulation/sim01_power_startup.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Host at 5 V and hot plug" src="Images/Simulation/sim02_host_5v_clamp.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Host noise on +3.3V and +3.0VA" src="Images/Simulation/sim03_host_noise.png" width="80%">
+</p>
+<p align="center">
+  <img alt="Input filters" src="Images/Simulation/sim04_input_filters.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Settling after REF_EN" src="Images/Simulation/sim05_vexc_settling.png" width="80%">
+</p>
+<p align="center">
+  <img alt="Monte Carlo on the resistor tolerances" src="Images/Simulation/sim06_tolerances.png" width="90%">
+</p>
+
+**Re-run the simulations** (Windows, LTspice installed in the default location):
+
+```bash
+cd Simulation/LTspice
+python run_simulations.py            # runs LTspice in batch mode (about 20 s), redraws Images/Simulation/*.png and results.md
+python run_simulations.py --no-run   # only redraw from the existing .raw files
+python generate_asc.py               # rebuilds the .asc files (overwrites hand edits)
+```
+
+Or open any `.asc` in LTspice and press *Run*.
+
+> The simulations check the design intent (sequencing, protection, filtering, tolerances). They do not replace bench measurements on TP1 (+3.3V), TP2 (+3.0VA), TP6 (PG_3V0A) and TP4 (VEXC): the IC10 and IC6 models only reproduce datasheet figures, and the hot-plug overshoot depends on the host, the cable and FB1, which are estimated here.
 
 ***
 
@@ -156,10 +235,11 @@ To decide before drawing the schematic, then to record in the sheet notes and in
 | Content | Description |
 | --- | --- |
 | Schematic sources | KiCad hierarchical schematic, 10 sheets |
-| PCB layout | KiCad 4-layer PCB (empty for now) |
+| PCB layout | KiCad 4-layer PCB (layout in progress) |
 | Libraries | `lib/` — every symbol, footprint and 3D model used on the board |
 | Manufacturing, validation, 3D exports | Generated by the CI (KiBot) |
 | Documentation sheets | Block diagram, architecture, power sequencing, revision history |
+| Simulations | `Simulation/LTspice/`: LTspice 26 schematics, behavioral models of IC10 and IC6, run script, results |
 | CI resources | GitHub Actions workflow, KiBot YAML configuration |
 
 ***
@@ -193,6 +273,8 @@ To decide before drawing the schematic, then to record in the sheet notes and in
     │
     ├─ Reports            # ERC / DRC reports
     ├─ Schematic          # Exported schematic PDFs
+    ├─ Simulation
+    │  └─ LTspice        # LTspice simulations, models and results
     ├─ Templates          # Drawing sheets and title block templates
     └─ Testing
        └─ Testpoints      # Test point tables

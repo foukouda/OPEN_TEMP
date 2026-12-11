@@ -727,6 +727,281 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "OPEN_TEMP:TPS259521DSGR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "IC"
+				(at -1.27 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "TPS259521DSGR"
+				(at 1.27 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "OPEN_TEMP:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2595.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "eFuse 2.7 V to 18 V, 34 mOhm, 3.8 V output overvoltage clamp, adjustable current limit, auto-retry, WSON-8 2 x 2 mm (DSG)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Name" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer_Part_Number" "TPS259521DSGR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "eFuse overvoltage clamp current limit protection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS259521DSGR_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS259521DSGR_1_1"
+				(pin passive line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "dVdt"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "EN/UVLO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "~{FLT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "ILM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "OPEN_TEMP:TPS7A9001DSKR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1569,6 +1844,19 @@
 		)
 		(uuid "821e64d8-6871-4a58-9e9c-78782d387c29")
 	)
+	(text "+3V3_FB : J9 broche 1 après la ferrite FB1 (page 7)"
+		(exclude_from_sim no)
+		(at 48.26 162.56 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 105 105 105 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a5bf120-5768-49a1-ba8d-58f476124a56")
+	)
 	(text "D3 jaune : IC1 sélectionné par l'hôte (~{CS} bas)"
 		(exclude_from_sim no)
 		(at 166.37 169.545 0)
@@ -1595,7 +1883,7 @@
 		)
 		(uuid "5051ca89-c384-5e49-be41-07c8fe0e7a71")
 	)
-	(text "+3.3V : J9 broche 1 par FB1 (page 7)"
+	(text "+3.3V : sortie de IC10 (protection, en bas)"
 		(exclude_from_sim no)
 		(at 48.26 73.66 0)
 		(effects
@@ -1661,6 +1949,19 @@
 		)
 		(uuid "aa4335b0-f894-562e-a933-70a6582471e7")
 	)
+	(text "Hôte à 3.3 V : IC10 passant (34 mΩ). Hôte à 5 V : +3.3V tenu à 3.6 V (3.4 … 3.8 V)."
+		(exclude_from_sim no)
+		(at 48.26 198.12 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 105 105 105 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "abd16897-419a-4104-89c5-7e093c2d5dd7")
+	)
 	(text "IC1 datasheet"
 		(exclude_from_sim no)
 		(at 265.43 254 0)
@@ -1714,10 +2015,23 @@
 		)
 		(uuid "e134f198-a087-59a7-95a6-9f772235c9c2")
 	)
-	(text_box "• C16, C17 contre IN, OUT et GND de IC6 ; pad thermique de IC6 au plan GND.\n• R33, R34, C19 contre FB, C18 contre NR/SS, loin des pistes SPI.\n• +3.0VA en piste courte vers IC1 (C10, C11 près de AVDD).\n• D1 … D3 alignés au bord de la carte ; IC7 et C20 près d'eux, loin des entrées NTC."
+	(text "EN relié à IN. dVdt libre : montée 16 V/ms. ~{FLT} libre. R47 4.42 kΩ : limite de courant 0.49 A."
 		(exclude_from_sim no)
-		(at 270.51 118.96 0)
-		(size 102.87 11.1)
+		(at 48.26 200.66 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 105 105 105 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6d442ce-a08a-4ab1-bca1-45a0f008b750")
+	)
+	(text_box "• C16, C17 contre IN, OUT et GND de IC6 ; pad thermique de IC6 au plan GND.\n• R33, R34, C19 contre FB, C18 contre NR/SS, loin des pistes SPI.\n• +3.0VA en piste courte vers IC1 (C10, C11 près de AVDD).\n• D1 … D3 alignés au bord de la carte ; IC7 et C20 près d'eux, loin des entrées NTC.\n• IC10, C24, R47 contre J9 et FB1, avant C16 ; pad de IC10 au plan GND, R47 au plus près de ILM."
+		(exclude_from_sim no)
+		(at 270.51 161.21 0)
+		(size 102.87 13.3)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -1760,9 +2074,32 @@
 		)
 		(uuid "1f26e040-0a9c-4322-942d-d7e98b27dc27")
 	)
+	(text_box "• IC10 TPS259521 (fiche TI SLVSE57C) entre FB1 et +3.3V. Une carte hôte porte souvent 5 V sur la broche voisine du 3.3 V : IOVDD de IC1 ne supporte que 3.96 V (maximum absolu, fiche Rev. F), IC10 tient donc +3.3V à 3.6 V (3.4 à 3.8 V) en 10 µs dès que l'entrée dépasse 3.87 V (3.65 à 4.1 V).\n• Un hôte à 3.3 V + 5 % (3.47 V) reste sous le seuil : IC10 est un simple interrupteur de 34 mΩ, 0.3 mV de chute.\n• En écrêtage la carte continue de mesurer : IC10 dissipe 14 mW. La limite vient de EN, relié à IN : permis sous 6 V (point suivant). Protégé jusqu'à 6 V, pas au-delà.\n• EN relié à IN (permis sous 6 V). Verrouillage interne : démarre à 2.54 V, coupe à 2.43 V.\n• R47 4.42 kΩ : limite de courant 0.49 A (0.46 à 0.52 A), la plus basse de la fiche. Un court-circuit sur la carte n'écroule pas le 3.3 V de l'hôte. ILM ne doit pas rester en l'air (IC10 se couperait).\n• dVdt libre : montée 16 V/ms, 0.2 ms, appel de 0.38 A au plus dans C16 + C13 + C20 + C12 (valeurs nominales), sous la limite (0.46 A au minimum). ~{FLT} libre : l'écrêtage ne l'active pas (table 2).\n• C24 0.1 µF en entrée (recommandé par la fiche). Le détrompeur de J9 traite l'inversion ; IC10 ne bloque pas une tension négative."
+		(exclude_from_sim no)
+		(at 270.51 121.19 0)
+		(size 102.87 32.4)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 253 241 226 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "2c583392-3fec-4f00-b732-9f2f63810a6c")
+	)
 	(text_box "• D1 rouge (Würth 150060RS75000) sur +3.3V : s'allume dès que l'hôte alimente la carte.\n• D2 vert (150060VS75000, 570 nm) : IC7 inverse PG, PG haut → 1Y bas → D2 allumé. Le courant des voyants passe par +3.3V, jamais par +3.0VA.\n• D3 jaune (150060YS75000, 590 nm) : IC7 inverse ADC_~{CS}, ~{CS} bas → 2Y haut → D3 allumé. Entrée LVC 3.5 pF : charge négligeable sur la ligne. Si l'hôte garde ~{CS} bas en permanence, D3 reste allumé.\n• R32, R36, R37 1.5 kΩ : environ 1 mA par voyant."
 		(exclude_from_sim no)
-		(at 270.51 95.97 0)
+		(at 270.51 98.2 0)
 		(size 102.87 15.37)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
@@ -1785,7 +2122,7 @@
 	)
 	(text_box "CALCULS & BUDGET"
 		(exclude_from_sim no)
-		(at 270.51 131.33 0)
+		(at 270.51 175.78 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -1807,6 +2144,31 @@
 			(justify left)
 		)
 		(uuid "452ca51f-1d30-5cbe-8e84-3198b6f9c20d")
+	)
+	(text_box "PROTECTION +3.3V   ·   IC10 TPS259521, ÉCRÊTAGE À 3.6 V SI L'HÔTE FOURNIT 5 V"
+		(exclude_from_sim no)
+		(at 45.72 149.86 0)
+		(size 110.49 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 162 22 34 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "468b1892-74bb-40ad-88f3-36634c032047")
 	)
 	(text_box "DESCRIPTION"
 		(exclude_from_sim no)
@@ -1835,7 +2197,7 @@
 	)
 	(text_box "DESIGN NOTE · VOYANTS"
 		(exclude_from_sim no)
-		(at 270.51 89.62 0)
+		(at 270.51 91.85 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -1858,7 +2220,7 @@
 		)
 		(uuid "74d70674-bfab-5192-b79f-61470f597592")
 	)
-	(text_box "Pastille CMS Ø1.5 mm (TestPoint_Pad_D1.5mm), face supérieure, hors BOM.\nTP1 +3.3V (après FB1), TP2 +3.0VA (2.998 V, de 2.963 à 3.033 V), TP3 GND.\nTP6 PG_3V0A : 3.3 V quand +3.0VA est établi, 0 V sinon."
+	(text_box "Pastille CMS Ø1.5 mm (TestPoint_Pad_D1.5mm), face supérieure, hors BOM.\nTP1 +3.3V (après FB1 et IC10), TP2 +3.0VA (2.998 V, de 2.963 à 3.033 V), TP3 GND.\nTP6 PG_3V0A : 3.3 V quand +3.0VA est établi, 0 V sinon."
 		(exclude_from_sim no)
 		(at 45.72 249.35 0)
 		(size 172.72 35.65)
@@ -1931,10 +2293,10 @@
 		)
 		(uuid "9e67b91c-fabe-5dd3-9773-3419700f9ad2")
 	)
-	(text_box "+3.0VA (sortie de IC6)\n   IC1 AVDD : 675 µA maximum (page 4)\n   Demi-ponts par REFOUT (8 voies + contrôle) : 1.07 mA à 25 °C, 1.94 mA maximum\n   Pont R33 + R34 : 3.0 V / 4.31 kΩ = 0.70 mA\n   Total : 3.3 mA maximum pour 500 mA disponibles\n+3.3V (fourni par l'hôte)\n   IC6 : 3.3 mA + courant de masse 3.5 mA au plus (2.1 mA typique)\n   IC1 IOVDD 0.08 mA ; IC7, R30, R31, R35 moins de 0.1 mA\n   D1 : (3.3 − 1.8) V / 1.5 kΩ = 1.0 mA (VF de D1 à vérifier)\n   D2, D3 : (3.3 − 2.0) V / 1.5 kΩ = 0.87 mA chacun (VF 2.0 V typique)\n   Total : 9.7 mA maximum, soit 3.7 mV de chute dans FB1\nDissipation de IC6 : 0.3 V × 3.3 mA + 3.3 V × 3.5 mA = 12.5 mW, soit + 0.8 °C (RθJA 62.5 °C/W)"
+	(text_box "+3.0VA (sortie de IC6)\n   IC1 AVDD : 675 µA maximum (page 4)\n   Demi-ponts par REFOUT (8 voies + 2 contrôles) : 1.29 mA à 25 °C, 2.16 mA maximum\n   Pont R33 + R34 : 3.0 V / 4.31 kΩ = 0.70 mA\n   Total : 3.5 mA maximum pour 500 mA disponibles\n+3.3V (fourni par l'hôte)\n   IC6 : 3.5 mA + courant de masse 3.5 mA au plus (2.1 mA typique)\n   IC1 IOVDD 0.08 mA ; IC7, R30, R31, R35 moins de 0.1 mA\n   D1 : (3.3 − 1.8) V / 1.5 kΩ = 1.0 mA (VF de D1 à vérifier)\n   D2, D3 : (3.3 − 2.0) V / 1.5 kΩ = 0.87 mA chacun (VF 2.0 V typique)\n   Total : 9.9 mA maximum sur +3.3V\n+3V3_FB (entrée de IC10) : 9.9 mA + 0.25 mA pour IC10 (175 µA typique) = 10.2 mA, soit 3.9 mV dans FB1 et 0.3 mV dans IC10 (34 mΩ)\nIC10 en écrêtage (hôte à 5 V) : (5 − 3.6) V × 10 mA = 14 mW\nDissipation de IC6 : 0.3 V × 3.5 mA + 3.3 V × 3.5 mA = 12.6 mW, soit + 0.8 °C (RθJA 62.5 °C/W)"
 		(exclude_from_sim no)
-		(at 270.51 137.68 0)
-		(size 102.87 28.17)
+		(at 270.51 182.13 0)
+		(size 102.87 34.5)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -1953,6 +2315,31 @@
 			(justify left top)
 		)
 		(uuid "a06423ce-571b-5dfa-8123-0d2fc5da1331")
+	)
+	(text_box "DESIGN NOTE · PROTECTION"
+		(exclude_from_sim no)
+		(at 270.51 114.84 0)
+		(size 102.87 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 205 100 0 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "a3ec9da7-4eab-40c5-b91c-d704bee1ea5a")
 	)
 	(text_box "TEST POINTS"
 		(exclude_from_sim no)
@@ -1979,10 +2366,10 @@
 		)
 		(uuid "cacf145d-f5f7-5bbb-b99f-0902f4520d43")
 	)
-	(text_box "+3.3V arrive de l'hôte par J9 et la ferrite FB1 (page 7). Il alimente IOVDD de IC1, IC7 et les voyants.\nIC6 TPS7A90 en tire +3.0VA, le rail analogique : AVDD de IC1, dont la référence interne fournit VEXC aux 8 demi-ponts.\nVoyants : D1 +3.3V présent, D2 +3.0VA établi (PG de IC6), D3 IC1 sélectionné par l'hôte (~{CS} bas)."
+	(text_box "+3.3V arrive de l'hôte par J9, la ferrite FB1 (page 7) et la protection IC10 : si l'hôte fournit 5 V par erreur, IC10 tient +3.3V à 3.6 V. Il alimente IOVDD de IC1, IC7 et les voyants.\nIC6 TPS7A90 en tire +3.0VA, le rail analogique : AVDD de IC1, dont la référence interne fournit VEXC aux 8 demi-ponts.\nVoyants : D1 +3.3V présent, D2 +3.0VA établi (PG de IC6), D3 IC1 sélectionné par l'hôte (~{CS} bas)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
-		(size 102.87 8.97)
+		(size 102.87 11.2)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -2004,7 +2391,7 @@
 	)
 	(text_box "LAYOUT NOTE"
 		(exclude_from_sim no)
-		(at 270.51 112.61 0)
+		(at 270.51 154.86 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -2029,7 +2416,7 @@
 	)
 	(text_box "DESIGN NOTE · LDO"
 		(exclude_from_sim no)
-		(at 270.51 55.96 0)
+		(at 270.51 58.19 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -2052,9 +2439,9 @@
 		)
 		(uuid "dc076429-75ba-53a4-a962-eb6921384172")
 	)
-	(text_box "• TPS7A90 (fiche TI SBVS324B) : ±1 % sur toute la plage de ligne, de charge et de température (TPS7A20 : ±1.5 %), 4.7 µVrms. PSRR de 60 dB à basse fréquence : suffisant, IC1 rejette AVDD à 99 dB (fiche Rev. F) et la mesure est ratiométrique.\n• IC1 en pleine puissance demande AVDD ≥ 2.9 V. R33, R34 à 0.1 % (table 7-1 de la fiche) : 2.998 V, 2.963 V au minimum.\n• Le ±1 % est garanti de 5 mA à 0.5 A ; ici 1.4 à 3.3 mA, dans la plage permise (0 à 0.5 A). La régulation de charge (0.02 %/A) rend l'écart négligeable.\n• Chute : 100 mV au plus à 0.5 A, quelques mV ici. +3.0VA tient tant que +3.3V reste au-dessus de 3.0 V.\n• EN relié à IN. SS_CTRL à GND : C18 se charge à 6.2 µA, rampe 0.8 V × 10 nF / 6.2 µA = 1.3 ms, appel de courant d'environ 25 mA dans C17.\n• C16, C17 10 µF X7R 0805 16 V (Samsung CL21B106KOQNNNE, celui d'OPEN_PHASE) : la fiche demande 10 µF au moins en entrée et en sortie, perte de 50 % sous tension comprise. C18 filtre le bruit de la référence, C19 (CFF) l'abaisse encore.\n• PG à drain ouvert, R35 100 kΩ vers +3.3V (10 à 100 kΩ selon la fiche). PG monte au-dessus de 91 % de 3.0 V (84 à 95 %)."
+	(text_box "• TPS7A90 (fiche TI SBVS324B) : ±1 % sur toute la plage de ligne, de charge et de température (TPS7A20 : ±1.5 %), 4.7 µVrms. PSRR de 60 dB à basse fréquence : suffisant, IC1 rejette AVDD à 99 dB (fiche Rev. F) et la mesure est ratiométrique.\n• IC1 en pleine puissance demande AVDD ≥ 2.9 V. R33, R34 à 0.1 % (table 7-1 de la fiche) : 2.998 V, 2.963 V au minimum.\n• Le ±1 % est garanti de 5 mA à 0.5 A ; ici 1.6 à 3.5 mA, dans la plage permise (0 à 0.5 A). La régulation de charge (0.02 %/A) rend l'écart négligeable.\n• Chute : 100 mV au plus à 0.5 A, quelques mV ici. +3.0VA tient tant que +3.3V reste au-dessus de 3.0 V.\n• EN relié à IN. SS_CTRL à GND : C18 se charge à 6.2 µA, rampe 0.8 V × 10 nF / 6.2 µA = 1.3 ms, appel de courant de 51 mA au plus dans C17 (22 µF × 3.0 V / 1.3 ms).\n• C16, C17 22 µF X5R 0603 6.3 V (Samsung CL10A226MQ8NRNC) : la fiche demande 10 µF en entrée et en sortie, perte de 50 % sous tension comprise (5 µF réels). Le 22 µF en garde 6.6 µF même avec 70 % de perte ; 6.3 V suffit, IC10 écrête sous 3.8 V ; X5R : 85 °C au plus. C18 filtre le bruit de la référence, C19 (CFF) l'abaisse encore (X7R 0402, permis par la fiche).\n• PG à drain ouvert, R35 100 kΩ vers +3.3V (10 à 100 kΩ selon la fiche). PG monte au-dessus de 91 % de 3.0 V (84 à 95 %)."
 		(exclude_from_sim no)
-		(at 270.51 62.31 0)
+		(at 270.51 64.54 0)
 		(size 102.87 26.04)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
@@ -2082,6 +2469,12 @@
 		(uuid "0acc5dd3-6b0c-58a0-a7aa-cadd44b835b5")
 	)
 	(junction
+		(at 71.12 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "113a3706-685f-43f5-b408-ac17b8554ee2")
+	)
+	(junction
 		(at 106.68 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2092,6 +2485,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "81db5fb1-4d4b-5103-8a0c-19f311ea1d01")
+	)
+	(junction
+		(at 81.28 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ce00b60-dccb-4197-88d1-9282b9067931")
 	)
 	(junction
 		(at 205.74 110.49)
@@ -2122,6 +2521,14 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e5226abc-886f-5138-a4b7-57bd116c6541")
+	)
+	(no_connect
+		(at 106.68 175.26)
+		(uuid "0340618d-fe02-45bd-af8a-98d3270f25fc")
+	)
+	(no_connect
+		(at 86.36 180.34)
+		(uuid "e06361cc-5e6c-468e-a9ca-5f1a7bec9d84")
 	)
 	(wire
 		(pts
@@ -2195,6 +2602,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 180.34) (xy 114.3 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3899aac3-5fb1-463e-92d7-5c1cc1695f5b")
+	)
+	(wire
+		(pts
 			(xy 127 81.28) (xy 144.78 81.28)
 		)
 		(stroke
@@ -2222,6 +2639,16 @@
 			(type default)
 		)
 		(uuid "4446ac07-fb9d-5f14-8276-5a21b589047c")
+	)
+	(wire
+		(pts
+			(xy 58.42 170.18) (xy 71.12 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "454d76f5-31a0-4530-93b6-e767f662c182")
 	)
 	(wire
 		(pts
@@ -2305,6 +2732,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 170.18) (xy 81.28 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bd25ccd-f0a5-4588-9db9-b0d516faf497")
+	)
+	(wire
+		(pts
 			(xy 71.12 83.82) (xy 71.12 81.28)
 		)
 		(stroke
@@ -2345,6 +2782,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 170.18) (xy 121.92 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17f66c9-83a4-4745-b2d6-cf1d0ce1ffb1")
+	)
+	(wire
+		(pts
 			(xy 175.26 270.51) (xy 180.34 270.51)
 		)
 		(stroke
@@ -2362,6 +2809,26 @@
 			(type default)
 		)
 		(uuid "bfdc54f0-c7c6-5ce5-af4d-2bc42bf9d959")
+	)
+	(wire
+		(pts
+			(xy 121.92 170.18) (xy 121.92 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c00d3f3c-cead-4082-b9b4-6d933bd70005")
+	)
+	(wire
+		(pts
+			(xy 81.28 170.18) (xy 81.28 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cadfbad1-339d-40b8-9979-1d4a03d9d395")
 	)
 	(wire
 		(pts
@@ -2405,6 +2872,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 175.26) (xy 86.36 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4658108-1125-4db2-bbdf-845951132c5b")
+	)
+	(wire
+		(pts
 			(xy 195.58 129.54) (xy 177.8 129.54)
 		)
 		(stroke
@@ -2412,6 +2889,16 @@
 			(type default)
 		)
 		(uuid "f6e44bbc-cb1f-56cd-9bd1-eb19c6d7c4da")
+	)
+	(wire
+		(pts
+			(xy 81.28 170.18) (xy 86.36 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f91515f9-d2ec-4104-8ed8-e7d74cf2c765")
 	)
 	(wire
 		(pts
@@ -2462,6 +2949,30 @@
 			(justify right bottom)
 		)
 		(uuid "459ae60e-8ced-5e85-afc2-230d40e65879")
+	)
+	(global_label "+3V3_FB"
+		(shape input)
+		(at 58.42 170.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e6f3515-84c3-410a-950f-7701180a55e3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.42 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "ADC_~{CS}"
 		(shape input)
@@ -2520,7 +3031,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:C_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 220.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2553,7 +3064,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Samsung"
 			(at 220.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2564,7 +3075,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71H104KA93D"
+		(property "Manufacturer_Part_Number" "CL05B104KO5NNNC"
+			(at 220.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C1525"
 			(at 220.98 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2701,7 +3223,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:R_0603_1608Metric"
+		(property "Footprint" "OPEN_TEMP:R_0402_1005Metric"
 			(at 106.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2745,7 +3267,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RT0603BRD073K16L"
+		(property "Manufacturer_Part_Number" "RT0402BRD073K16L"
+			(at 106.68 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C852759"
 			(at 106.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3038,7 +3571,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:R_0603_1608Metric"
+		(property "Footprint" "OPEN_TEMP:R_0402_1005Metric"
 			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3082,7 +3615,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RT0603BRD071K15L"
+		(property "Manufacturer_Part_Number" "RT0402BRD071K15L"
+			(at 106.68 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C852600"
 			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -3351,6 +3895,17 @@
 				)
 			)
 		)
+		(property "Supplier Part Number" "C6848499"
+			(at 236.22 113.03 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "30ded432-129e-5598-9c22-97a1d5e8755b")
 		)
@@ -3465,7 +4020,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF C0G"
+		(property "Value" "10nF"
 			(at 62.23 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3476,7 +4031,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:C_0603_1608Metric"
+		(property "Footprint" "OPEN_TEMP:C_0402_1005Metric"
 			(at 66.04 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3509,7 +4064,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Samsung"
 			(at 66.04 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3520,7 +4075,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H103JA01D"
+		(property "Manufacturer_Part_Number" "CL05B103KB5NNNC"
+			(at 66.04 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C15195"
 			(at 66.04 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3624,6 +4190,17 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPS7A9001DSKR"
+			(at 86.36 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C840111"
 			(at 86.36 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3842,6 +4419,17 @@
 				)
 			)
 		)
+		(property "Supplier Part Number" "C10428"
+			(at 205.74 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf26b602-6323-5a29-b247-1ca3ac57e8d9")
 		)
@@ -4046,7 +4634,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10µF"
+		(property "Value" "22µF"
 			(at 148.59 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4057,7 +4645,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:C_0805_2012Metric"
+		(property "Footprint" "OPEN_TEMP:C_0603_1608Metric"
 			(at 144.78 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4101,7 +4689,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL21B106KOQNNNE"
+		(property "Manufacturer_Part_Number" "CL10A226MQ8NRNC"
+			(at 144.78 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C59461"
 			(at 144.78 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4303,7 +4902,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF C0G"
+		(property "Value" "10nF"
 			(at 130.81 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4314,7 +4913,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:C_0603_1608Metric"
+		(property "Footprint" "OPEN_TEMP:C_0402_1005Metric"
 			(at 127 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4347,7 +4946,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata"
+		(property "Manufacturer_Name" "Samsung"
 			(at 127 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4358,7 +4957,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1885C1H103JA01D"
+		(property "Manufacturer_Part_Number" "CL05B103KB5NNNC"
+			(at 127 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C15195"
 			(at 127 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4472,6 +5082,17 @@
 				)
 			)
 		)
+		(property "Supplier Part Number" "C3030991"
+			(at 172.72 80.01 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b60a712-0671-5c82-80f6-056589c334ad")
 		)
@@ -4567,6 +5188,120 @@
 	)
 	(symbol
 		(lib_id "OPEN_TEMP:R")
+		(at 114.3 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a3f0c64-98fe-4a7a-8c6f-668ef026b62a")
+		(property "Reference" "R47"
+			(at 116.84 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.42kΩ"
+			(at 116.84 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OPEN_TEMP:R_0402_1005Metric"
+			(at 114.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 114.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "UNI-ROYAL"
+			(at 114.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "0402WGF4421TCE"
+			(at 114.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C52269"
+			(at 114.3 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c9bf514-a21b-4d68-9777-8364d0afe1e4")
+		)
+		(pin "2"
+			(uuid "7e9a9fb9-0a53-4f0a-b86c-99d1448e38b0")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OPEN_TEMP:R")
 		(at 172.72 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -4598,7 +5333,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 172.72 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4631,7 +5366,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Yageo"
+		(property "Manufacturer_Name" "UNI-ROYAL"
 			(at 172.72 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4642,7 +5377,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071K5L"
+		(property "Manufacturer_Part_Number" "0402WGF1501TCE"
+			(at 172.72 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C25867"
 			(at 172.72 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4779,7 +5525,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 236.22 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4812,7 +5558,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Yageo"
+		(property "Manufacturer_Name" "UNI-ROYAL"
 			(at 236.22 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4823,7 +5569,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071K5L"
+		(property "Manufacturer_Part_Number" "0402WGF1501TCE"
+			(at 236.22 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C25867"
 			(at 236.22 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4844,6 +5601,141 @@
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
 					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OPEN_TEMP:TPS259521DSGR")
+		(at 96.52 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98c0faea-b375-4c9b-aead-bf3eec0e9761")
+		(property "Reference" "IC10"
+			(at 95.25 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TPS259521DSGR"
+			(at 97.79 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OPEN_TEMP:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2595.pdf"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "eFuse 2.7 V to 18 V, 34 mOhm, 3.8 V output overvoltage clamp, adjustable current limit, auto-retry, WSON-8"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS259521DSGR"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C882749"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32382863-cfb2-4af5-9736-0f063f2e1c54")
+		)
+		(pin "2"
+			(uuid "a079e6fa-ec89-4ab3-9528-ec98c4860d75")
+		)
+		(pin "3"
+			(uuid "4a6b27e6-a164-4846-ba6c-00ed17a48f56")
+		)
+		(pin "4"
+			(uuid "4c08ada4-e2fe-48e5-81ae-172efa8566eb")
+		)
+		(pin "5"
+			(uuid "c44dc4fe-ae05-407c-97a4-3a11421192b6")
+		)
+		(pin "6"
+			(uuid "7559dbf5-585a-4f89-99ab-d9c3224db1d9")
+		)
+		(pin "7"
+			(uuid "13a916d7-f8d0-4bbb-b9f3-1d44349437cd")
+		)
+		(pin "8"
+			(uuid "bc61760c-06e0-4f17-9143-3a4eac0fbbd7")
+		)
+		(pin "9"
+			(uuid "f940ccb3-03ab-44c9-8798-41a57fbefe71")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
+					(reference "IC10")
 					(unit 1)
 				)
 			)
@@ -4959,7 +5851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 251.46 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4992,7 +5884,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Yageo"
+		(property "Manufacturer_Name" "UNI-ROYAL"
 			(at 251.46 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5003,7 +5895,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071K5L"
+		(property "Manufacturer_Part_Number" "0402WGF1501TCE"
+			(at 251.46 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C25867"
 			(at 251.46 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -5108,6 +6011,120 @@
 		)
 	)
 	(symbol
+		(lib_id "OPEN_TEMP:C")
+		(at 71.12 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b881e592-776f-4760-b734-275280f42cd1")
+		(property "Reference" "C24"
+			(at 74.93 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1µF"
+			(at 74.93 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "OPEN_TEMP:C_0402_1005Metric"
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Samsung"
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL05B104KO5NNNC"
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C1525"
+			(at 71.12 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dc3ed7c-b30d-4e19-aa48-1d1ae0271acd")
+		)
+		(pin "2"
+			(uuid "0adb174a-31d0-4d65-927a-fdde7acbf247")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "OPEN_TEMP:LED")
 		(at 251.46 140.97 90)
 		(unit 1)
@@ -5185,6 +6202,17 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "150060YS75000"
+			(at 251.46 140.97 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C6784997"
 			(at 251.46 140.97 270)
 			(hide yes)
 			(show_name no)
@@ -5320,7 +6348,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 185.42 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5353,7 +6381,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Yageo"
+		(property "Manufacturer_Name" "UNI-ROYAL"
 			(at 185.42 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5364,7 +6392,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+		(property "Manufacturer_Part_Number" "0402WGF1003TCE"
+			(at 185.42 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C25741"
 			(at 185.42 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -5548,6 +6587,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 114.3 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce89e256-8968-4604-a7c7-6793753feb1b")
+		(property "Reference" "#PWR065"
+			(at 114.3 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4fec323-bc29-42d8-9268-ee9b39216570")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 144.78 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -5619,6 +6736,84 @@
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
 					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d98410cb-f929-4c8b-9d80-37a19f5d0953")
+		(property "Reference" "#PWR064"
+			(at 71.12 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0344db87-8fd0-46c5-b2e7-e7f1467af78d")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -5723,7 +6918,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10µF"
+		(property "Value" "22µF"
 			(at 54.61 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5734,7 +6929,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:C_0805_2012Metric"
+		(property "Footprint" "OPEN_TEMP:C_0603_1608Metric"
 			(at 58.42 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -5778,7 +6973,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL21B106KOQNNNE"
+		(property "Manufacturer_Part_Number" "CL10A226MQ8NRNC"
+			(at 58.42 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C59461"
 			(at 58.42 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -5955,6 +7161,161 @@
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
 					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5b88482-e056-4ef5-ac97-22d2e3589cd2")
+		(property "Reference" "#PWR066"
+			(at 96.52 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 96.52 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "546672b7-2cae-4c94-8e70-d8d32ceedd96")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 121.92 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff2b3bc6-dc9c-4e36-8c25-1ffff3f7176c")
+		(property "Reference" "#PWR067"
+			(at 121.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 121.92 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 121.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7937ca9-af62-4ba4-b875-0de6538a69c2")
+		)
+		(instances
+			(project "OPEN_TEMP"
+				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/5c705ac4-7216-412a-a4e4-fff98ed55c72"
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)

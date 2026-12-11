@@ -327,7 +327,7 @@
 		)
 		(uuid "6d33f6d6-a1b5-5754-a0b9-54c96ccea3c1")
 	)
-	(text "3.3 V, ≤ 10 mA"
+	(text "3.3 V, ≤ 11 mA (5 V tolerant)"
 		(exclude_from_sim no)
 		(at 345 218 0)
 		(effects
@@ -395,7 +395,7 @@
 		)
 		(uuid "8639bb99-e252-5b3d-b017-87038387ad5f")
 	)
-	(text "8 NTC + 1 check channel"
+	(text "8 NTC + 2 check channels"
 		(exclude_from_sim no)
 		(at 345 188 0)
 		(effects
@@ -461,7 +461,7 @@
 		)
 		(uuid "b18e4162-0457-56f7-b990-56b26b72c31d")
 	)
-	(text "IC1 REFOUT (0.1 µF), also REFIN1(+) by a Kelvin trace  ·  ≤ 1.9 mA, 10 mA max"
+	(text "IC1 REFOUT (0.1 µF), also REFIN1(+) by a Kelvin trace  ·  ≤ 2.2 mA, 10 mA max"
 		(exclude_from_sim no)
 		(at 172 124 0)
 		(effects
@@ -684,7 +684,7 @@
 		)
 		(uuid "5ce41562-edb7-48c3-bec3-c51eda1ace85")
 	)
-	(text_box "RN1, RN2 / C1 … C8  (x8)\n1 kΩ, 100 nF C0G\n\n-3 dB from 150 Hz (-30 °C)\nto 780 Hz (155 °C)"
+	(text_box "RN1, RN2 / C1 … C8  (x8)\n1 kΩ, 33 nF C0G\n\n-3 dB from 460 Hz (-30 °C)\nto 2.4 kHz (155 °C)"
 		(exclude_from_sim no)
 		(at 236 56 0)
 		(size 52 26)
@@ -706,7 +706,7 @@
 		)
 		(uuid "6606a8b5-ddbe-5cf3-a497-385543b7fe85")
 	)
-	(text_box "IC1\nAD7124-8BCPZ\n\n24 bit Σ-Δ\nLFCSP-32\n\n8 pseudo-diff. inputs\nAIN0 … AIN7\nAINCOM = AIN8\nAIN9 = check channel\n\nREFIN1 = VEXC\nratiometric\n\nREFOUT 2.5 V\n= VEXC"
+	(text_box "IC1\nAD7124-8BCPZ\n\n24 bit Σ-Δ\nLFCSP-32\n\n8 pseudo-diff. inputs\nAIN0 … AIN7\nAINCOM = AIN8\nAIN9, AIN10 = checks\n\nREFIN1 = VEXC\nratiometric\n\nREFOUT 2.5 V\n= VEXC"
 		(exclude_from_sim no)
 		(at 312 56 0)
 		(size 46 84)
@@ -826,7 +826,7 @@
 		)
 		(uuid "ae7483c7-329b-58f4-900a-d3dbdc3e30ba")
 	)
-	(text_box "Host interface\nJ9, 2x5 2.54 mm\n(Dupont)\n\nSPI mode 3\n≤ 5 MHz\n\nSCLK, DIN,\nDOUT/RDY,\nCS, SYNC\n\nESD IC8, IC9\n+3.3V via FB1"
+	(text_box "Host interface\nJ9, 2x5 2.54 mm\nkeyed box header\n\nSPI mode 3\n≤ 5 MHz\n\nSCLK, DIN,\nDOUT/RDY,\nCS, SYNC\n\n+3.3V via FB1, IC10"
 		(exclude_from_sim no)
 		(at 370 56 0)
 		(size 30 46)
@@ -848,7 +848,7 @@
 		)
 		(uuid "b0d67a2b-1575-5669-8c71-2e7f983405c6")
 	)
-	(text_box "J1 … J8  JST PH 2 mm\nB2B-PH-K-S, 2 pins\n\nESD: IC2 … IC5\nTPD4E1U06, 16 lines"
+	(text_box "J1 … J8  JST GH 1.25 mm\nSM02B-GHS-TB, locking\n\nESD: IC2 … IC5\nTPD4E1U06, 16 lines"
 		(exclude_from_sim no)
 		(at 92 56 0)
 		(size 50 26)
@@ -915,7 +915,7 @@
 		)
 		(uuid "f454f14e-16a9-524e-98cb-4707971314f6")
 	)
-	(text_box "Plage de TAP (TDK, Rref 10 kΩ, Rs 1 kΩ)\n   TAP = 2.5 V × 10 kΩ / (11 kΩ + RNTC)\n   −30 °C : 206 kΩ → 0.115 V   ·   150 °C : 192 Ω → 2.234 V\nCharge de VEXC\n   8 × 2.5 V / 11 kΩ + 2.5 V / 21 kΩ (contrôle) = 1.94 mA max\n   fil VEXC à la masse : 2.5 mA + 7 × 0.23 mA + 0.12 mA = 4.2 mA\nFiltre d'entrée\n   f = 1 / (2π × (1 kΩ + Rref || (Rs + RNTC)) × 100 nF)\n   = 150 Hz (−30 °C) … 780 Hz (155 °C)\nSensibilité : 25.4 mV/°C à 25 °C, 0.85 mV/°C à 150 °C"
+	(text_box "Plage de TAP (TDK, Rref 10 kΩ, Rs 1 kΩ)\n   TAP = 2.5 V × 10 kΩ / (11 kΩ + RNTC)\n   −30 °C : 206 kΩ → 0.115 V   ·   150 °C : 192 Ω → 2.234 V\nCharge de VEXC\n   8 × 2.5 V / 11 kΩ + 2.5 V / 21 kΩ + 2.5 V / 11.2 kΩ (contrôles) = 2.16 mA max\n   fil VEXC à la masse : 2.5 mA + 7 × 0.23 mA + 0.12 mA + 0.22 mA = 4.4 mA\nFiltre d'entrée\n   f = 1 / (2π × (1 kΩ + Rref || (Rs + RNTC)) × 33 nF)\n   = 460 Hz (−30 °C) … 2.4 kHz (155 °C)\nSensibilité : 25.4 mV/°C à 25 °C, 0.85 mV/°C à 150 °C"
 		(exclude_from_sim no)
 		(at 212.09 203.2 0)
 		(size 101.6 33.02)

@@ -12,6 +12,175 @@
 	)
 	(lib_symbols)
 	(rectangle
+		(start 156.11 162.72)
+		(end 156.31 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "02b55f2f-d83e-47c2-b421-0373e889f91b")
+	)
+	(rectangle
+		(start 91.2495 132.24)
+		(end 109.4105 137.32)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 190 232 215 1)
+		)
+		(uuid "0c060514-9d6f-484f-a182-275685bef534")
+	)
+	(rectangle
+		(start 107.7341 139.86)
+		(end 254 144.94)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 20 160 110 1)
+		)
+		(uuid "231b46dd-78cd-4994-aecb-8b2f994c69d6")
+	)
+	(rectangle
+		(start 211.99 162.72)
+		(end 212.19 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "231b7d15-8488-4bd1-b85c-b65fb0568549")
+	)
+	(rectangle
+		(start 86.36 155.1)
+		(end 226.06 160.18)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 214 221 224 1)
+		)
+		(uuid "257ef970-ecf7-4b0a-b44d-3a72f7176e80")
+	)
+	(rectangle
+		(start 107.315 147.48)
+		(end 138.049 152.56)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 216 208 238 1)
+		)
+		(uuid "36aca900-0180-4be7-9f33-b222e74691a8")
+	)
+	(rectangle
+		(start 198.02 162.72)
+		(end 198.22 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "4640d4a7-3635-4ff4-bcc8-f4774b9d9817")
+	)
+	(rectangle
+		(start 128.17 162.72)
+		(end 128.37 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "60eb57bf-5ed9-40e4-8195-e68650d689bf")
+	)
+	(rectangle
+		(start 109.4105 132.24)
+		(end 254 137.32)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 20 160 110 1)
+		)
+		(uuid "6d2e1307-e61c-482d-8d5a-facc4f4da1c6")
+	)
+	(rectangle
+		(start 184.05 162.72)
+		(end 184.25 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "85eb4380-2ce1-4356-9108-dcf5154eb690")
+	)
+	(rectangle
+		(start 86.26 162.72)
+		(end 86.46 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "8e7692c6-2ed0-4833-8327-8e9988979ea6")
+	)
+	(rectangle
+		(start 138.049 147.48)
+		(end 254 152.56)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 111 84 181 1)
+		)
+		(uuid "9c0b7e14-1d20-498a-a51e-508c1e897ac4")
+	)
+	(rectangle
+		(start 239.93 162.72)
+		(end 240.13 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "9d1f6a00-60ae-4b60-bab0-9359add5a1c9")
+	)
+	(rectangle
 		(start 45.72 39.37)
 		(end 266.7 240.03)
 		(stroke
@@ -23,6 +192,162 @@
 			(type none)
 		)
 		(uuid "ad848d82-f18b-4071-837d-5978b0599b74")
+	)
+	(rectangle
+		(start 100.23 162.72)
+		(end 100.43 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "b55844b5-496c-4e11-94a7-125b9c230e6e")
+	)
+	(rectangle
+		(start 91.2495 124.62)
+		(end 254 129.7)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 30 110 220 1)
+		)
+		(uuid "b896de8f-a567-48ce-9d74-0db5a8c2c6d4")
+	)
+	(rectangle
+		(start 88.4555 124.62)
+		(end 91.2495 129.7)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 190 214 245 1)
+		)
+		(uuid "bb29d3c0-e233-4c05-bc57-c7bb77f09c72")
+	)
+	(rectangle
+		(start 86.36 117)
+		(end 254 122.08)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 120 120 120 1)
+		)
+		(uuid "bc424986-26dd-4aea-b5b9-c54480c3bde9")
+	)
+	(rectangle
+		(start 226.06 155.1)
+		(end 254 160.18)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 55 71 79 1)
+		)
+		(uuid "bcf6feaa-a6d2-4bff-8375-f17cb200d267")
+	)
+	(rectangle
+		(start 142.14 162.72)
+		(end 142.34 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "c0b53a2d-dca9-45dd-9e8f-f16c92fb5081")
+	)
+	(rectangle
+		(start 114.2 162.72)
+		(end 114.4 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "c7b1bde9-dd24-49bb-9aed-57d678303df2")
+	)
+	(rectangle
+		(start 170.08 162.72)
+		(end 170.28 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "da458182-4360-4a4f-8077-61c036150118")
+	)
+	(rectangle
+		(start 253.9 162.72)
+		(end 254.1 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "daec1819-3eb1-4adf-a312-6fb927ec77b0")
+	)
+	(rectangle
+		(start 225.96 162.72)
+		(end 226.16 164.12)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "ed27b34b-21c6-43bd-8c51-ddcabfe2bc0a")
+	)
+	(rectangle
+		(start 86.36 162.72)
+		(end 254 162.92)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 90 90 90 1)
+		)
+		(uuid "fc6130b7-eb81-42c9-84c4-62447a7d1ad6")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 198.12 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "09c40bed-7935-4498-b06c-7902ff9370ad")
 	)
 	(text "References:"
 		(exclude_from_sim no)
@@ -39,19 +364,266 @@
 		)
 		(uuid "178e59e0-63b2-4c81-8c78-2d9914b469f0")
 	)
-	(text "À DESSINER"
+	(text "3.3 V"
 		(exclude_from_sim no)
-		(at 156.21 142.24 0)
+		(at 87.56 120.4 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 4 4)
-				(thickness 0.8)
+				(size 1.27 1.27)
+				(thickness 0.254)
 				(bold yes)
-				(color 200 200 200 1)
+				(color 255 255 255 1)
 			)
+			(justify left bottom)
 		)
-		(uuid "280a7696-3a60-4558-8bf3-a2f395a8a708")
+		(uuid "1d58af5d-db34-4deb-b9d1-e9138ee3f945")
+	)
+	(text "Hôte"
+		(exclude_from_sim no)
+		(at 83.82 158.7 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "29483fec-7efa-4c3d-b411-196db03000dc")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 170.18 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "3c960651-c288-498e-935e-5b01dac1d058")
+	)
+	(text "2.998 V à 1.7 ms"
+		(exclude_from_sim no)
+		(at 110.6105 135.64 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f29f9e0-10fe-4972-95a5-b686f6b8f425")
+	)
+	(text "ms"
+		(exclude_from_sim no)
+		(at 257.5 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "40293186-bde2-4f51-b6fd-c83e71200149")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 156.21 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "43eaf8a9-cc28-4f85-843a-20f9fe436714")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 114.3 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "47d6ec50-e3fb-4c34-9125-53a02b3f1dd1")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 128.27 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "4ed79a46-b389-47b0-a1bb-f9363cda10d9")
+	)
+	(text "PG_3V0A, D2"
+		(exclude_from_sim no)
+		(at 83.82 143.46 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "5b2ce261-6b78-4182-b588-ccd1b0ce6154")
+	)
+	(text "11"
+		(exclude_from_sim no)
+		(at 240.03 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "69095798-a12a-4e84-a171-293f85095392")
+	)
+	(text "+3.0VA (IC6)"
+		(exclude_from_sim no)
+		(at 83.82 135.84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "71b1aa93-68e7-4dcb-9d6e-8fbe5b26847f")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 142.24 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "755a814f-5733-4fc1-8c37-e89d6faa554e")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 100.33 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "7dcc003a-ada7-4f76-b8be-929bfa7af171")
+	)
+	(text "Les zones claires sont les rampes et les délais internes. Rien n'est mesuré : à confirmer à l'oscilloscope sur TP1 (+3.3V), TP2 (+3.0VA), TP6 (PG_3V0A) et TP4 (VEXC)."
+		(exclude_from_sim no)
+		(at 48.26 171.22 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 105 105 105 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e5043b6-5513-405f-a77d-0edfaed6a71b")
+	)
+	(text "reset, configuration"
+		(exclude_from_sim no)
+		(at 227.26 158.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "93427b67-9bc9-490c-87b1-e339be4f9d57")
+	)
+	(text "prêt à ≈ 4 ms : attend une écriture"
+		(exclude_from_sim no)
+		(at 139.249 150.88 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0021c3d-17d3-4219-9dc1-08814bd8983d")
+	)
+	(text "7"
+		(exclude_from_sim no)
+		(at 184.15 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "a12fb4e2-7650-47d9-97a4-5a3016b420f3")
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 212.09 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "a4a45b4d-3159-423f-ab27-459f3c6cf23c")
+	)
+	(text "rampe 1.3 ms"
+		(exclude_from_sim no)
+		(at 92.4495 135.64 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 40 40 40 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a94f9374-d385-4e69-b35a-3f70c550c790")
 	)
 	(text "IC1 datasheet"
 		(exclude_from_sim no)
@@ -67,18 +639,172 @@
 		)
 		(uuid "aa3036a0-fc72-4320-9318-9958c3c2086e")
 	)
-	(text_box "• Rails d'abord, puis reset et configuration de IC1 par l'hôte.\n• Vérifier les contraintes de séquencement de la fiche technique."
+	(text "3.3 V à 0.35 ms"
 		(exclude_from_sim no)
-		(at 270.51 60.84 0)
-		(size 102.87 7.5)
-		(margins 1.3525 1.3525 1.3525 1.3525)
+		(at 92.4495 128.02 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b370af5e-0d40-4fdb-95b6-38288363f96e")
+	)
+	(text "reset interne, 2 ms"
+		(exclude_from_sim no)
+		(at 108.515 150.88 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 40 40 40 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3d4cf78-9122-418c-8f62-49e15dd221b6")
+	)
+	(text "PG haut à 1.5 ms"
+		(exclude_from_sim no)
+		(at 108.9341 143.26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d262576d-4187-474c-a6d8-4d6c0e598d8c")
+	)
+	(text "+3V3_J9 (hôte)"
+		(exclude_from_sim no)
+		(at 83.82 120.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "dc91c1db-fe96-437c-9e83-d3eeaf68d523")
+	)
+	(text "t0 : instant où l'hôte applique le 3.3 V sur J9. Le délai de démarrage propre à IC6 n'est pas compté (non chiffré ici) : les temps sont des minimums."
+		(exclude_from_sim no)
+		(at 48.26 99.82 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 105 105 105 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e31c2956-d292-4358-a79c-7f56477acb10")
+	)
+	(text "12"
+		(exclude_from_sim no)
+		(at 254 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "eb976217-fde2-4965-8daa-6e4669121374")
+	)
+	(text "IC1 AD7124-8"
+		(exclude_from_sim no)
+		(at 83.82 151.08 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ec40a2dd-6e5d-4f87-91b7-17854c78208a")
+	)
+	(text "10"
+		(exclude_from_sim no)
+		(at 226.06 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "ed48b6a6-0aa7-4a3c-8447-b0de1a1f2f65")
+	)
+	(text "0"
+		(exclude_from_sim no)
+		(at 86.36 166.92 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 60 60 60 1)
+			)
+			(justify bottom)
+		)
+		(uuid "ee8c1f94-182b-4066-8f4e-07f015533586")
+	)
+	(text "+3.3V (IC10)"
+		(exclude_from_sim no)
+		(at 83.82 128.22 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef83cca7-6cb1-4a66-894a-be56b045d192")
+	)
+	(text "attente 10 ms, ~{CS} et ~{SYNC} hauts"
+		(exclude_from_sim no)
+		(at 87.56 158.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 40 40 40 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fff6c27b-1709-4d51-ab1d-34fdde69950c")
+	)
+	(text_box "reset interne 146 µs, 2 ms pour s'établir"
+		(exclude_from_sim no)
+		(at 200.66 86.36 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
 		(stroke
-			(width -0.0001)
+			(width 0.15)
 			(type solid)
+			(color 150 150 150 1)
 		)
 		(fill
 			(type color)
-			(color 253 241 226 1)
+			(color 255 255 255 1)
 		)
 		(effects
 			(font
@@ -86,86 +812,13 @@
 				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
-			(justify left top)
-		)
-		(uuid "0e574f14-3f5e-45c1-8fb8-8abd91ae39db")
-	)
-	(text_box "SIMULATION"
-		(exclude_from_sim no)
-		(at 270.51 69.61 0)
-		(size 102.87 6.35)
-		(margins 1.6 1.6 1.6 1.6)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 46 125 50 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(thickness 0.36)
-				(bold yes)
-				(color 255 255 255 1)
-			)
 			(justify left)
 		)
-		(uuid "1507f30c-9df4-4421-9cf1-dd88afac58a2")
+		(uuid "0b6ae3db-e9b4-48b9-bfec-a2a27e20a626")
 	)
-	(text_box "DESCRIPTION"
+	(text_box "DESIGN NOTE · DÉMARRAGE"
 		(exclude_from_sim no)
-		(at 270.51 39.37 0)
-		(size 102.87 6.35)
-		(margins 1.6 1.6 1.6 1.6)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 0 105 120 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.8 1.8)
-				(thickness 0.36)
-				(bold yes)
-				(color 255 255 255 1)
-			)
-			(justify left)
-		)
-		(uuid "1b6959ed-9b8f-4ad4-8ff7-73076ef58482")
-	)
-	(text_box "Ordre de montée des rails (page 6), temps d'établissement et délai minimal avant la mise en service de IC1. À remplir quand l'alimentation est dessinée (simulations LTspice)."
-		(exclude_from_sim no)
-		(at 270.51 45.72 0)
-		(size 102.87 7.5)
-		(margins 1.3525 1.3525 1.3525 1.3525)
-		(stroke
-			(width -0.0001)
-			(type solid)
-		)
-		(fill
-			(type color)
-			(color 230 243 245 1)
-		)
-		(effects
-			(font
-				(face "Arial")
-				(size 1.27 1.27)
-				(color 0 0 0 1)
-			)
-			(justify left top)
-		)
-		(uuid "3c886490-fa07-4e20-84e9-993d9c8c9273")
-	)
-	(text_box "DESIGN NOTE"
-		(exclude_from_sim no)
-		(at 270.51 54.49 0)
+		(at 270.51 60.29 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -186,7 +839,344 @@
 			)
 			(justify left)
 		)
-		(uuid "4d0966bf-16bd-438b-bda2-cdc02865f132")
+		(uuid "1008847c-8650-495b-abc3-67d032638b4b")
+	)
+	(text_box "4"
+		(exclude_from_sim no)
+		(at 48.26 76.2 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "117bbf26-d01a-41a1-8808-4cb851d13b66")
+	)
+	(text_box "l'hôte applique son 3.3 V"
+		(exclude_from_sim no)
+		(at 200.66 60.96 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "1365c825-ac93-41fc-b8aa-e819b0f264b8")
+	)
+	(text_box "SOURCE"
+		(exclude_from_sim no)
+		(at 96.52 55.88 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 235 235 235 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "1b11ab0c-77d7-424a-8c15-9cca0af6997b")
+	)
+	(text_box "+3V3_J9"
+		(exclude_from_sim no)
+		(at 60.96 60.96 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "203c7df0-5a12-4130-8fdb-a0bde8f8030b")
+	)
+	(text_box "hôte, J9 broche 1"
+		(exclude_from_sim no)
+		(at 96.52 60.96 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "22020200-a11b-4980-8b7e-31f8d1693501")
+	)
+	(text_box "seuil 2.54 V, délai 147 µs, rampe 16.3 V/ms"
+		(exclude_from_sim no)
+		(at 200.66 71.12 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "323398a1-7f17-46dd-84ae-cd04eb45407f")
+	)
+	(text_box "CHRONOLOGIE DU DÉMARRAGE   ·   ÉCHELLE LINÉAIRE, 0 À 12 ms"
+		(exclude_from_sim no)
+		(at 48.26 108 0)
+		(size 215.9 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 162 22 34 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "32d163a6-5b45-45eb-89d7-50f4fe8763ff")
+	)
+	(text_box "3.3 V ±5 % (3.135 … 3.465 V)"
+		(exclude_from_sim no)
+		(at 132.08 60.96 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "343d357b-8775-45f3-8536-26387ee63ce0")
+	)
+	(text_box "≈ 4 ms"
+		(exclude_from_sim no)
+		(at 172.72 86.36 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "3c0b2bc5-9ecc-4be0-a10c-4f99ad460fe5")
+	)
+	(text_box "+3.0VA"
+		(exclude_from_sim no)
+		(at 60.96 81.28 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "43626f62-04d4-40c4-83e4-706a8cbbcdd1")
+	)
+	(text_box "À MESURER"
+		(exclude_from_sim no)
+		(at 270.51 131.83 0)
+		(size 102.87 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 106 27 154 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "47518f43-1d54-4b31-a2ff-92053ed5f03f")
+	)
+	(text_box "Pas de simulation LTspice pour cette carte : les temps viennent des fiches techniques. À relever à l'oscilloscope à la réception : +3.3V (TP1), +3.0VA (TP2), PG_3V0A (TP6), VEXC (TP4)."
+		(exclude_from_sim no)
+		(at 270.51 138.18 0)
+		(size 102.87 9.1)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 243 232 246 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "47a61902-da33-45b4-b6f7-a834133ea70e")
+	)
+	(text_box "suit +3V3_J9"
+		(exclude_from_sim no)
+		(at 200.66 66.04 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "489a2580-fea6-4bee-b446-0efb5ca0b443")
+	)
+	(text_box "+3.3V"
+		(exclude_from_sim no)
+		(at 60.96 71.12 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "491acd95-554e-4cb6-bba4-fcf1e9e70100")
 	)
 	(text_box "SÉQUENCE DE DÉMARRAGE   ·   RAILS ET DÉLAI AVANT LA PREMIÈRE CONVERSION"
 		(exclude_from_sim no)
@@ -213,6 +1203,319 @@
 		)
 		(uuid "4ee96de2-d6d9-4685-9ef8-62772da5a2af")
 	)
+	(text_box "SÉQUENCE CÔTÉ HÔTE (RECOMMANDÉE)"
+		(exclude_from_sim no)
+		(at 48.26 178 0)
+		(size 215.9 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 55 71 79 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "51633f6a-aa09-4a76-a0af-8a0aba940d26")
+	)
+	(text_box "EN = IN, rampe NR/SS de 1.3 ms"
+		(exclude_from_sim no)
+		(at 200.66 81.28 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "518b7b1b-8188-4583-aa87-37554193bd48")
+	)
+	(text_box "0 V tant que l'hôte n'a pas configuré IC1"
+		(exclude_from_sim no)
+		(at 200.66 91.44 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "5b4e7704-399e-4ad5-9ebb-83273176c5b9")
+	)
+	(text_box "0"
+		(exclude_from_sim no)
+		(at 172.72 66.04 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "5bcf9553-6090-4f64-aa87-e02f49451353")
+	)
+	(text_box "ferrite FB1"
+		(exclude_from_sim no)
+		(at 96.52 66.04 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "5d6ccfda-583e-4228-bd8f-47fb6cc71ae4")
+	)
+	(text_box "Ordre de montée des rails de la page 6 et délai minimal avant que l'hôte parle à IC1.\nDeux rails seulement : +3.3V (hôte, par FB1 et IC10) puis +3.0VA (IC6). Aucun ordre n'est imposé entre eux : +3.0VA est tiré de +3.3V, il monte donc toujours après.\nVEXC (2.5 V) n'existe qu'après la configuration de IC1 par l'hôte."
+		(exclude_from_sim no)
+		(at 270.51 45.72 0)
+		(size 102.87 13.3)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 230 243 245 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "6ccd76f2-8191-47cc-8497-b35ab6491d81")
+	)
+	(text_box "RAIL / ÉVÉNEMENT"
+		(exclude_from_sim no)
+		(at 60.96 55.88 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 235 235 235 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "6d553663-7655-4f0d-9d72-d534a869f46b")
+	)
+	(text_box "• IC10 démarre dès 2.54 V sur +3V3_FB, après 147 µs, et monte à 16.3 V/ms (dVdt libre) : +3.3V est établi 0.35 ms après l'hôte (fiche TI SLVSE57C).\n• IC6 démarre avec +3.3V (EN = IN). SS_CTRL à GND : C18 10 nF chargé à 6.2 µA, rampe de 1.3 ms (fiche TI SBVS324B). PG monte à 91 % de 3.0 V.\n• IC1 fait son reset tout seul à la mise sous tension : 90 périodes de l'horloge 614.4 kHz, soit 146 µs. La fiche (Rev. F) donne 2 ms typiques pour démarrer et s'établir.\n• R30 et R31 (100 kΩ vers +3.3V) tiennent ~{CS} et ~{SYNC} hauts tant que l'hôte n'a pas configuré ses broches : ~{SYNC} bas garderait le modulateur en reset.\n• Si l'hôte pilote le SPI avant d'alimenter la carte, RN3 et R29 (100 Ω) limitent le courant dans les diodes d'entrée de IC1 (10 mA au plus par broche, fiche)."
+		(exclude_from_sim no)
+		(at 270.51 66.64 0)
+		(size 102.87 26)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 253 241 226 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "6ea44010-cdda-4bd9-8dee-1d4112a22762")
+	)
+	(text_box "CALCULS & BUDGET"
+		(exclude_from_sim no)
+		(at 270.51 93.91 0)
+		(size 102.87 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 46 125 50 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "7593fa31-1c18-4524-b3e2-f942fb2922f5")
+	)
+	(text_box "SÉQUENCE DES RAILS   ·   VALEURS CALCULÉES DEPUIS LES FICHES"
+		(exclude_from_sim no)
+		(at 48.26 50.8 0)
+		(size 215.9 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 162 22 34 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "7599fe0c-c79b-450b-bf0c-9ba3ae0272e8")
+	)
+	(text_box "IC1 AD7124-8"
+		(exclude_from_sim no)
+		(at 96.52 86.36 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "774637b4-8f86-4a6b-8e97-51494ff0387a")
+	)
+	(text_box "t0 = 0"
+		(exclude_from_sim no)
+		(at 172.72 60.96 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "7a3797df-add4-42b4-8d42-2c0fcedfeb23")
+	)
+	(text_box "+3.0VA au-dessus de 91 % (84 … 95 %)"
+		(exclude_from_sim no)
+		(at 200.66 76.2 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "7e49cac7-b751-40f2-9483-afcb8c5ef783")
+	)
 	(text_box "[${#}] ${TITLE}"
 		(exclude_from_sim no)
 		(at 161.29 20.32 0)
@@ -236,10 +1539,152 @@
 		)
 		(uuid "84fb8b32-ad13-44b1-99c1-6790bacd8dbf")
 	)
-	(text_box "Simulations LTspice prévues dans Simulation/LTspice (démarrage, ondulation, PSRR, filtres d'entrée), comme sur OPEN_PHASE et OPEN_WEIGHT."
+	(text_box "VEXC"
 		(exclude_from_sim no)
-		(at 270.51 75.96 0)
-		(size 102.87 7.5)
+		(at 60.96 91.44 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "8572af42-0461-4208-bbae-707436b2588c")
+	)
+	(text_box "7"
+		(exclude_from_sim no)
+		(at 48.26 91.44 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "861fe6b9-ee65-4cc0-ab4d-be3ae84ee2d5")
+	)
+	(text_box "IC10 TPS259521"
+		(exclude_from_sim no)
+		(at 96.52 71.12 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "8e0ea26f-16e0-47b8-8d87-ad1ee71eb5f3")
+	)
+	(text_box "3.3 V"
+		(exclude_from_sim no)
+		(at 132.08 66.04 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "8e2e0d6c-99a1-4ba4-9b19-f69ad9654cad")
+	)
+	(text_box "1"
+		(exclude_from_sim no)
+		(at 48.26 60.96 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "91c6e239-d4e8-4eeb-8c8d-61826a84b05a")
+	)
+	(text_box "3.3 V"
+		(exclude_from_sim no)
+		(at 132.08 76.2 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9fedba54-f4b7-4a52-bdef-d2dfa83baa73")
+	)
+	(text_box "+3.3V (IC10)\n   t = délai + 3.3 V / pente = 147 µs + 3.3 V / 16.3 V/ms = 0.35 ms\n   appel de courant : (C16 + C13 + C20 + C12) × pente ≈ 23.2 µF × 16.3 V/ms = 0.38 A, sous la limite de 0.49 A (0.46 A au minimum)\n+3.0VA (IC6)\n   rampe = 0.8 V × C18 / 6.2 µA = 0.8 V × 10 nF / 6.2 µA = 1.3 ms → 0.35 + 1.3 = 1.65 ms\n   PG à 91 % : 0.35 + 0.91 × 1.3 = 1.53 ms\nIC1\n   reset = 90 / 614.4 kHz = 146 µs ; prêt ≈ 1.65 + 2 = 3.7 ms, arrondi à 4 ms\n   établissement sinc4 = (4 × 32 × 384 + 95) / 614.4 kHz = 80.2 ms par voie\nFiltres avant la première mesure\n   référence : τ = R42 × C22 = 1 kΩ × 33 nF = 33 µs\n   TAP : τ = (Rf + 9.5 kΩ) × Cf = 10.5 kΩ × 33 nF = 0.35 ms à −30 °C"
+		(exclude_from_sim no)
+		(at 270.51 100.26 0)
+		(size 102.87 30.3)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -257,6 +1702,578 @@
 			)
 			(justify left top)
 		)
-		(uuid "a03164af-407f-418f-80bf-15cf52459dbc")
+		(uuid "a0f37742-3626-4968-a50f-1ca2022fcb27")
+	)
+	(text_box "+3V3_FB"
+		(exclude_from_sim no)
+		(at 60.96 66.04 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a1dd247f-5268-4df8-8f5a-27952169f3a2")
+	)
+	(text_box "IC1 prêt"
+		(exclude_from_sim no)
+		(at 60.96 86.36 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a38bd947-3d28-4020-8429-092cfa0176bb")
+	)
+	(text_box "TEMPS DEPUIS t0"
+		(exclude_from_sim no)
+		(at 172.72 55.88 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 235 235 235 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "ac997929-28df-46bc-b3b9-fb025f3e9e38")
+	)
+	(text_box "≈ 1.7 ms"
+		(exclude_from_sim no)
+		(at 172.72 81.28 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "ace68940-9b52-4ad9-aa4b-22360e2d50de")
+	)
+	(text_box "CONDITION"
+		(exclude_from_sim no)
+		(at 200.66 55.88 0)
+		(size 63.5 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 235 235 235 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "aebffdbd-bc96-4989-a752-b2b3f234975a")
+	)
+	(text_box "≈ 1.5 ms"
+		(exclude_from_sim no)
+		(at 172.72 76.2 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "b030d90d-8ca2-4cb5-a96c-49fd6af2c245")
+	)
+	(text_box "3"
+		(exclude_from_sim no)
+		(at 48.26 71.12 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "b37679e0-b5e2-4c60-9755-debf76032cf1")
+	)
+	(text_box "1. Attendre 10 ms après avoir appliqué le 3.3 V : les rails sont établis à ≈ 1.7 ms et IC1 est prêt à ≈ 4 ms. R30 et R31 tiennent ~{CS} et ~{SYNC} hauts pendant ce temps.\n2. Reset de IC1 : ~{CS} bas, 64 périodes SCLK avec DIN = 1, ~{CS} haut. Attendre 1 ms (la fiche demande 90 périodes d'horloge, soit 146 µs).\n3. Lire ID puis STATUS : POR_FLAG = 1 confirme le reset, la lecture de STATUS le remet à 0. S'il revient à 1 plus tard, l'alimentation est tombée : tout reconfigurer.\n4. ADC_CONTROL : REF_EN = 1, POWER_MODE = 11 (pleine puissance), CLK_SEL = 00 (horloge interne 614.4 kHz). VEXC monte à 2.5 V (TP4).\n5. Attendre 10 ms : le filtre R42 · C22 (τ = 33 µs) et les filtres des TAP (τ jusqu'à 0.35 ms à −30 °C, 5 τ = 1.7 ms) s'établissent.\n6. Configuration : REF_SEL = REFIN1, REF_BUFP = 1, REF_BUFM = 0, AIN_BUFP = 1, AIN_BUFM = 0, gain 1, unipolaire. Voies AIN0 … AIN7, AIN9 et AIN10, toutes contre AIN8.\n7. Conversion continue, lecture à chaque front descendant de DOUT/~{RDY}. En sinc4 à 50 SPS (FS = 384) : 80 ms d'établissement par voie, 0.8 s pour les 10 voies.\n8. À chaque cycle, comparer AIN9 (7 989 150) et AIN10 (14 979 657) aux codes relevés à la mise en service (page 4)."
+		(exclude_from_sim no)
+		(at 48.26 184.35 0)
+		(size 215.9 22)
+		(margins 1.3525 1.3525 1.3525 1.3525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 236 239 241 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b6077847-4ba7-435c-bb62-1a6f8930f6f3")
+	)
+	(text_box "IC1 REFOUT"
+		(exclude_from_sim no)
+		(at 96.52 91.44 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "b9b6d6d3-1731-40e5-8a44-3b8563ebeeb2")
+	)
+	(text_box "PG_3V0A, voyant D2"
+		(exclude_from_sim no)
+		(at 60.96 76.2 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "c22e90c1-9819-4c74-a85f-e0a7e7a14334")
+	)
+	(text_box "≈ 0.35 ms"
+		(exclude_from_sim no)
+		(at 172.72 71.12 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "ce0fcb51-bad2-4a84-b9b3-e45f462e327a")
+	)
+	(text_box "IC6 TPS7A90"
+		(exclude_from_sim no)
+		(at 96.52 81.28 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "ce3cc460-8401-4f7b-a8e7-48d19cd8b2e7")
+	)
+	(text_box "5"
+		(exclude_from_sim no)
+		(at 48.26 81.28 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "d31cd4d6-6924-4b30-ab4b-b1adf56735fc")
+	)
+	(text_box "3.3 V (3.6 V si l'hôte fournit 5 V)"
+		(exclude_from_sim no)
+		(at 132.08 71.12 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "d6bbb3ca-0d14-4f6c-b019-ea4f5b438d37")
+	)
+	(text_box "registres par défaut, POR_FLAG = 1"
+		(exclude_from_sim no)
+		(at 132.08 86.36 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "dd901403-e5c7-4041-845d-5f16d40844be")
+	)
+	(text_box "DESCRIPTION"
+		(exclude_from_sim no)
+		(at 270.51 39.37 0)
+		(size 102.87 6.35)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 105 120 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.8 1.8)
+				(thickness 0.36)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "dded0e08-af44-426d-96cb-6e05ea550a5e")
+	)
+	(text_box "NIVEAU"
+		(exclude_from_sim no)
+		(at 132.08 55.88 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 235 235 235 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "dfe5053e-97d0-444e-b6d7-f260caf3dd04")
+	)
+	(text_box "IC6 PG"
+		(exclude_from_sim no)
+		(at 96.52 76.2 0)
+		(size 35.56 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "e0c2dcf8-d08a-48e2-8d3d-6f574898e6e9")
+	)
+	(text_box "après REF_EN = 1"
+		(exclude_from_sim no)
+		(at 172.72 91.44 0)
+		(size 27.94 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "e6fdaec8-3ed5-49d2-9eeb-fcc6893df6a5")
+	)
+	(text_box "2.998 V (2.963 … 3.033 V)"
+		(exclude_from_sim no)
+		(at 132.08 81.28 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "e780da54-b6ca-4418-817d-67b93a82b359")
+	)
+	(text_box "6"
+		(exclude_from_sim no)
+		(at 48.26 86.36 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "f32d72cb-2256-4ef0-83d3-3e4b0098a9ce")
+	)
+	(text_box "2.5 V"
+		(exclude_from_sim no)
+		(at 132.08 91.44 0)
+		(size 40.64 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "fb42c48b-e3be-4641-8169-173b569a2949")
+	)
+	(text_box "ÉTAPE"
+		(exclude_from_sim no)
+		(at 48.26 55.88 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 235 235 235 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "fc8b59d7-dd6d-420b-adda-ab23939b64ef")
+	)
+	(text_box "2"
+		(exclude_from_sim no)
+		(at 48.26 66.04 0)
+		(size 12.7 5.08)
+		(margins 0.6 0.6 0.6 0.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+			(color 150 150 150 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "fd41b032-3dc7-49bf-b64b-cdbd6842e464")
 	)
 )

@@ -1580,7 +1580,7 @@
 		)
 		(uuid "e8b95948-d850-46cb-ba15-9994616e2ebd")
 	)
-	(text "Côté sonde : boîtier PHR-2, contacts SPH-002T-P0.5S."
+	(text "Côté sonde : boîtier GHR-02V-S, contacts SSHL-002T-P0.2 (AWG 26 à 30)."
 		(exclude_from_sim no)
 		(at 175.26 219.71 0)
 		(effects
@@ -1690,7 +1690,7 @@
 	)
 	(text_box "CALCULS & BUDGET"
 		(exclude_from_sim no)
-		(at 270.51 148.02 0)
+		(at 270.51 156.58 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -1738,7 +1738,7 @@
 		)
 		(uuid "1a8e8514-6978-47a4-9a0e-aa69e23a73de")
 	)
-	(text_box "~{CS}"
+	(text_box "DOUT/~{RDY}"
 		(exclude_from_sim no)
 		(at 175.26 185.42 0)
 		(size 34.29 5.08)
@@ -1904,7 +1904,7 @@
 		)
 		(uuid "399c9df2-31e0-4871-b0ff-37cbd8aa1195")
 	)
-	(text_box "• JST PH 2 mm coudé traversant (S2B-PH-K-S) : entrée par le côté, le câble arrive à plat, parallèle à la carte, sans dépasser en hauteur ; côté sonde boîtier PHR-2 et contacts SPH-002T-P0.5S. Pas de verrou : maintenir le câble sur un banc qui vibre.\n• Sondes 10 kΩ ±1 % : TDK B57861S0103F040 (moteur, jusqu'à 155 °C) ou Murata NXFT15XH103FA2B (ESC, batterie, jusqu'à 125 °C). Coefficients B à confirmer sur les fiches.\n• Une sonde n'a pas de polarité ; la carte en a une : broche 1 = VEXC, sauf J3, J4, J7, J8 (LAYOUT NOTE)."
+	(text_box "• JST GH 1.25 mm coudé CMS (SM02B-GHS-TB) : verrou à loquet, le câble tient sur un banc qui vibre (standard des drones) ; 2 pattes soudées reprennent l'effort. Côté sonde : boîtier GHR-02V-S, contacts SSHL-002T-P0.2, AWG 26 à 30.\n• Sondes 10 kΩ ±1 % : TDK B57861S0103F040 (moteur, jusqu'à 155 °C) ou Murata NXFT15XH103FA2B (ESC, batterie, jusqu'à 125 °C). Coefficients B à confirmer sur les fiches.\n• Une sonde n'a pas de polarité ; la carte en a une : broche 1 = VEXC, sauf J3, J4, J7, J8 (LAYOUT NOTE)."
 		(exclude_from_sim no)
 		(at 270.51 64.44 0)
 		(size 102.87 13.24)
@@ -1927,10 +1927,10 @@
 		)
 		(uuid "4092054c-7ede-543f-ad4b-abe56e7edc9e")
 	)
-	(text_box "• J9 2 × 5 coudé 2.54 mm, Würth WR-PHD (61301021021, à vérifier), même famille que J4 d'OPEN_PHASE.\n• Une masse entre chaque signal dans l'ordre du câble plat : SCLK (3) entre deux GND, aucun signal rapide voisin d'un autre.\n• FB1 (Murata BLM18AG601SN1D, 600 Ω à 100 MHz, 0.38 Ω au plus) entre J9 et +3.3V : arrête le bruit haute fréquence de l'hôte avant IC6 et IOVDD ; avec C13 et C16, filtre passe-bas.\n• PWR_FLAG sur +3.3V (après FB1) et GND : l'alimentation entre par ce connecteur."
+	(text_box "• J9 embase HE10 2 × 5 coudée 2.54 mm à détrompeur, Würth WR-BHD (61201021721, à vérifier) : le câble plat ne se branche ni à l'envers ni décalé d'un cran. Une barrette nue (WR-PHD, avant) le permettait, avec le +3.3V sur une ligne SPI. Même brochage, même pas.\n• Hôte en 5 V par erreur : IC10 (page 6) tient +3.3V à 3.6 V. En amont, FB1 et IC10 voient la tension de l'hôte : protégé jusqu'à 6 V (EN de IC10 relié à IN).\n• Une masse entre chaque signal dans l'ordre du câble plat : SCLK (5) entre deux GND, aucun signal rapide voisin d'un autre.\n• FB1 (Murata BLM18AG601SN1D, 600 Ω à 100 MHz, 0.38 Ω au plus) entre J9 et IC10 : arrête le bruit haute fréquence de l'hôte avant IC6 et IOVDD ; avec C13 et C16, filtre passe-bas.\n• PWR_FLAG sur +3V3_FB (après FB1) et GND : l'alimentation entre par ce connecteur."
 		(exclude_from_sim no)
 		(at 270.51 108.29 0)
-		(size 102.87 13.24)
+		(size 102.87 21.8)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
 			(width -0.0001)
@@ -1998,7 +1998,7 @@
 		)
 		(uuid "4c06f6da-7be1-4761-a3e3-83fdfdb10a15")
 	)
-	(text_box "• TPD4E1U06 (fiche TI SLVSBQ9E) : 4 lignes, ±15 kV contact (IEC 61000-4-2 niveau 4), 0.8 pF, VRWM 5.5 V, fuite 1 nA typique, 10 nA maximum à 2.5 V.\n• Fuite maximale sur un TAP : 10 nA × 5.2 kΩ = 52 µV à 25 °C (0.002 °C), 11 µV à 150 °C (0.013 °C).\n• Broche 5 (NC) en l'air : la fiche autorise flottant, GND ou VCC.\n• IC8, IC9 (même pièce) sur J9 : SCLK, DIN, DOUT/~{RDY}, ~{CS}, ~{SYNC} et +3V3_J9. 0.8 pF par ligne, sans effet sur le SPI à 5 MHz. D1− et D2− de IC9 restent libres."
+	(text_box "• TPD4E1U06 (fiche TI SLVSBQ9E) : 4 lignes, ±15 kV contact (IEC 61000-4-2 niveau 4), 0.8 pF, VRWM 5.5 V, fuite 1 nA typique, 10 nA maximum à 2.5 V.\n• Fuite maximale sur un TAP : 10 nA × 5.2 kΩ = 52 µV à 25 °C (0.002 °C), 11 µV à 150 °C (0.013 °C).\n• Broche 5 (NC) en l'air : la fiche autorise flottant, GND ou VCC.\n• Pas de protection sur J9 : liaison carte à carte, branchée hors tension, broches au fond de l'embase à détrompeur. RN3 et R29 (100 Ω, page 4) limitent le courant d'une décharge vers IC1 ; sur +3.3V, FB1, IC10 et les condensateurs l'absorbent. Même choix que J4 d'OPEN_PHASE. À revoir si J9 doit se brancher sous tension."
 		(exclude_from_sim no)
 		(at 270.51 85.3 0)
 		(size 102.87 15.37)
@@ -2163,7 +2163,7 @@
 		)
 		(uuid "766392a4-15fa-53d9-a62e-d0a7bfa5b800")
 	)
-	(text_box "J1 … J8   ·   BROCHAGE D'UNE SONDE (JST PH 2 MM)   ·   J3, J4, J7, J8 : 1 ↔ 2"
+	(text_box "J1 … J8   ·   BROCHAGE D'UNE SONDE (JST GH 1.25 MM)   ·   J3, J4, J7, J8 : 1 ↔ 2"
 		(exclude_from_sim no)
 		(at 175.26 200.66 0)
 		(size 86.36 5.08)
@@ -2211,7 +2211,7 @@
 		)
 		(uuid "83a369e4-ce98-459a-a176-b8f14346765d")
 	)
-	(text_box "DIN"
+	(text_box "SCLK"
 		(exclude_from_sim no)
 		(at 175.26 175.26 0)
 		(size 34.29 5.08)
@@ -2286,7 +2286,7 @@
 	)
 	(text_box "LAYOUT NOTE"
 		(exclude_from_sim no)
-		(at 270.51 122.8 0)
+		(at 270.51 131.36 0)
 		(size 102.87 6.35)
 		(margins 1.6 1.6 1.6 1.6)
 		(stroke
@@ -2309,9 +2309,9 @@
 		)
 		(uuid "9de0a29d-fa5e-5c09-b926-972179845403")
 	)
-	(text_box "• IC2 … IC5 au plus près de J1 … J8, avant tout autre composant ; GND par un via direct au plan.\n• J1 … J8 sur un même bord, J9 sur le bord opposé, loin des entrées NTC.\n• NTCn_H et NTCn_L d'une voie routées côte à côte.\n• IC8, IC9 et FB1 contre J9, avant RN3 et R29 (page 4).\n• Voies 3 · 4 en miroir des voies 2 · 1 autour de RN1, voies 7 · 8 en miroir des voies 6 · 5 autour de RN2 : broche 1 = TAP sur J3, J4, J7, J8, IC3 et IC5 retournés, Rs / Rref permutées sur le PCB (R3 / R11, R4 / R12, R7 / R15, R8 / R16). Chaque moitié se route comme l'autre, retournée."
+	(text_box "• IC2 … IC5 au plus près de J1 … J8, avant tout autre composant ; GND par un via direct au plan.\n• J1 … J8 sur un même bord, J9 sur le bord opposé, loin des entrées NTC.\n• NTCn_H et NTCn_L d'une voie routées côte à côte.\n• FB1 contre J9. Lignes SPI directes de J9 à RN3 et R29 (page 4) : broches 3, 5, 7, 9 dans l'ordre des pastilles 8, 7, 6, 5 de RN3.\n• Voies 3 · 4 en miroir des voies 2 · 1 autour de RN1, voies 7 · 8 en miroir des voies 6 · 5 autour de RN2 : broche 1 = TAP sur J3, J4, J7, J8, IC3 et IC5 retournés, Rs / Rref permutées sur le PCB (R3 / R11, R4 / R12, R7 / R15, R8 / R16). Chaque moitié se route comme l'autre, retournée."
 		(exclude_from_sim no)
-		(at 270.51 129.15 0)
+		(at 270.51 137.71 0)
 		(size 102.87 17.6)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
@@ -2474,7 +2474,7 @@
 		)
 		(uuid "af70bf47-3cab-4443-9445-b29f7930b424")
 	)
-	(text_box "SONDES NTC   ·   J1 … J8 JST PH 2 MM COUDÉ   ·   ESD IC2 … IC5 CONTRE LES CONNECTEURS"
+	(text_box "SONDES NTC   ·   J1 … J8 JST GH COUDÉ À VERROU   ·   ESD IC2 … IC5 CONTRE LES CONNECTEURS"
 		(exclude_from_sim no)
 		(at 45.72 39.37 0)
 		(size 220.98 6.35)
@@ -2499,9 +2499,9 @@
 		)
 		(uuid "b8754d83-f71d-47f8-920f-4f6eed8c3daa")
 	)
-	(text_box "Courant pris sur +3.3V par J9 : 9.7 mA maximum (page 6)\n   IC6 6.8 mA (dont 1.94 mA pour les ponts), IC1 IOVDD 0.08 mA, D1 … D3 2.7 mA\n   Chute dans FB1 : 9.7 mA × 0.38 Ω = 3.7 mV\nImpédance vue du TAP : Rref || (Rs + RNTC) = 5.2 kΩ à 25 °C, 1.07 kΩ à 150 °C, 9.5 kΩ à −30 °C"
+	(text_box "Courant pris sur J9 broche 1 : 10.2 mA maximum (page 6)\n   IC10 0.25 mA, IC6 7.0 mA (dont 2.16 mA pour les ponts), IC1 IOVDD 0.08 mA, D1 … D3 2.7 mA\n   Chute dans FB1 : 10.2 mA × 0.38 Ω = 3.9 mV\nImpédance vue du TAP : Rref || (Rs + RNTC) = 5.2 kΩ à 25 °C, 1.07 kΩ à 150 °C, 9.5 kΩ à −30 °C"
 		(exclude_from_sim no)
-		(at 270.51 154.37 0)
+		(at 270.51 162.93 0)
 		(size 102.87 15.68)
 		(margins 1.3525 1.3525 1.3525 1.3525)
 		(stroke
@@ -2544,7 +2544,7 @@
 		)
 		(uuid "bc8f70f7-bfa8-4e5d-9db5-bb767bf29ed9")
 	)
-	(text_box "INTERFACE HÔTE   ·   J9 2 × 5, SPI ET +3.3V   ·   ESD IC8, IC9, FERRITE FB1"
+	(text_box "INTERFACE HÔTE   ·   J9 HE10 2 × 5 À DÉTROMPEUR, SPI ET +3.3V   ·   FERRITE FB1"
 		(exclude_from_sim no)
 		(at 45.72 137.16 0)
 		(size 220.98 6.35)
@@ -2641,7 +2641,7 @@
 		)
 		(uuid "d1d6791b-9a6e-4219-995a-e07f4bbfaade")
 	)
-	(text_box "DOUT/~{RDY}"
+	(text_box "DIN"
 		(exclude_from_sim no)
 		(at 175.26 180.34 0)
 		(size 34.29 5.08)
@@ -2785,7 +2785,7 @@
 		)
 		(uuid "eebb5433-f87f-430d-a968-e130e641fbdd")
 	)
-	(text_box "J1 … J8 reçoivent les 8 sondes NTC (2 fils) : broche 1 côté VEXC par Rs, broche 2 = TAP (page 5), l'inverse sur J3, J4, J7, J8. IC2 … IC5 protègent les 16 lignes contre les décharges électrostatiques au branchement.\nJ9 relie la carte à l'hôte : +3.3V (par la ferrite FB1), GND et le bus SPI de IC1 (page 4). IC8, IC9 protègent ses 5 lignes SPI et son +3.3V."
+	(text_box "J1 … J8 reçoivent les 8 sondes NTC (2 fils) : broche 1 côté VEXC par Rs, broche 2 = TAP (page 5), l'inverse sur J3, J4, J7, J8. IC2 … IC5 protègent les 16 lignes contre les décharges électrostatiques au branchement.\nJ9 relie la carte à l'hôte : +3.3V (par la ferrite FB1, puis la protection IC10 page 6), GND et le bus SPI de IC1 (page 4). Pas de protection ESD sur J9 : liaison carte à carte (DESIGN NOTE · ESD)."
 		(exclude_from_sim no)
 		(at 270.51 45.72 0)
 		(size 102.87 11.1)
@@ -2808,7 +2808,7 @@
 		)
 		(uuid "f3313702-7430-53f2-9677-577ca5e24ce5")
 	)
-	(text_box "SCLK"
+	(text_box "~{CS}"
 		(exclude_from_sim no)
 		(at 175.26 170.18 0)
 		(size 34.29 5.08)
@@ -2859,12 +2859,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0e9f2392-30e7-4a8b-ac93-ee918ed1f5f0")
-	)
-	(junction
-		(at 109.22 184.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "18ed0e9d-ae49-4af0-86b2-e39e2e396e4d")
 	)
 	(junction
 		(at 213.36 86.36)
@@ -2957,28 +2951,10 @@
 		(uuid "97b3b7f7-f45e-4891-8454-c9c536fe0f3a")
 	)
 	(junction
-		(at 109.22 219.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aa0f9d75-26bd-4535-baa1-0e2724a84128")
-	)
-	(junction
 		(at 100.33 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ab338a90-b082-4f65-87cc-87cff442324b")
-	)
-	(junction
-		(at 144.78 191.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3051a84-d1cc-40be-9bb6-73dd237409ea")
-	)
-	(junction
-		(at 111.76 217.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b6ab7729-e353-49c2-ad91-3748bf4a97a1")
 	)
 	(junction
 		(at 139.7 186.69)
@@ -2999,24 +2975,10 @@
 		(uuid "c576e59e-8ee0-4d25-875f-facb1990426f")
 	)
 	(junction
-		(at 111.76 186.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d2170b96-b142-44ed-b198-180f2cc93fdd")
-	)
-	(junction
 		(at 213.36 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "efef873d-fdc0-4d42-9d08-dae802bb5b0a")
-	)
-	(no_connect
-		(at 142.24 207.01)
-		(uuid "8303ec8a-58fb-4390-b5df-95e9f011211a")
-	)
-	(no_connect
-		(at 142.24 201.93)
-		(uuid "d2ae607e-8cd5-4ae8-83b8-5f33cd85f32c")
 	)
 	(wire
 		(pts
@@ -3183,16 +3145,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 204.47) (xy 147.32 204.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b0dc7a6-6ccd-4c51-838e-33e044293da4")
-	)
-	(wire
-		(pts
 			(xy 213.36 113.03) (xy 218.44 113.03)
 		)
 		(stroke
@@ -3200,16 +3152,6 @@
 			(type default)
 		)
 		(uuid "2b6642ec-c41a-43d4-a30b-bc0dc97eea4c")
-	)
-	(wire
-		(pts
-			(xy 144.78 191.77) (xy 152.4 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b9d88fe-49ab-45b5-b0ae-5ca1ae8720d2")
 	)
 	(wire
 		(pts
@@ -3223,17 +3165,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 191.77) (xy 144.78 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c57c2fc-4651-4318-8346-992f0dcb3d1d")
-	)
-	(wire
-		(pts
-			(xy 124.46 191.77) (xy 119.38 191.77)
+			(xy 124.46 191.77) (xy 71.12 191.77)
 		)
 		(stroke
 			(width 0)
@@ -3250,16 +3182,6 @@
 			(type default)
 		)
 		(uuid "3a3e50fb-b737-45df-8a8d-5c0c97c4caaf")
-	)
-	(wire
-		(pts
-			(xy 144.78 199.39) (xy 142.24 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3aefb058-a65f-44ad-87e0-506c3d9d9879")
 	)
 	(wire
 		(pts
@@ -3283,16 +3205,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 189.23) (xy 116.84 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41e29ced-e695-4d92-aaff-cdfb72b21ad6")
-	)
-	(wire
-		(pts
 			(xy 213.36 130.81) (xy 248.92 130.81)
 		)
 		(stroke
@@ -3310,16 +3222,6 @@
 			(type default)
 		)
 		(uuid "4546a7ab-126e-4d95-b42f-694129403ecb")
-	)
-	(wire
-		(pts
-			(xy 111.76 186.69) (xy 111.76 196.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45b16888-83f2-4738-802d-e06f21b50e1c")
 	)
 	(wire
 		(pts
@@ -3475,26 +3377,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 199.39) (xy 104.14 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a86fbd5-dfa2-4efd-9e73-c8f23c289439")
-	)
-	(wire
-		(pts
-			(xy 116.84 217.17) (xy 111.76 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b375394-1c31-4dd9-82a8-fdd0a54d6143")
-	)
-	(wire
-		(pts
 			(xy 102.87 100.33) (xy 138.43 100.33)
 		)
 		(stroke
@@ -3502,16 +3384,6 @@
 			(type default)
 		)
 		(uuid "7b8e6dfd-652c-43c8-8d6a-3b6a0cc99a8d")
-	)
-	(wire
-		(pts
-			(xy 109.22 201.93) (xy 104.14 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81d4bae9-0a06-42d6-94b9-03fdb6222357")
 	)
 	(wire
 		(pts
@@ -3566,7 +3438,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 186.69) (xy 111.76 186.69)
+			(xy 124.46 186.69) (xy 71.12 186.69)
 		)
 		(stroke
 			(width 0)
@@ -3583,16 +3455,6 @@
 			(type default)
 		)
 		(uuid "84cfbcc8-557f-4a2c-a5dd-0e5d4fd1e36d")
-	)
-	(wire
-		(pts
-			(xy 111.76 217.17) (xy 71.12 217.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8603eb49-bdab-4c95-b250-f9b837a5286c")
 	)
 	(wire
 		(pts
@@ -3616,16 +3478,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 184.15) (xy 71.12 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "892c8a02-0382-4624-95c1-24fb133ffa88")
-	)
-	(wire
-		(pts
 			(xy 106.68 166.37) (xy 96.52 166.37)
 		)
 		(stroke
@@ -3636,16 +3488,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 191.77) (xy 119.38 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95584c43-3495-4a11-8913-cf48eb29ba15")
-	)
-	(wire
-		(pts
 			(xy 102.87 130.81) (xy 138.43 130.81)
 		)
 		(stroke
@@ -3653,16 +3495,6 @@
 			(type default)
 		)
 		(uuid "9581bee8-492e-4ef9-a27c-4e74c6cbcb5f")
-	)
-	(wire
-		(pts
-			(xy 109.22 219.71) (xy 71.12 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96b6ff7f-d01d-4d48-9ba0-61b0e2cc0502")
 	)
 	(wire
 		(pts
@@ -3859,7 +3691,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 184.15) (xy 109.22 184.15)
+			(xy 124.46 184.15) (xy 71.12 184.15)
 		)
 		(stroke
 			(width 0)
@@ -3899,23 +3731,13 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 189.23) (xy 116.84 189.23)
+			(xy 124.46 189.23) (xy 71.12 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c00cf342-fb45-462b-a584-a9d82c8c4cd3")
-	)
-	(wire
-		(pts
-			(xy 119.38 219.71) (xy 109.22 219.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4c50a22-409d-46cd-9a8c-827c88f234c0")
 	)
 	(wire
 		(pts
@@ -3949,17 +3771,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 194.31) (xy 104.14 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce35c4b2-66ef-4daf-b88b-e6a9170803d5")
-	)
-	(wire
-		(pts
-			(xy 137.16 191.77) (xy 144.78 191.77)
+			(xy 137.16 191.77) (xy 152.4 191.77)
 		)
 		(stroke
 			(width 0)
@@ -3997,16 +3809,6 @@
 			(color 110 110 110 1)
 		)
 		(uuid "d1e295fd-d787-4768-89ac-ba268fba0239")
-	)
-	(wire
-		(pts
-			(xy 109.22 184.15) (xy 109.22 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2979359-43ba-4bb4-843d-e362a2b4a9a7")
 	)
 	(wire
 		(pts
@@ -4145,16 +3947,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 186.69) (xy 71.12 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef1b7191-9edf-4c91-a7b6-a4b7ee9a7996")
-	)
-	(wire
-		(pts
 			(xy 106.68 181.61) (xy 124.46 181.61)
 		)
 		(stroke
@@ -4162,36 +3954,6 @@
 			(type default)
 		)
 		(uuid "ef3a8708-c182-4947-bca1-7b6da77f01fb")
-	)
-	(wire
-		(pts
-			(xy 111.76 196.85) (xy 104.14 196.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efb1cb61-343c-4b93-b97d-85b46fd2803d")
-	)
-	(wire
-		(pts
-			(xy 109.22 219.71) (xy 109.22 201.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1a490c0-88b9-410f-a694-f355b018aef7")
-	)
-	(wire
-		(pts
-			(xy 111.76 217.17) (xy 111.76 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5f8e1d9-ad8f-4456-b07d-5b81b15a4a73")
 	)
 	(wire
 		(pts
@@ -4234,16 +3996,6 @@
 		)
 		(uuid "5fa20554-98b1-47dc-bf07-6989501c6124")
 	)
-	(label "+3V3_J9"
-		(at 147.32 204.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "89309593-8e14-490d-adcb-f5bcced044d1")
-	)
 	(global_label "NTC8_H"
 		(shape passive)
 		(at 248.92 130.81 0)
@@ -4268,9 +4020,9 @@
 			)
 		)
 	)
-	(global_label "ADC_DOUT_~{RDY}"
-		(shape input)
-		(at 71.12 217.17 180)
+	(global_label "ADC_DIN"
+		(shape output)
+		(at 71.12 189.23 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4280,7 +4032,7 @@
 		)
 		(uuid "025be2c2-a895-4302-8d81-d85f63da3f1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.12 217.17 180)
+			(at 71.12 189.23 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4388,7 +4140,7 @@
 			)
 		)
 	)
-	(global_label "ADC_DIN"
+	(global_label "ADC_SCLK"
 		(shape output)
 		(at 71.12 186.69 180)
 		(fields_autoplaced yes)
@@ -4497,6 +4249,30 @@
 		(uuid "58284e4f-3c04-45f5-8116-46ef08b879a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 248.92 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "+3V3_FB"
+		(shape output)
+		(at 106.68 163.83 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5af4b5ba-7f35-45ea-9b09-fc502c21035f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4676,9 +4452,9 @@
 			)
 		)
 	)
-	(global_label "ADC_~{CS}"
-		(shape output)
-		(at 71.12 219.71 180)
+	(global_label "ADC_DOUT_~{RDY}"
+		(shape input)
+		(at 71.12 191.77 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4688,7 +4464,7 @@
 		)
 		(uuid "c0f6f51a-7663-46a4-a9d9-86f38d3ec8e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.12 219.71 180)
+			(at 71.12 191.77 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4724,7 +4500,7 @@
 			)
 		)
 	)
-	(global_label "ADC_SCLK"
+	(global_label "ADC_~{CS}"
 		(shape output)
 		(at 71.12 184.15 180)
 		(fields_autoplaced yes)
@@ -4770,7 +4546,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 195.58 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4780,7 +4556,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 195.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4802,7 +4578,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 195.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4824,7 +4600,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 195.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 195.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5015,6 +4802,17 @@
 				)
 			)
 		)
+		(property "Supplier Part Number" "C124691"
+			(at 226.06 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3dd6ce43-2cdf-5f12-96e9-63a795c65660")
 		)
@@ -5064,7 +4862,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 85.09 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5074,7 +4872,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 85.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5096,7 +4894,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 85.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5118,7 +4916,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 85.09 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 85.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5232,6 +5041,17 @@
 				)
 			)
 		)
+		(property "Supplier Part Number" "C19330"
+			(at 106.68 171.45 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6c244464-b44e-5cad-b34b-c57a156ac7e1")
 		)
@@ -5335,6 +5155,17 @@
 				)
 			)
 		)
+		(property "Supplier Part Number" "C124691"
+			(at 226.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "167f421e-fa4e-5044-8aed-81a2bcabb012")
 		)
@@ -5384,7 +5215,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 195.58 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5394,7 +5225,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 195.58 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5416,7 +5247,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 195.58 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5438,7 +5269,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 195.58 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 195.58 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5459,84 +5301,6 @@
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 134.62 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1981cd08-8f22-57a4-bfdb-4ffa79044cbb")
-		(property "Reference" "#PWR060"
-			(at 134.62 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 134.62 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 134.62 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 134.62 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c95f6081-edf1-5700-88c2-820280bd9b7b")
-		)
-		(instances
-			(project "OPEN_TEMP"
-				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
-					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -5564,7 +5328,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 85.09 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5574,7 +5338,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 85.09 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5596,7 +5360,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 85.09 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5618,7 +5382,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 85.09 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 85.09 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5666,7 +5441,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 195.58 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5676,7 +5451,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 195.58 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5698,7 +5473,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 195.58 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5720,7 +5495,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 195.58 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 195.58 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5741,120 +5527,6 @@
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
 					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OPEN_TEMP:TPD4E1U06DBVR")
-		(at 134.62 203.2 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fe811f2-1064-576b-a93b-998ee49fb335")
-		(property "Reference" "IC9"
-			(at 152.4 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD4E1U06DBVR"
-			(at 152.4 213.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OPEN_TEMP:SOT-23-6"
-			(at 134.62 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf"
-			(at 134.62 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6"
-			(at 134.62 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 134.62 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TPD4E1U06DBVR"
-			(at 134.62 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7dbac852-f642-5c47-8928-50db935e9a29")
-		)
-		(pin "6"
-			(uuid "00f99fbe-21a8-588d-b801-4a46e4928ecc")
-		)
-		(pin "3"
-			(uuid "327136a2-7c22-5561-b051-6c332d790c10")
-		)
-		(pin "4"
-			(uuid "5fbede34-c700-5d60-b3eb-9bc670acc3f8")
-		)
-		(pin "2"
-			(uuid "3e3e7562-2116-5404-9a32-23f6aae5bb60")
-		)
-		(pin "5"
-			(uuid "7e173d0d-0549-5eaa-9e24-1be3884f0557")
-		)
-		(instances
-			(project "OPEN_TEMP"
-				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
-					(reference "IC9")
 					(unit 1)
 				)
 			)
@@ -5882,7 +5554,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 85.09 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5892,7 +5564,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5914,7 +5586,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5936,7 +5608,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 85.09 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5963,120 +5646,6 @@
 		)
 	)
 	(symbol
-		(lib_id "OPEN_TEMP:TPD4E1U06DBVR")
-		(at 96.52 198.12 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59ed4f1b-7aea-5e02-a678-da94fbcf528d")
-		(property "Reference" "IC8"
-			(at 82.55 196.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPD4E1U06DBVR"
-			(at 82.55 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "OPEN_TEMP:SOT-23-6"
-			(at 96.52 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf"
-			(at 96.52 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6"
-			(at 96.52 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 96.52 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TPD4E1U06DBVR"
-			(at 96.52 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b9fcbce2-db5a-5ece-ae3c-2e5fd6d83a88")
-		)
-		(pin "6"
-			(uuid "494403e5-b020-5e21-90f5-14b1e80eca63")
-		)
-		(pin "3"
-			(uuid "736ba4d1-fa1a-5a9d-87ee-713ad8328b68")
-		)
-		(pin "4"
-			(uuid "463d8d68-63a6-51dc-aa0f-3787a1ed03f4")
-		)
-		(pin "2"
-			(uuid "a5bfb34b-4a3e-5a4e-a8fa-97cd649a8338")
-		)
-		(pin "5"
-			(uuid "db28497a-b6f5-5365-b930-b872d16be2f1")
-		)
-		(instances
-			(project "OPEN_TEMP"
-				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
-					(reference "IC8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "OPEN_TEMP:Conn_02x05_Odd_Even")
 		(at 129.54 186.69 0)
 		(unit 1)
@@ -6097,7 +5666,7 @@
 				)
 			)
 		)
-		(property "Value" "PinHeader_2x05"
+		(property "Value" "IDC_2x05"
 			(at 130.81 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6107,7 +5676,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:PinHeader_2x05_P2.54mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:IDC-Header_2x05_P2.54mm_Horizontal"
 			(at 129.54 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -6129,7 +5698,7 @@
 				)
 			)
 		)
-		(property "Description" "Host header 2x05, 2.54 mm, right angle"
+		(property "Description" "Host box header 2x05, 2.54 mm, right angle, shrouded and keyed (IDC ribbon cable)"
 			(at 129.54 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -6151,7 +5720,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "61301021021"
+		(property "Manufacturer_Part_Number" "61201021721"
+			(at 129.54 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C5117909"
 			(at 129.54 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -6223,7 +5803,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 195.58 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,7 +5813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 195.58 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6255,7 +5835,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 195.58 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6277,7 +5857,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 195.58 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 195.58 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6403,7 +5994,7 @@
 				)
 			)
 		)
-		(property "Value" "S2B-PH-K-S"
+		(property "Value" "SM02B-GHS-TB"
 			(at 85.09 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6413,7 +6004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OPEN_TEMP:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "OPEN_TEMP:JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal"
 			(at 85.09 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6435,7 +6026,7 @@
 				)
 			)
 		)
-		(property "Description" "JST PH 2.00 mm, 2 pins, right angle (side entry), through hole"
+		(property "Description" "JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock"
 			(at 85.09 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6457,7 +6048,18 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "S2B-PH-K-S(LF)(SN)"
+		(property "Manufacturer_Part_Number" "SM02B-GHS-TB(LF)(SN)"
+			(at 85.09 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C189893"
 			(at 85.09 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6633,84 +6235,6 @@
 			(project "OPEN_TEMP"
 				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
 					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 212.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a930ab23-c27b-5ca4-8433-67b15e9fe602")
-		(property "Reference" "#PWR059"
-			(at 96.52 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 212.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e3fe046-858c-5a2b-8823-4f808c3f41af")
-		)
-		(instances
-			(project "OPEN_TEMP"
-				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
-					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -6960,6 +6484,17 @@
 				)
 			)
 		)
+		(property "Supplier Part Number" "C124691"
+			(at 115.57 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e8ec62ee-6ff6-59bf-87a9-b158200ff31b")
 		)
@@ -7066,83 +6601,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 106.68 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c8dc021c-75db-5974-a429-5b8a49b3d0b3")
-		(property "Reference" "#PWR057"
-			(at 106.68 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 106.68 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 106.68 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b77ce667-0398-59ce-bb06-d8ad7902acbc")
-		)
-		(instances
-			(project "OPEN_TEMP"
-				(path "/8f7323a2-cd6a-4eae-b718-676dffcb6ec2/397927d1-b530-4fc4-8c45-69626f01402d/8d59c4a8-71f1-4850-bcac-75c40dad9599"
-					(reference "#PWR057")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "OPEN_TEMP:TPD4E1U06DBVR")
 		(at 115.57 64.77 0)
 		(unit 1)
@@ -7220,6 +6678,17 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TPD4E1U06DBVR"
+			(at 115.57 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C124691"
 			(at 115.57 64.77 0)
 			(hide yes)
 			(show_name no)

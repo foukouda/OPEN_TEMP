@@ -61,6 +61,7 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 -   Power supply and IC1 support parts placed as in the datasheet layout examples (TPS7A90 SBVS324B Fig. 7-5, TPS2595 SLVSE57C Fig. 68, AD7124-8 layout notes): C9-C19, C24, IC6, IC10, R29-R31, R33, R34, R38-R47 and test pads TP1-TP13 moved; three +3V3_FB segments at IC10 replaced by one. DRC: 84 → 63 unconnected, no new error; 14 new silkscreen warnings (TP rings over their own pad, C17 pad under the IC6 outline). Routing still to do
 
 -   README rewritten for the captured schematic
+-   Solder mask red (JLCPCB), silkscreen white
 
 ### Fixed
 

@@ -1,0 +1,61 @@
+* TPS259521 - BEHAVIORAL model written for the OPEN_TEMP project
+* ---------------------------------------------------------------------------
+* This is NOT a Texas Instruments model (TI gives no LTspice model of the
+* TPS2595). It reproduces the documented behaviour of the TPS259521
+* (SLVSE57C, tables 7.5 and 7.6) closely enough to study the start-up and the
+* overvoltage clamp of the +3.3V rail:
+*   - IN undervoltage protection 2.54 V rising / 2.43 V falling (TPS2595x1)
+*   - EN/UVLO 1.2 V rising / 1.1 V falling
+*   - turn-on delay tD,ON = 147 us, then output ramp at SRON = 16.3 V/ms at
+*     VIN = 3.3 V and 21.9 V/ms at 5 V (dVdt pin open, linear in between)
+*   - RON = 36 mohm (VIN 2.7 V to 4 V, 25 C)
+*   - current monitor: ILM sources GIMON x IOUT, GIMON = 276 uA/A; the current
+*     limit acts when V(ILM) reaches 0.6 V, so ILIMIT = 0.6 V / (GIMON x RILM)
+*     (0.49 A with RILM = 4.42 kohm, 0 A with ILM open, as in the datasheet)
+*   - output voltage clamp (TPS25952x): when VIN > VOVC = 3.87 V, OUT is held
+*     at VCLAMP = 3.6 V, response about 10 us (tOVC)
+*   - FET body diode OUT -> IN, quiescent current 175 uA
+* Not modelled: dVdt and FLT pins (both open on OPEN_TEMP), thermal shutdown,
+* fast-trip short-circuit comparator, circuit breaker. The 50 mV hysteresis
+* of the clamp threshold and the 19 kHz current-limit loop are estimates.
+* ---------------------------------------------------------------------------
+* Pins: IN EN ILM OUT GND
+.subckt TPS259521_BEHAV IN EN ILM OUT GND
+.param Ron=36m Tdon=147u Vovc=3.87 Vhys=50m Vclamp=3.6 Gimon=276u Vilm=0.6 Iq=175u
+* --- enable: IN undervoltage protection and EN/UVLO, with hysteresis --------
+Bon on0 GND V=if(V(on,GND)>0.5, (V(IN,GND)>2.43)&(V(EN,GND)>1.1), (V(IN,GND)>2.54)&(V(EN,GND)>1.2))
+Ron0 on0 on 1k
+Con on GND 1n
+* --- turn-on delay: dly rises from 0 to 1 V in tD,ON once enabled -----------
+Bdly GND dly I=if(V(on,GND)>0.5, 1n/Tdon, -V(dly,GND)/1k)
+Cdly dly GND 1n
+Ddly dly c15 Dcl
+Vc15 c15 GND 1.5
+* --- output slew rate, dVdt pin open ----------------------------------------
+Brmp GND rmp I=if(V(dly,GND)>1, 1n*limit(16.3k+(V(IN,GND)-3.3)*3.294k, 16.3k, 38.2k), -V(rmp,GND)/1k)
+Crmp rmp GND 1n
+Drmp rmp c20 Dcl
+Vc20 c20 GND 20
+* --- output voltage clamp ----------------------------------------------------
+Bcl cl0 GND V=if(V(cl,GND)>0.5, V(IN,GND)>Vovc-Vhys, V(IN,GND)>Vovc)
+Rcl cl0 cl 1k
+Ccl cl GND 1n
+Bvt vt0 GND V=if(V(cl,GND)>0.5, Vclamp, V(IN,GND)+1)
+Rvt vt0 vt 1k
+Cvt vt GND 3n
+* --- current monitor and current-limit loop (V(lim) = allowed current, A) ----
+Bmon GND ILM I=Gimon*max(I(Vsns),0)
+Rilm ILM GND 100Meg
+Blim GND lim I=0.1*(Vilm-V(ILM,GND))
+Clim lim GND 1u
+Dlh lim c6 Dcl
+Vc6 c6 GND 6
+Dll GND lim Dcl
+* --- pass FET ----------------------------------------------------------------
+Bfet IN x I=if((V(dly,GND)>1)&(V(on,GND)>0.5), min(min(max(min(V(rmp,GND),V(vt,GND))-V(OUT,GND),0)*20, max(V(IN,x),0)/Ron), V(lim,GND)), 0)
+Vsns x OUT 0
+Dbody OUT IN Dbd
+Bq IN GND I=if(V(on,GND)>0.5, Iq, 0)
+.model Dcl D(Ron=10 Roff=1G Vfwd=0)
+.model Dbd D(Is=1e-12 N=1.2 Rs=0.1)
+.ends TPS259521_BEHAV

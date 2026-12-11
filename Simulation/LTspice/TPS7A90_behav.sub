@@ -1,0 +1,56 @@
+* TPS7A90 - BEHAVIORAL model written for the OPEN_TEMP project
+* ---------------------------------------------------------------------------
+* This is NOT a Texas Instruments model (TI gives no LTspice model of the
+* TPS7A90). It reproduces the documented behaviour of the TPS7A90 (SBVS324B)
+* closely enough to study the start-up of +3.0VA:
+*   - UVLO 1.31 V rising (typ), 290 mV hysteresis; EN 1.1 V (VIH min)
+*   - VREF = 0.8 V, OUT = VREF x (1 + R1 / R2) through the FB pin
+*   - soft-start: NR/SS charged at 6.2 uA (SS_CTRL = GND) or 100 uA
+*     (SS_CTRL = IN) until FB reaches 97 % of VREF, then through
+*     RNR = 280 kohm (section 6.3.6)
+*   - start-up delay 0.3 ms between enable and the NR/SS ramp: fitted on
+*     Figure 5-33 (SS_CTRL = GND, CNR/SS = 10 nF: 1.5 ms from EN to end of ramp)
+*   - PG open drain, 90.9 % rising / 88.9 % falling of VREF on FB, about
+*     400 ohm when low (VOL 0.4 V at 1 mA), released below VIN = 0.8 V
+*   - current limit 1.1 A (typ), dropout 100 mV at 0.5 A (0.2 ohm), ground
+*     current 2.1 mA
+* The error amplifier (gm 1 mS, 10 Mohm, 3.2 nF) is an estimate that keeps the
+* loop stable with 22 uF at the output: it is NOT the TI loop. PSRR, noise,
+* current-limit foldback and thermal shutdown are not modelled.
+* ---------------------------------------------------------------------------
+* Pins: IN EN SS_CTRL NR/SS FB PG OUT GND
+.subckt TPS7A90_BEHAV IN EN SSCTRL NRSS FB PG OUT GND
+.param Vref=0.8 Iss_lo=6.2u Iss_hi=100u Rnr=280k Tdl=0.3m Ilim=1.1 Rdo=0.2 gm=1m Rea=10Meg Cc=3.2n Gp=20 Ignd=2.1m
+* --- enable: UVLO and EN, with hysteresis ------------------------------------
+Bon on0 GND V=if(V(on,GND)>0.5, (V(IN,GND)>1.02)&(V(EN,GND)>0.9), (V(IN,GND)>1.31)&(V(EN,GND)>1.1))
+Ron0 on0 on 1k
+Con on GND 1n
+* --- start-up delay -----------------------------------------------------------
+Bdly GND dly I=if(V(on,GND)>0.5, 1n/Tdl, -V(dly,GND)/1k)
+Cdly dly GND 1n
+Ddly dly c15 Dcl
+Vc15 c15 GND 1.5
+* --- soft-start: current source until FB = 97 % of VREF, then RNR -----------
+Bsw sw0 GND V=if(V(dly,GND)<1, 0, if(V(sw,GND)>0.5, 1, V(FB,GND)>0.97*Vref))
+Rsw sw0 sw 1k
+Csw sw GND 1n
+Bss GND NRSS I=if(V(dly,GND)<1, -V(NRSS,GND)/1k, if(V(sw,GND)<0.5, if(V(SSCTRL,GND)>0.5*V(IN,GND), Iss_hi, Iss_lo), (Vref-V(NRSS,GND))/Rnr))
+Rnrl NRSS GND 1G
+* --- error amplifier (reference = NR/SS) -------------------------------------
+Bea GND ea I=if(V(dly,GND)>1, gm*(V(NRSS,GND)-V(FB,GND)), -V(ea,GND)/1k)
+Rea ea GND {Rea}
+Cea ea GND {Cc}
+Deah ea eah Dcl
+Beah eah GND V=V(IN,GND)+0.2
+Deal GND ea Dcl
+* --- pass element: follower with current limit and dropout resistance -------
+Bpass IN OUT I=if(V(on,GND)>0.5, min(max(V(ea,GND)-V(OUT,GND),0)*Gp, min(Ilim, max(V(IN,OUT),0)/Rdo)), 0)
+Bgnd IN GND I=if(V(on,GND)>0.5, Ignd, 0)
+* --- power good ---------------------------------------------------------------
+Bpg0 pg0 GND V=if(V(on,GND)<0.5, 0, if(V(pgok,GND)>0.5, V(FB,GND)>0.889*Vref, V(FB,GND)>0.909*Vref))
+Rpg0 pg0 pgok 1k
+Cpg pgok GND 1n
+Bpgo PG GND I=if((V(pgok,GND)>0.5)|(V(IN,GND)<0.8), 0, V(PG,GND)/400)
+Rpgl PG GND 1G
+.model Dcl D(Ron=10 Roff=1G Vfwd=0)
+.ends TPS7A90_BEHAV

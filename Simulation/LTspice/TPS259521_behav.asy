@@ -1,0 +1,31 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -96 -96 96 96
+TEXT 0 -72 Center 2 TPS259521
+TEXT 0 -48 Center 1 (behavioral)
+TEXT -88 -16 Left 1 IN
+TEXT -88 48 Left 1 EN/UVLO
+TEXT 88 -16 Right 1 OUT
+TEXT 88 48 Right 1 ILM
+TEXT 0 80 Center 1 GND
+WINDOW 0 0 -112 Center 2
+WINDOW 3 0 128 Center 1
+SYMATTR Value TPS259521_BEHAV
+SYMATTR Prefix X
+SYMATTR ModelFile TPS259521_behav.sub
+SYMATTR Description Behavioral model of TI TPS259521 eFuse with 3.6 V output clamp (written for OPEN_TEMP, not a TI model)
+PIN -96 -16 NONE 0
+PINATTR PinName IN
+PINATTR SpiceOrder 1
+PIN -96 48 NONE 0
+PINATTR PinName EN
+PINATTR SpiceOrder 2
+PIN 96 48 NONE 0
+PINATTR PinName ILM
+PINATTR SpiceOrder 3
+PIN 96 -16 NONE 0
+PINATTR PinName OUT
+PINATTR SpiceOrder 4
+PIN 0 96 NONE 0
+PINATTR PinName GND
+PINATTR SpiceOrder 5

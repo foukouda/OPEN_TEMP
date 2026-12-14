@@ -2220,7 +2220,7 @@
 		)
 		(uuid "74d70674-bfab-5192-b79f-61470f597592")
 	)
-	(text_box "Pastille CMS Ø1.5 mm (TestPoint_Pad_D1.5mm), face supérieure, hors BOM.\nTP1 +3.3V (après FB1 et IC10), TP2 +3.0VA (2.998 V, de 2.963 à 3.033 V), TP3 GND.\nTP6 PG_3V0A : 3.3 V quand +3.0VA est établi, 0 V sinon."
+	(text_box "Pastille CMS Ø1.5 mm (TestPoint_Pad_D1.5mm), face inférieure, hors BOM.\nTP1 +3.3V (après FB1 et IC10), TP2 +3.0VA (2.998 V, de 2.963 à 3.033 V), TP3 GND.\nTP6 PG_3V0A : 3.3 V quand +3.0VA est établi, 0 V sinon."
 		(exclude_from_sim no)
 		(at 45.72 249.35 0)
 		(size 172.72 35.65)

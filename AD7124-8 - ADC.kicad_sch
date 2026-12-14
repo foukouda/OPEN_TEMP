@@ -2165,7 +2165,7 @@
 		)
 		(uuid "07f66b3c-4baf-5080-b794-3380ad3ebec2")
 	)
-	(text_box "Pastille CMS Ø1.5 mm (TestPoint_Pad_D1.5mm), face supérieure, hors BOM.\nTP4 sur VEXC : 2.5 V attendus dès que REF_EN = 1 (0 V tant que l'hôte n'a pas configuré IC1).\nTP5 sur CAL_TAP (contrôle 25 °C) : 1.190 V attendus, VEXC × 10 / 21. TP7 sur CAL_HOT_TAP (contrôle 150 °C) : 2.232 V attendus, VEXC × 10 / 11.2.\nTP8 … TP12 sur AIN11 … AIN15, TP13 sur CLK : broches libres de IC1, rien à y mesurer tant qu'elles ne servent pas."
+	(text_box "Pastille CMS Ø1.5 mm (TestPoint_Pad_D1.5mm), face inférieure, hors BOM.\nTP4 sur VEXC : 2.5 V attendus dès que REF_EN = 1 (0 V tant que l'hôte n'a pas configuré IC1).\nTP5 sur CAL_TAP (contrôle 25 °C) : 1.190 V attendus, VEXC × 10 / 21. TP7 sur CAL_HOT_TAP (contrôle 150 °C) : 2.232 V attendus, VEXC × 10 / 11.2.\nTP8 … TP12 sur AIN11 … AIN15, TP13 sur CLK : broches libres de IC1, rien à y mesurer tant qu'elles ne servent pas."
 		(exclude_from_sim no)
 		(at 45.72 249.35 0)
 		(size 172.72 35.65)

@@ -63,6 +63,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 -   README rewritten for the captured schematic
 -   Solder mask red (JLCPCB), silkscreen white
 
+-   Board layout reworked (placement variant A): IC6, IC7, C16-C20, R29-R37, R41, R42, R46, R47, IC10, C24 and LEDs D1-D3 moved; test pads TP1-TP13 moved to the bottom side in two labelled columns (the TEST POINTS notes now say bottom side); bottom silkscreen with NTC 1-8 labels as a segmented band, a SONDES NTC box (−30…+155 °C, 10 kΩ ±1 %), the OPEN THRUST LAB logo and the OSHW logo (new project footprint). DRC: courtyard overlaps 17 → 0; 20 new clearance errors and 2 solder-mask bridges (SPI tracks and R30 inside the top GND edge-frame zone), 63 → 71 unconnected, 7 silkscreen texts under the minimum thickness. Routing still to do
+
 ### Fixed
 
 ### Removed

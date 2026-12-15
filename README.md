@@ -214,7 +214,7 @@ The simulations above use the schematic only. The tests in [`Simulation/`](Simul
 | --- | --- | --- | --- |
 | `07_PostLayout_PDN.cir` | LTspice `.ac` 1 kHz – 300 MHz | Impedance that IC1 sees on AVDD, IOVDD, REFOUT and REGCAPA | Done |
 | `08_PostLayout_Ratio.cir` | LTspice `.op`, 12 points | Error that the copper adds to the 8 channels and to the 2 checks | Done |
-| `09_PostLayout_Crosstalk.cir` | LTspice `.tran` 60 µs | What one SPI read and the 614.4 kHz clock couple into the analog pins | No result yet |
+| `09_PostLayout_Crosstalk.cir` | LTspice `.tran` 60 µs | What one SPI read and the 614.4 kHz clock couple into the analog pins | Done |
 | Scenarios A, B, C | KiTherm 0.2.0 (3D, SPARTA solver) | Temperature rise of the precision resistors from the board's own heat | Done |
 | Scenarios A, B, C | OpenFOAM | Same, with the air flow solved | Not run (cases prepared) |
 
@@ -229,6 +229,7 @@ The simulations above use the schematic only. The tests in [`Simulation/`](Simul
 | Self-heating, h = 25 W/m²K on all faces, 24.6 mW (scenario C) | 0.02 m°C | 0.03 m°C | 0.61 m°C |
 
 - **Copper.** Below 1 m°C at −30 °C and 25 °C. At 150 °C it adds −16.8 m°C (NTC6) to −37.9 m°C (NTC1), because the slope of the NTC is low there. The error has the same sign on all channels and does not change with time. The check channels move by −14.2 ppm (AIN9) and −0.95 ppm (AIN10) at 25 °C.
+- **Crosstalk.** One SPI read gives spikes of 100 to 314 µV on the analog pins (2 to 3 µV without the extracted couplings), at the two ~CS edges. The spikes have both signs and their sum is zero: the equivalent error over one 80.2 ms conversion is below 10⁻⁶ LSB. The 614.4 kHz clock on CLK changes nothing. The spike height depends on the 2 ns edge assumed for the host.
 - **Heat.** The board is 0.30 to 0.35 K above the air in scenario A. The hottest parts are D2 (+0.81 K), R33 (+0.76 K) and IC6 (+0.72 K). R1 to R16 stay within 0.043 K of each other (0.111 K in scenario B). The largest thermal term is on the AIN10 check: 11.6 m°C equivalent in A, 18.3 m°C in B, 5.3 m°C in C, most of it from R45.
 - The self-heating figures use the worst sign of the temperature coefficient (±10 ppm/K for R1-R16, 25 ppm/K for R44).
 
@@ -248,6 +249,9 @@ The simulations above use the schematic only. The tests in [`Simulation/`](Simul
   <img alt="Measurement error added by the routed copper" src="Images/Simulation/08_PostLayout_Ratio.png" width="90%">
 </p>
 <p align="center">
+  <img alt="One SPI read seen at the AIN0 pin" src="Images/Simulation/09_PostLayout_Crosstalk.png" width="90%">
+</p>
+<p align="center">
   <img alt="Top face temperature, scenario A" src="Images/Simulation/thermal_A_top.png" width="45%">
   <img alt="Top face temperature, scenario B" src="Images/Simulation/thermal_B_top.png" width="45%">
 </p>
@@ -256,7 +260,7 @@ The simulations above use the schematic only. The tests in [`Simulation/`](Simul
 
 ```
 cd Simulation/LTspice
-python run_postlayout.py             # decks 07, 08, 09: figures and results_postlayout.md (07 takes about 1 hour)
+python run_postlayout.py             # decks 07, 08, 09: figures and results_postlayout.md (07 takes about 1 hour, 09 about 2 h 40)
 cd ../KiTherm
 <KiTherm Python> run_kitherm.py      # scenarios A, B, C: temps_*.csv and maps (about 1 hour for the mesh)
 python ../Thermal/thermal_error.py temps_A.csv --ambient 25

@@ -11,7 +11,7 @@ schematic. The tests in this folder add the board itself:
 |---|---|
 | LTspice 07 (supply impedance) | Done, about 1 hour |
 | LTspice 08 (ratio error from the copper) | Done, 1 second |
-| LTspice 09 (crosstalk of one SPI read) | No result yet: the first run stopped at the ~CS edge, see section 1 |
+| LTspice 09 (crosstalk of one SPI read) | Done, 2 h 40 (second run, see section 1) |
 | KiTherm A, B, C | Done (`KiTherm/run_kitherm.py`, without the browser UI) |
 | OpenFOAM A, B, C | Not run: WSL is not installed on the PC. The cases are generated |
 
@@ -63,12 +63,22 @@ Results (all values in `LTspice/results_postlayout.md`, figures in `Images/Simul
 | REFOUT | 1.63 → 1.62 Ω | 96.9 → 26.4 mΩ | 0.61 → 1.41 Ω |
 | REGCAPA | 1.57 → 1.56 Ω | 135 → 105 mΩ | 0.24 → 0.56 Ω |
 
+| Deck 09: one SPI read | With the couplings | Without |
+|---|---|---|
+| Largest spike, NTC1 (AIN0) | 314 µV | 2.4 µV |
+| Other channels, checks and VREF | 100 to 198 µV | 1.5 to 3.3 µV |
+| Equivalent error over one conversion (80.2 ms) | below 10⁻⁶ LSB | |
+
+- The spikes are at the two ~CS edges (20 µs and 27 µs). They have both signs, and their sum is zero.
+- The 32 SCLK periods are almost not visible. The 614.4 kHz clock on CLK changes the peaks by less than 1 µV.
+- The spike height depends on the 2 ns edge assumed for the host signals.
+
 Notes on the runs:
 - Deck 07: LTspice finds the DC operating point only with its pseudo-transient method, about 5 minutes
   for each of the 8 steps. These operating points have not been checked against deck 08.
 - Deck 07: REFOUT shows a peak of about 300 Ω near 150 kHz, with and without the copper. It comes from
   the REFOUT model and its capacitors, not from the board.
-- Deck 09: the first run stopped at t = 20 µs ("time step too small" on node `ic7_5`). The IC7 inverters
+- Deck 09: 4 steps, 9556 s in total with a 1 ns maximum time step. The first run stopped at t = 20 µs ("time step too small" on node `ic7_5`). The IC7 inverters
   switched with a comparison. They now use a smooth threshold (tanh), and the DOUT and CLK patterns have
   edges of about 2 ns.
 

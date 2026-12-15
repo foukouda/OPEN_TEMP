@@ -1,0 +1,4 @@
+# KiTherm works on a copy of the board, outputs stay local
+board/
+thermal_sim/
+*.thermal.json

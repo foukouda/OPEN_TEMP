@@ -8,6 +8,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 ### Added
 
+-   Post-layout simulations in Simulation/ (copper extracted from the routed board, LTspice decks 07-09, KiTherm scenarios A, B, C, OpenFOAM cases prepared), results in README and Simulation/README.md
+
 -   LTspice simulations in Simulation/LTspice (start-up, 5 V host clamp, host noise, input filters, VEXC settling, resistor tolerances) with behavioral models of the TPS259521 and TPS7A90, figures in Images/Simulation
 
 -   KiCad 10 project restarted from the kicad-kibot skill (house skeleton, KDT template)

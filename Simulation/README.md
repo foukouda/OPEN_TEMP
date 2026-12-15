@@ -1,0 +1,136 @@
+# OPEN_TEMP - post-layout simulations
+
+Goal: find out what the routed board does to the measurement. The LTspice decks 01-06 simulate the
+schematic. The tests in this folder add the board itself:
+- the copper of every net (resistance, inductance, coupling), extracted from `OPEN_TEMP.kicad_pcb`;
+- the heat of the board, with KiTherm and OpenFOAM.
+
+**Status (2026-12-15).** Run on the routing of 2026-12-14.
+
+| Test | Status |
+|---|---|
+| LTspice 07 (supply impedance) | Done, about 1 hour |
+| LTspice 08 (ratio error from the copper) | Done, 1 second |
+| LTspice 09 (crosstalk of one SPI read) | No result yet: the first run stopped at the ~CS edge, see section 1 |
+| KiTherm A, B, C | Done (`KiTherm/run_kitherm.py`, without the browser UI) |
+| OpenFOAM A, B, C | Not run: WSL is not installed on the PC. The cases are generated |
+
+Summary: the routed board adds less than 1 m°C at −30 °C and 25 °C. At 150 °C the copper adds up to
+−37.9 m°C (NTC1) and the self-heating up to 3.4 m°C (scenario B). The resistor tolerances give a
+standard deviation of 106 m°C at 150 °C (deck 06).
+
+```
+OPEN_TEMP.kicad_pcb
+  └─ PCB/dump_pcb.py      (KiCad Python, read only) -> PCB/pcb_geometry.json
+       ├─ PCB/parasitics.py   -> PCB/parasitics.json, LTspice/pcb_parasitics.lib
+       │    └─ LTspice/postlayout.py -> 07, 08, 09 .cir  ── LTspice/run_postlayout.py -> results_postlayout.md
+       └─ Thermal/power_map.py -> Thermal/power_map.csv, KiTherm/heat_sources_{A,B,C}.txt
+            ├─ KiTherm/run_kitherm.py -> KiTherm/temps_{A,B,C}.csv ─┐
+            └─ OpenFOAM/make_case.py -> OpenFOAM/cases/{A,B,C}     ─┴─ Thermal/thermal_error.py -> error in m°C
+```
+
+Run everything again after a routing change: `dump_pcb.py`, `parasitics.py`, `postlayout.py`,
+`power_map.py` and `make_case.py`. Each one takes less than 2 minutes.
+
+## 1. LTspice, post-layout (`LTspice/`)
+
+| Deck | Question | Compared |
+|---|---|---|
+| 07_PostLayout_PDN | What impedance does IC1 see on AVDD, IOVDD, REFOUT and REGCAPA, from 1 kHz to 300 MHz? Is the decoupling close enough to the pins? | Schematic (kcu = 0) against the routed board (kcu = 1) |
+| 08_PostLayout_Ratio | How many LSB and m°C does the copper add to each of the 8 channels and to the 2 checks? The copper is VEXC on In2, the REFIN1(+) tap at R42, the GND plane and its return currents, and the taps. | Same, at −30 / 25 / 150 °C, with ~CS high and low |
+| 09_PostLayout_Crosstalk | What does one SPI read (5 MHz) and the D3 switching couple into the analog pins? Same question with the 614.4 kHz clock on CLK. | Without and with the extracted couplings |
+
+```powershell
+cd Simulation\LTspice
+python postlayout.py        # already done, run again only if the board changed
+python run_postlayout.py    # LTspice batch + figures in Images/Simulation + results_postlayout.md
+```
+
+Results (all values in `LTspice/results_postlayout.md`, figures in `Images/Simulation/07_*.png`, `08_*.png`):
+
+| Deck 08: error from the copper, ~CS low | −30 °C | 25 °C | 150 °C |
+|---|---|---|---|
+| Worst channel (NTC1) | −0.38 m°C | −0.95 m°C | −37.9 m°C |
+| Best channel (NTC7, NTC6, NTC6) | −0.04 m°C | −0.25 m°C | −16.8 m°C |
+
+- The error has the same sign on all channels. Checks at 25 °C: AIN9 −14.2 ppm, AIN10 −0.95 ppm.
+- The drop from the REFOUT pin to the REFIN1(+) pin goes from 3.1 µV (schematic) to 16.8 µV (routed board).
+
+| Deck 07: impedance at the IC1 pin (schematic → routed board) | 1 MHz | 10 MHz | 100 MHz |
+|---|---|---|---|
+| AVDD | 8.4 → 40.4 mΩ | 11.5 → 83.7 mΩ | 51.8 → 491 mΩ |
+| IOVDD | 6.6 → 162 mΩ | 12.5 → 111 mΩ | 57.0 → 785 mΩ |
+| REFOUT | 1.63 → 1.62 Ω | 96.9 → 26.4 mΩ | 0.61 → 1.41 Ω |
+| REGCAPA | 1.57 → 1.56 Ω | 135 → 105 mΩ | 0.24 → 0.56 Ω |
+
+Notes on the runs:
+- Deck 07: LTspice finds the DC operating point only with its pseudo-transient method, about 5 minutes
+  for each of the 8 steps. These operating points have not been checked against deck 08.
+- Deck 07: REFOUT shows a peak of about 300 Ω near 150 kHz, with and without the copper. It comes from
+  the REFOUT model and its capacitors, not from the board.
+- Deck 09: the first run stopped at t = 20 µs ("time step too small" on node `ic7_5`). The IC7 inverters
+  switched with a comparison. They now use a smooth threshold (tanh), and the DOUT and CLK patterns have
+  edges of about 2 ns.
+
+Models are not manufacturer models: IC1 is reduced to what the board sees. IC6 and IC10 are the
+behavioural models of decks 01-03 (07) or their steady-state equivalents (08, 09). The copper is
+at 20 °C. The ribbon to the host (10 cm, 100 nH, 50 mΩ per wire) is an assumption.
+
+First numbers from the extraction (copper only, before any simulation):
+
+| Path | Copper resistance |
+|---|---|
+| VEXC: REFOUT pin (IC1.22) to R1 / R5 / R8 | 36 / 19 / 26 mΩ |
+| VEXC: REFIN1 tap (R42) to R1 / R5 / R38 | 30 / 14 / 5.5 mΩ |
+| GND: REFIN1(−) pin (IC1.13) to the exposed pad | 0.72 mΩ |
+| GND: REFIN1(−) pin to R40 / R45 (check channels) | 2.3 / 2.0 mΩ |
+
+Largest couplings into analog nets:
+- +3.3V to AIN15: 0.45 pF (unused input);
+- VEXC to CAL_TAP and to CAL_HOT_TAP: 0.19 and 0.20 pF;
+- tap to tap: 0.25 pF.
+
+No SPI net couples more than 0.05 pF into an analog net. The extraction model and its accuracy are
+described at the top of `PCB/parasitics.py` (resistance exact within its assumptions, inductance
+±30 %, coupling ±50 %).
+
+## 2. Thermal: KiTherm and OpenFOAM (`Thermal/`, `KiTherm/`, `OpenFOAM/`)
+
+Question: how warm do the precision resistors get from the board's own heat, and what error does
+that add? The ERA-3VRW resistors are ±10 ppm/K; `thermal_error.py` converts the rise of each
+resistor into m°C per channel.
+
+| Scenario | Host | Probes | Air | Board power |
+|---|---|---|---|---|
+| A nominal | 3.3 V | 25 °C | still air, horizontal, 25 °C | 24.6 mW |
+| B worst | 5 V (IC10 clamps) | 150 °C | still air | 46.1 mW |
+| C fan | 3.3 V | 25 °C | 3 m/s along the board (propeller wash, assumption) | 24.6 mW |
+
+- **KiTherm** (3D, layers resolved): run with `KiTherm/run_kitherm.py`, see `KiTherm/README.md`.
+
+  | KiTherm 0.2.0 | A nominal | B worst | C fan |
+  |---|---|---|---|
+  | R1-R16 above the air | +0.30 to +0.35 K | +0.56 to +0.68 K | +0.09 to +0.12 K |
+  | Largest difference between R1-R16 | 0.043 K | 0.111 K | 0.035 K |
+  | Hottest part | D2 +0.81 K | D2 +1.16 K | D2 +0.58 K |
+  | IC6 / IC10 / IC1 | +0.72 / +0.35 / +0.44 K | +1.08 / +1.14 / +0.74 K | +0.48 / +0.12 / +0.21 K |
+  | NTC error at −30 / 25 / 150 °C (worst channel) | 0.05 / 0.09 / 1.75 m°C | 0.10 / 0.18 / 3.36 m°C | 0.02 / 0.03 / 0.61 m°C |
+  | AIN9 check / AIN10 check | 0.18 / 11.6 m°C | 0.29 / 18.3 m°C | 0.07 / 5.3 m°C |
+
+  The errors use the worst sign of the TCR. The AIN10 figure comes mostly from R45 (10 kΩ).
+  Maps of the top face: `Images/Simulation/thermal_{A,B,C}_top.png`.
+- **OpenFOAM** (air flow + board, chtMultiRegionSimpleFoam). Not run. Not installed: it needs WSL + Ubuntu +
+  OpenFOAM ESI (openfoam.com). Until it runs, the thermal result comes from KiTherm only.
+  - Then: `cd OpenFOAM/cases/A_still_air && ./Allrun` (about 300 k cells, estimate 10-30 min per case).
+  - Then: `python ../../../Thermal/thermal_error.py --openfoam .`.
+  - The board is a block with the in-plane conductivity of its copper (23.4 W/mK; 0.32 W/mK through),
+    so hot spots come out lower than in KiTherm.
+  - The dictionaries follow the ESI syntax but have never been run: expect small fixes on the
+    first run.
+
+## Not covered
+
+- The probe cables and the connectors, which are off the board. Deck 08 has a `Rcab` parameter
+  for them.
+- ESD discharges, and conducted noise from the ESC on the bench.
+- Measurements: these are simulations of a board that does not exist yet.

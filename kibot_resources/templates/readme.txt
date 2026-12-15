@@ -223,12 +223,13 @@ The simulations above use the schematic only. The tests in [`Simulation/`](Simul
 | Source | −30 °C | 25 °C | 150 °C |
 | --- | --- | --- | --- |
 | Resistor tolerances, schematic only (simulation 06, standard deviation / maximum) | 4.4 / 12 m°C | 6.8 / 14 m°C | 106 / 254 m°C |
-| Copper of the routed board (deck 08, NTC1) | −0.38 m°C | −0.95 m°C | −37.9 m°C |
+| Copper of the routed board (deck 08, NTC1) | −0.08 m°C | −0.30 m°C | −31.5 m°C |
 | Self-heating, nominal, still air, 24.6 mW (scenario A) | 0.05 m°C | 0.09 m°C | 1.75 m°C |
 | Self-heating, host at 5 V and probes at 150 °C, 46.1 mW (scenario B) | 0.10 m°C | 0.18 m°C | 3.36 m°C |
 | Self-heating, h = 25 W/m²K on all faces, 24.6 mW (scenario C) | 0.02 m°C | 0.03 m°C | 0.61 m°C |
 
-- **Copper.** Below 1 m°C at −30 °C and 25 °C. At 150 °C it adds −16.8 m°C (NTC6) to −37.9 m°C (NTC1), because the slope of the NTC is low there. The error has the same sign on all channels and does not change with time. The check channels move by −14.2 ppm (AIN9) and −0.95 ppm (AIN10) at 25 °C.
+- **Copper.** Below 0.3 m°C at −30 °C and 25 °C. At 150 °C it adds −17.0 m°C (NTC6) to −31.5 m°C (NTC1), because the slope of the NTC is low there (4.3 Ω/K: 1 mΩ in series is 0.23 m°C). The error has the same sign on all channels and does not change with time. The check channels move by −0.25 ppm (AIN9) and −1.03 ppm (AIN10) at 25 °C.
+- **Where the copper error comes from** (`copper_breakdown.py`, one net at a time, 150 °C). The VEXC pour on In2 (15 µm copper) gives −9.2 to −20.8 m°C: the REFIN1 tap (R42) is at the top of a 1.8 mm neck, and R1 to R8 are along a 1.8 mm × 45 mm bar below it, so the current of all channels makes a drop between the tap and each bridge (R1 is 28 mm from the neck). The 0.2 mm tracks in series with each probe give the rest: −5.0 to −6.6 m°C for NTCx_H and −1.3 to −5.7 m°C for NTCx_L. The GND plane gives ±0.1 m°C. The VEXC term changes with the current of the other channels.
 - **Crosstalk.** One SPI read gives spikes of 100 to 314 µV on the analog pins (2 to 3 µV without the extracted couplings), at the two ~CS edges. The spikes have both signs and their sum is zero: the equivalent error over one 80.2 ms conversion is below 10⁻⁶ LSB. The 614.4 kHz clock on CLK changes nothing. The spike height depends on the 2 ns edge assumed for the host.
 - **Heat.** The board is 0.30 to 0.35 K above the air in scenario A. The hottest parts are D2 (+0.81 K), R33 (+0.76 K) and IC6 (+0.72 K). R1 to R16 stay within 0.043 K of each other (0.111 K in scenario B). The largest thermal term is on the AIN10 check: 11.6 m°C equivalent in A, 18.3 m°C in B, 5.3 m°C in C, most of it from R45.
 - The self-heating figures use the worst sign of the temperature coefficient (±10 ppm/K for R1-R16, 25 ppm/K for R44).

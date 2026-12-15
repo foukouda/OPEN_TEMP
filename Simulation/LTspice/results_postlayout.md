@@ -9,27 +9,27 @@ Error added by the copper, all probes at the same temperature, ~CS low (D3 on).
 
 | Channel | −30 °C | 25 °C | 150 °C |
 |---|---|---|---|
-| NTC1 | -18.6 LSB, -0.38 m°C | -161.6 LSB, -0.95 m°C | -217.4 LSB, -37.87 m°C |
-| NTC2 | -7.5 LSB, -0.15 m°C | -64.4 LSB, -0.38 m°C | -161.0 LSB, -28.06 m°C |
-| NTC3 | -4.7 LSB, -0.10 m°C | -57.4 LSB, -0.34 m°C | -145.5 LSB, -25.36 m°C |
-| NTC4 | -15.5 LSB, -0.31 m°C | -151.6 LSB, -0.89 m°C | -192.1 LSB, -33.47 m°C |
-| NTC5 | -15.2 LSB, -0.31 m°C | -140.7 LSB, -0.82 m°C | -153.9 LSB, -26.81 m°C |
-| NTC6 | -4.1 LSB, -0.08 m°C | -43.1 LSB, -0.25 m°C | -96.5 LSB, -16.81 m°C |
-| NTC7 | -2.2 LSB, -0.04 m°C | -47.2 LSB, -0.28 m°C | -110.9 LSB, -19.33 m°C |
-| NTC8 | -13.2 LSB, -0.27 m°C | -144.6 LSB, -0.85 m°C | -168.0 LSB, -29.27 m°C |
-| AIN9 (25 °C check) | | -113.5 LSB (-14.21 ppm) | |
-| AIN10 (150 °C check) | | -14.2 LSB (-0.95 ppm) | |
+| NTC1 | -4.2 LSB, -0.08 m°C | -51.3 LSB, -0.30 m°C | -180.6 LSB, -31.46 m°C |
+| NTC2 | -3.4 LSB, -0.07 m°C | -42.1 LSB, -0.25 m°C | -161.9 LSB, -28.21 m°C |
+| NTC3 | -0.6 LSB, -0.01 m°C | -35.1 LSB, -0.21 m°C | -146.4 LSB, -25.51 m°C |
+| NTC4 | -1.1 LSB, -0.02 m°C | -41.3 LSB, -0.24 m°C | -155.2 LSB, -27.05 m°C |
+| NTC5 | -0.8 LSB, -0.02 m°C | -30.3 LSB, -0.18 m°C | -117.0 LSB, -20.39 m°C |
+| NTC6 | +0.1 LSB, +0.00 m°C | -20.8 LSB, -0.12 m°C | -97.3 LSB, -16.96 m°C |
+| NTC7 | +2.0 LSB, +0.04 m°C | -24.8 LSB, -0.15 m°C | -111.8 LSB, -19.47 m°C |
+| NTC8 | +1.2 LSB, +0.03 m°C | -34.3 LSB, -0.20 m°C | -131.1 LSB, -22.85 m°C |
+| AIN9 (25 °C check) | | -2.0 LSB (-0.25 ppm) | |
+| AIN10 (150 °C check) | | -15.4 LSB (-1.03 ppm) | |
 
 | DC point at 25 °C, ~CS low | Schematic | Routed board |
 |---|---|---|
 | V(REFIN1+) − V(REFIN1−) | 2.49988 V | 2.49987 V |
-| REFOUT pin − REFIN1(+) pin | 3.1303 µV | 16.758 µV |
-| AIN8 pin − REFIN1(−) pin | 0 µV | 1.95587e-05 µV |
-| AVSS (die) − REFIN1(−) pin | 16.8761 µV | 17.2208 µV |
-| REFOUT current | 1.29468 mA | 1.29459 mA |
+| REFOUT pin − REFIN1(+) pin | 3.30965 µV | 16.8695 µV |
+| AIN8 pin − REFIN1(−) pin | 0 µV | 1.8669e-05 µV |
+| AVSS (die) − REFIN1(−) pin | 16.8779 µV | 17.2366 µV |
+| REFOUT current | 1.2946 mA | 1.29459 mA |
 | AVDD at the pin | 2.99823 V | 2.99819 V |
 | IOVDD at the pin | 3.29726 V | 3.29717 V |
-| Current from the host | 7.7685 mA | 7.7681 mA |
+| Current from the host | 7.76838 mA | 7.7681 mA |
 
 ## 07 Impedance seen by IC1
 

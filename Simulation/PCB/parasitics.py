@@ -585,9 +585,9 @@ def write_lib(geo, nets, path):
             for i, b in enumerate(r["branches"]):
                 a, c = ports[b["a"]], ports[b["b"]]
                 if kind == "PCB" or "L" not in b:
-                    L.append(f"R{i} {a} {c} {{1u+k*{b['R']:.6g}}}")
+                    L.append(f"R{i} {a} {c} {{100u+k*{b['R']:.6g}}}")
                 else:
-                    L.append(f"R{i} {a} m{i} {{1u+k*{b['R']:.6g}}}")
+                    L.append(f"R{i} {a} m{i} {{100u+k*{b['R']:.6g}}}")
                     L.append(f"L{i} m{i} {c} {{1p+k*{b['L']:.6g}}}")
             L.append(".ends")
             L.append("")

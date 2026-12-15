@@ -16,7 +16,7 @@ schematic. The tests in this folder add the board itself:
 | OpenFOAM A, B, C | Not run: WSL is not installed on the PC. The cases are generated |
 
 Summary: the routed board adds less than 1 m°C at −30 °C and 25 °C. At 150 °C the copper adds up to
-−37.9 m°C (NTC1) and the self-heating up to 3.4 m°C (scenario B). The resistor tolerances give a
+−31.5 m°C (NTC1) and the self-heating up to 3.4 m°C (scenario B). The resistor tolerances give a
 standard deviation of 106 m°C at 150 °C (deck 06).
 
 ```
@@ -50,11 +50,39 @@ Results (all values in `LTspice/results_postlayout.md`, figures in `Images/Simul
 
 | Deck 08: error from the copper, ~CS low | −30 °C | 25 °C | 150 °C |
 |---|---|---|---|
-| Worst channel (NTC1) | −0.38 m°C | −0.95 m°C | −37.9 m°C |
-| Best channel (NTC7, NTC6, NTC6) | −0.04 m°C | −0.25 m°C | −16.8 m°C |
+| Worst channel (NTC1) | −0.08 m°C | −0.30 m°C | −31.5 m°C |
+| Best channel (NTC6) | +0.00 m°C | −0.12 m°C | −17.0 m°C |
 
-- The error has the same sign on all channels. Checks at 25 °C: AIN9 −14.2 ppm, AIN10 −0.95 ppm.
-- The drop from the REFOUT pin to the REFIN1(+) pin goes from 3.1 µV (schematic) to 16.8 µV (routed board).
+- The error has the same sign on all channels. Checks at 25 °C: AIN9 −0.25 ppm, AIN10 −1.03 ppm.
+- The drop from the REFOUT pin to the REFIN1(+) pin goes from 3.3 µV (schematic) to 16.9 µV (routed board).
+
+Where the error comes from (`LTspice/copper_breakdown.py`: deck 08 with the copper of one net at a time,
+full table in `LTspice/results_copper_breakdown.md`). Probes at 150 °C, in m°C:
+
+| Net | NTC1 | NTC2 | NTC3 | NTC4 | NTC5 | NTC6 | NTC7 | NTC8 |
+|---|---|---|---|---|---|---|---|---|
+| VEXC (pour on In2) | −20.8 | −20.3 | −17.8 | −16.4 | −9.8 | −9.2 | −11.8 | −12.2 |
+| NTCx_H (Rs to the connector) | −5.0 | −6.6 | −6.6 | −5.0 | −5.0 | −6.6 | −6.6 | −5.0 |
+| NTCx_L (connector to Rref and tap) | −5.6 | −1.3 | −1.3 | −5.7 | −5.7 | −1.3 | −1.3 | −5.7 |
+| GND | −0.1 | 0.0 | +0.1 | +0.1 | +0.1 | +0.1 | +0.1 | +0.1 |
+| All the copper (deck 08) | −31.5 | −28.2 | −25.5 | −27.1 | −20.4 | −17.0 | −19.5 | −22.9 |
+
+The sum of the single nets is within 0.2 m°C of the full board. A value of 0.03 m°C (0.2 LSB) on a
+channel that the net does not touch is solver noise.
+
+- **VEXC, two thirds of the error.** In2 is 15.2 µm thick (1.13 mΩ per square). The REFIN1 tap (R42, TP4)
+  is at the top of a neck 1.8 mm wide and 6 mm long. R1 to R8 are along a bar 1.8 mm wide and 45 mm long
+  below the neck; R1 is 28 mm to the left of the neck, R8 16 mm to the right. At 150 °C each channel
+  takes 223 µA. All this current is in the neck, and half of it in each arm: the top of R1 is about 20 µV
+  below the tap. The drop changes with the current of the other channels, so it is not a fixed offset
+  for one channel.
+- **NTCx_H and NTCx_L.** Tracks 0.2 mm wide in series with the probe: 21 to 28 mΩ on the H side, 6 to
+  25 mΩ on the L side (NTC1, 4, 5, 8 have 12.5 mm on In2 and 3 vias). At 150 °C the probe is 192 Ω and
+  its slope is 4.3 Ω/K: 1 mΩ in series is 0.23 m°C.
+- For comparison, the two wires of a probe cable are in series in the same way (`Rcab` in deck 08).
+- Possible changes, not done: make the VEXC neck and bar wider, or copy them on a 35 µm layer; move the
+  REFIN1 tap to the bottom of the neck, at the centre of the bar; make the NTCx tracks wider and keep
+  them off In2. Or correct the error in the firmware with one series resistance for each channel.
 
 | Deck 07: impedance at the IC1 pin (schematic → routed board) | 1 MHz | 10 MHz | 100 MHz |
 |---|---|---|---|
@@ -74,6 +102,12 @@ Results (all values in `LTspice/results_postlayout.md`, figures in `Images/Simul
 - The spike height depends on the 2 ns edge assumed for the host signals.
 
 Notes on the runs:
+- Deck 08, correction of 2026-12-15: the first results (−37.9 m°C on NTC1 at 150 °C, −0.95 m°C at 25 °C,
+  AIN9 −14.2 ppm) had a numerical error. The copper model used 1 µΩ resistors when the copper is off;
+  with 10 kΩ resistors in the same matrix, LTspice lost tens of LSB (NTC1 and NTC2 gave different codes
+  on the schematic, where they are identical). The floor is now 100 µΩ in `PCB/parasitics.py`. NTC1 to
+  NTC4 now agree within 0.5 LSB on the schematic. Decks 07 and 09 were run before this change and were
+  not run again: their results are in mΩ and in tens of µV, far above this error.
 - Deck 07: LTspice finds the DC operating point only with its pseudo-transient method, about 5 minutes
   for each of the 8 steps. These operating points have not been checked against deck 08.
 - Deck 07: REFOUT shows a peak of about 300 Ω near 150 kHz, with and without the copper. It comes from

@@ -73,6 +73,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 -   Copper of the excitation reworked after deck 08: VEXC neck 1.8 → 7.4 mm and bar 1.95 → 3.75 mm on In2, same shape copied on B.Cu (new zone VEXC B) with 14 vias; NTCx_H / NTCx_L tracks 0.2 → 0.4 mm; In2 hop of NTC1, 4, 5, 8 0.85 mm so the eight channels have the same series error. No part moved. Copper error at 150 °C (deck 08): −31.5 → −6.8 m°C on NTC1, −17.0 → −4.9 m°C on NTC6. DRC: no new item, 0 unconnected
 
+-   Copper reworked again by hand: zone VEXC B on B.Cu and its 14 VEXC vias removed (VEXC stays on In2); 56 more GND stitching vias on a 5 mm grid (82 → 138); In2 hop on the other tap of each channel 0.4 → 0.85 mm (NTC1_L, NTC2_H, NTC3_H, NTC4_L, NTC5_L, NTC6_H, NTC7_H, NTC8_L); F.Cu pour on PG_3V0A instead of five 0.2 mm tracks; CAL_HOT_TAP 0.6 mm, ADC_CAL_HOT and R43 pad 2 0.4 mm, one VEXC F.Cu segment 0.8 mm, small F.Cu changes around IC7, ~CS and AIN11. No part moved. DRC: 0 errors, 0 unconnected, 74 warnings, one of them new (two GND vias at the same place, 183.0 / 91.5). Decks 07-09 not run again on this copper: the post-layout results in the README still describe the VEXC B version
+
 ### Fixed
 
 ### Removed

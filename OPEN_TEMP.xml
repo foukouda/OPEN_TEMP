@@ -9,7 +9,7 @@
     <textvar name="COMPANY">OPEN THRUST LAB</textvar>
     <textvar name="DESIGNER">SIEBERT DIMITRY</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">a49a1df</textvar>
+    <textvar name="GIT_HASH_PCB">0893fa9</textvar>
     <textvar name="GIT_HASH_SCH">6e8df08</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_TEMP</textvar>
     <textvar name="PROJECT_NAME">OPEN_TEMP</textvar>
@@ -83,6 +83,8 @@ Changed
 
 -   Routing finished by hand on the variant A placement. In2.Cu (L3, power): the +3.3V and VEXC zones follow the circuit (+3.3V from IC10 out to the IC6 input, IOVDD of IC1 and IC7 / LEDs; VEXC from C9-R43 to the bridge row), the rest of L3 stays GND between them. F.Cu: small pours per power net at IC10 and IC6 (+3V3_J9, +3V3_FB, +3.3V, +3.0VA), power tracks 0.3-0.5 mm, ~CS on F.Cu, R35 turned 180°, R29 and R40 moved 0.15 mm. Bottom side: AIN11-AIN15 test pads and labels in one column at x 166.4, CAL HOT / CAL / VEXC labels moved onto TP7 / TP5 / TP4 where they now are, no track or via under a label, OPEN THRUST LAB logo moved 1.8 mm. DRC: 3 → 0 errors, 43 → 0 unconnected, 0 parity errors, silkscreen over copper 7 → 1
 
+-   Copper of the excitation reworked after deck 08: VEXC neck 1.8 → 7.4 mm and bar 1.95 → 3.75 mm on In2, same shape copied on B.Cu (new zone VEXC B) with 14 vias; NTCx_H / NTCx_L tracks 0.2 → 0.4 mm; In2 hop of NTC1, 4, 5, 8 0.85 mm so the eight channels have the same series error. No part moved. Copper error at 150 °C (deck 08): −31.5 → −6.8 m°C on NTC1, −17.0 → −4.9 m°C on NTC6. DRC: no new item, 0 unconnected
+
 ___________________________________
 
 Fixed
@@ -90,8 +92,8 @@ Fixed
 ___________________________________
 
 Removed</textvar>
-    <textvar name="RELEASE_DATE">15-Dec-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-12-15</textvar>
+    <textvar name="RELEASE_DATE">16-Dec-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-16</textvar>
     <textvar name="RELEASE_TITLE_UNRELEASED">Version Unreleased</textvar>
     <textvar name="REVISION">+ (Unreleased)</textvar>
     <textvar name="SHEET_NAME_1">Cover Page</textvar>

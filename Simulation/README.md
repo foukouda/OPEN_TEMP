@@ -16,7 +16,7 @@ schematic. The tests in this folder add the board itself:
 | OpenFOAM A, B, C | Not run: WSL is not installed on the PC. The cases are generated |
 
 Summary: the routed board adds less than 1 m°C at −30 °C and 25 °C. At 150 °C the copper adds up to
-−31.5 m°C (NTC1) and the self-heating up to 3.4 m°C (scenario B). The resistor tolerances give a
+−6.8 m°C (NTC1) and the self-heating up to 3.4 m°C (scenario B). The resistor tolerances give a
 standard deviation of 106 m°C at 150 °C (deck 06).
 
 ```
@@ -50,10 +50,10 @@ Results (all values in `LTspice/results_postlayout.md`, figures in `Images/Simul
 
 | Deck 08: error from the copper, ~CS low | −30 °C | 25 °C | 150 °C |
 |---|---|---|---|
-| Worst channel (NTC1) | −0.08 m°C | −0.30 m°C | −31.5 m°C |
-| Best channel (NTC6) | +0.00 m°C | −0.12 m°C | −17.0 m°C |
+| Worst channel (NTC1) | −0.08 m°C | −0.07 m°C | −6.8 m°C |
+| Best channel (NTC6) | −0.01 m°C | −0.02 m°C | −4.9 m°C |
 
-- The error has the same sign on all channels. Checks at 25 °C: AIN9 −0.25 ppm, AIN10 −1.03 ppm.
+- The error has the same sign on all channels. Checks at 25 °C: AIN9 −0.23 ppm, AIN10 −1.01 ppm.
 - The drop from the REFOUT pin to the REFIN1(+) pin goes from 3.3 µV (schematic) to 16.9 µV (routed board).
 
 Where the error comes from (`LTspice/copper_breakdown.py`: deck 08 with the copper of one net at a time,
@@ -61,40 +61,42 @@ full table in `LTspice/results_copper_breakdown.md`). Probes at 150 °C, in m°C
 
 | Net | NTC1 | NTC2 | NTC3 | NTC4 | NTC5 | NTC6 | NTC7 | NTC8 |
 |---|---|---|---|---|---|---|---|---|
-| VEXC (pour on In2) | −20.8 | −20.3 | −17.8 | −16.4 | −9.8 | −9.2 | −11.8 | −12.2 |
-| NTCx_H (Rs to the connector) | −5.0 | −6.6 | −6.6 | −5.0 | −5.0 | −6.6 | −6.6 | −5.0 |
-| NTCx_L (connector to Rref and tap) | −5.6 | −1.3 | −1.3 | −5.7 | −5.7 | −1.3 | −1.3 | −5.7 |
+| VEXC (pours on In2 and B.Cu) | −2.8 | −2.6 | −2.4 | −2.2 | −1.2 | −1.1 | −1.4 | −1.5 |
+| NTCx_H (Rs to the connector) | −2.4 | −3.4 | −3.4 | −2.3 | −2.3 | −3.5 | −3.4 | −2.4 |
+| NTCx_L (connector to Rref and tap) | −1.6 | −0.5 | −0.5 | −1.6 | −1.6 | −0.5 | −0.5 | −1.6 |
 | GND | −0.1 | 0.0 | +0.1 | +0.1 | +0.1 | +0.1 | +0.1 | +0.1 |
-| All the copper (deck 08) | −31.5 | −28.2 | −25.5 | −27.1 | −20.4 | −17.0 | −19.5 | −22.9 |
+| All the copper (deck 08) | −6.8 | −6.5 | −6.2 | −6.1 | −5.0 | −4.9 | −5.2 | −5.4 |
+| All the copper before the rework of 2026-12-15 | −31.5 | −28.2 | −25.5 | −27.1 | −20.4 | −17.0 | −19.5 | −22.9 |
 
 The sum of the single nets is within 0.2 m°C of the full board. A value of 0.03 m°C (0.2 LSB) on a
 channel that the net does not touch is solver noise.
 
-- **VEXC, two thirds of the error.** In2 is 15.2 µm thick (1.13 mΩ per square). The REFIN1 tap (R42, TP4)
-  is at the top of a neck 1.8 mm wide and 6 mm long. R1 to R8 are along a bar 1.8 mm wide and 45 mm long
-  below the neck; R1 is 28 mm to the left of the neck, R8 16 mm to the right. At 150 °C each channel
-  takes 223 µA. All this current is in the neck, and half of it in each arm: the top of R1 is about 20 µV
-  below the tap. The drop changes with the current of the other channels, so it is not a fixed offset
-  for one channel.
-- **NTCx_H and NTCx_L.** Tracks 0.2 mm wide in series with the probe: 21 to 28 mΩ on the H side, 6 to
-  25 mΩ on the L side (NTC1, 4, 5, 8 have 12.5 mm on In2 and 3 vias). At 150 °C the probe is 192 Ω and
-  its slope is 4.3 Ω/K: 1 mΩ in series is 0.23 m°C.
+- **VEXC.** In2 is 15.2 µm thick (1.13 mΩ per square). Before the rework the REFIN1 tap (R42, TP4) was at
+  the top of a neck 1.8 mm wide and the bar along R1 to R8 was 1.95 mm wide: VEXC gave two thirds of the
+  error (−9.2 to −20.8 m°C). Now the neck is 7.4 mm wide and the bar 3.75 mm, and both are copied on
+  B.Cu (35 µm) and tied to In2 by 14 vias. R1 is still 28 mm to the left of the neck and R8 16 mm to
+  the right, so the left channels keep about 1.5 m°C more than the right ones. The drop changes with the
+  current of the other channels, so it is not a fixed offset for one channel.
+- **NTCx_H and NTCx_L.** Tracks in series with the probe, 0.4 mm wide (0.2 mm before). The current path
+  has the same length on the eight channels (14.7 to 14.8 mm), but 3.6 mm of it is on In2, on the L side
+  for NTC1, 4, 5, 8 and on the H side for the others. This In2 hop is 0.85 mm wide on NTC1, 4, 5, 8: the
+  tracks then add 3.9 to 4.0 m°C on every channel. At 150 °C the probe is 192 Ω and its slope is
+  4.3 Ω/K: 1 mΩ in series is 0.23 m°C.
 - For comparison, the two wires of a probe cable are in series in the same way (`Rcab` in deck 08).
-- Possible changes, not done: make the VEXC neck and bar wider, or copy them on a 35 µm layer; move the
-  REFIN1 tap to the bottom of the neck, at the centre of the bar; make the NTCx tracks wider and keep
-  them off In2. Or correct the error in the firmware with one series resistance for each channel.
+- Possible changes, not done: move the neck to the centre of the bar, or move the REFIN1 tap to the
+  bottom of the neck. Or correct the error in the firmware with one series resistance for each channel.
 
 | Deck 07: impedance at the IC1 pin (schematic → routed board) | 1 MHz | 10 MHz | 100 MHz |
 |---|---|---|---|
-| AVDD | 8.4 → 40.4 mΩ | 11.5 → 83.7 mΩ | 51.8 → 491 mΩ |
-| IOVDD | 6.6 → 162 mΩ | 12.5 → 111 mΩ | 57.0 → 785 mΩ |
-| REFOUT | 1.63 → 1.62 Ω | 96.9 → 26.4 mΩ | 0.61 → 1.41 Ω |
+| AVDD | 8.8 → 40.9 mΩ | 11.7 → 83.8 mΩ | 52.1 → 492 mΩ |
+| IOVDD | 6.6 → 162 mΩ | 12.6 → 111 mΩ | 57.0 → 785 mΩ |
+| REFOUT | 1.63 → 1.62 Ω | 96.9 → 26.9 mΩ | 0.61 → 1.41 Ω |
 | REGCAPA | 1.57 → 1.56 Ω | 135 → 105 mΩ | 0.24 → 0.56 Ω |
 
 | Deck 09: one SPI read | With the couplings | Without |
 |---|---|---|
-| Largest spike, NTC1 (AIN0) | 314 µV | 2.4 µV |
-| Other channels, checks and VREF | 100 to 198 µV | 1.5 to 3.3 µV |
+| Largest spike, NTC1 (AIN0) | 307 µV | 2.6 µV |
+| Other channels, checks and VREF | 91 to 203 µV | 1.5 to 3.6 µV |
 | Equivalent error over one conversion (80.2 ms) | below 10⁻⁶ LSB | |
 
 - The spikes are at the two ~CS edges (20 µs and 27 µs). They have both signs, and their sum is zero.

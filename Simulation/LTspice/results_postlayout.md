@@ -9,24 +9,24 @@ Error added by the copper, all probes at the same temperature, ~CS low (D3 on).
 
 | Channel | −30 °C | 25 °C | 150 °C |
 |---|---|---|---|
-| NTC1 | -4.2 LSB, -0.08 m°C | -51.3 LSB, -0.30 m°C | -180.6 LSB, -31.46 m°C |
-| NTC2 | -3.4 LSB, -0.07 m°C | -42.1 LSB, -0.25 m°C | -161.9 LSB, -28.21 m°C |
-| NTC3 | -0.6 LSB, -0.01 m°C | -35.1 LSB, -0.21 m°C | -146.4 LSB, -25.51 m°C |
-| NTC4 | -1.1 LSB, -0.02 m°C | -41.3 LSB, -0.24 m°C | -155.2 LSB, -27.05 m°C |
-| NTC5 | -0.8 LSB, -0.02 m°C | -30.3 LSB, -0.18 m°C | -117.0 LSB, -20.39 m°C |
-| NTC6 | +0.1 LSB, +0.00 m°C | -20.8 LSB, -0.12 m°C | -97.3 LSB, -16.96 m°C |
-| NTC7 | +2.0 LSB, +0.04 m°C | -24.8 LSB, -0.15 m°C | -111.8 LSB, -19.47 m°C |
-| NTC8 | +1.2 LSB, +0.03 m°C | -34.3 LSB, -0.20 m°C | -131.1 LSB, -22.85 m°C |
-| AIN9 (25 °C check) | | -2.0 LSB (-0.25 ppm) | |
-| AIN10 (150 °C check) | | -15.4 LSB (-1.03 ppm) | |
+| NTC1 | -4.2 LSB, -0.08 m°C | -11.7 LSB, -0.07 m°C | -39.2 LSB, -6.83 m°C |
+| NTC2 | -3.8 LSB, -0.08 m°C | -9.5 LSB, -0.06 m°C | -37.4 LSB, -6.53 m°C |
+| NTC3 | -1.0 LSB, -0.02 m°C | -6.3 LSB, -0.04 m°C | -35.6 LSB, -6.20 m°C |
+| NTC4 | -1.0 LSB, -0.02 m°C | -7.5 LSB, -0.04 m°C | -34.9 LSB, -6.08 m°C |
+| NTC5 | -0.8 LSB, -0.02 m°C | -5.6 LSB, -0.03 m°C | -28.5 LSB, -4.97 m°C |
+| NTC6 | -0.3 LSB, -0.01 m°C | -3.7 LSB, -0.02 m°C | -28.2 LSB, -4.92 m°C |
+| NTC7 | +1.8 LSB, +0.04 m°C | -4.2 LSB, -0.02 m°C | -29.9 LSB, -5.21 m°C |
+| NTC8 | +1.6 LSB, +0.03 m°C | -6.2 LSB, -0.04 m°C | -31.1 LSB, -5.42 m°C |
+| AIN9 (25 °C check) | | -1.8 LSB (-0.23 ppm) | |
+| AIN10 (150 °C check) | | -15.2 LSB (-1.01 ppm) | |
 
 | DC point at 25 °C, ~CS low | Schematic | Routed board |
 |---|---|---|
 | V(REFIN1+) − V(REFIN1−) | 2.49988 V | 2.49987 V |
-| REFOUT pin − REFIN1(+) pin | 3.30965 µV | 16.8695 µV |
-| AIN8 pin − REFIN1(−) pin | 0 µV | 1.8669e-05 µV |
+| REFOUT pin − REFIN1(+) pin | 3.30965 µV | 16.8501 µV |
+| AIN8 pin − REFIN1(−) pin | 0 µV | 1.86348e-05 µV |
 | AVSS (die) − REFIN1(−) pin | 16.8779 µV | 17.2366 µV |
-| REFOUT current | 1.2946 mA | 1.29459 mA |
+| REFOUT current | 1.2946 mA | 1.2946 mA |
 | AVDD at the pin | 2.99823 V | 2.99819 V |
 | IOVDD at the pin | 3.29726 V | 3.29717 V |
 | Current from the host | 7.76838 mA | 7.7681 mA |
@@ -35,21 +35,21 @@ Error added by the copper, all probes at the same temperature, ~CS low (D3 on).
 
 | Pin | f | Schematic | Routed board |
 |---|---|---|---|
-| AVDD | 100 kHz | 53.4 mΩ | 74.1 mΩ |
-| AVDD | 1 MHz | 8.4 mΩ | 40.4 mΩ |
-| AVDD | 10 MHz | 11.5 mΩ | 83.7 mΩ |
-| AVDD | 100 MHz | 51.8 mΩ | 491.4 mΩ |
-| IOVDD | 100 kHz | 72.4 mΩ | 70.1 mΩ |
-| IOVDD | 1 MHz | 6.6 mΩ | 161.9 mΩ |
-| IOVDD | 10 MHz | 12.5 mΩ | 111.2 mΩ |
+| AVDD | 100 kHz | 53.8 mΩ | 74.6 mΩ |
+| AVDD | 1 MHz | 8.8 mΩ | 40.9 mΩ |
+| AVDD | 10 MHz | 11.7 mΩ | 83.8 mΩ |
+| AVDD | 100 MHz | 52.1 mΩ | 491.5 mΩ |
+| IOVDD | 100 kHz | 72.4 mΩ | 70.3 mΩ |
+| IOVDD | 1 MHz | 6.6 mΩ | 162.0 mΩ |
+| IOVDD | 10 MHz | 12.6 mΩ | 111.2 mΩ |
 | IOVDD | 100 MHz | 57.0 mΩ | 785.3 mΩ |
 | REFOUT | 100 kHz | 10379.8 mΩ | 10379.9 mΩ |
-| REFOUT | 1 MHz | 1626.3 mΩ | 1617.8 mΩ |
-| REFOUT | 10 MHz | 96.9 mΩ | 26.4 mΩ |
-| REFOUT | 100 MHz | 612.5 mΩ | 1414.7 mΩ |
-| REGCAPA | 100 kHz | 8477.4 mΩ | 8476.4 mΩ |
+| REFOUT | 1 MHz | 1626.3 mΩ | 1617.9 mΩ |
+| REFOUT | 10 MHz | 96.9 mΩ | 26.9 mΩ |
+| REFOUT | 100 MHz | 612.5 mΩ | 1408.7 mΩ |
+| REGCAPA | 100 kHz | 8477.4 mΩ | 8476.3 mΩ |
 | REGCAPA | 1 MHz | 1566.4 mΩ | 1562.5 mΩ |
-| REGCAPA | 10 MHz | 135.3 mΩ | 104.6 mΩ |
+| REGCAPA | 10 MHz | 135.3 mΩ | 104.7 mΩ |
 | REGCAPA | 100 MHz | 236.4 mΩ | 564.3 mΩ |
 
 ## 09 Crosstalk of one SPI read
@@ -58,25 +58,25 @@ Equivalent DC error = coupled area / 80.2 ms (one read per conversion), sensitiv
 
 | Victim | CLK out | Peak (µV) | Peak without coupling (µV) | Equivalent error |
 |---|---|---|---|---|
-| NTC1 | off | 313.63 | 2.40 | -0.000 LSB, -0.0000 m°C |
-| NTC2 | off | 158.48 | 2.40 | +0.000 LSB, +0.0000 m°C |
-| NTC3 | off | 197.87 | 2.15 | +0.000 LSB, +0.0000 m°C |
-| NTC4 | off | 144.83 | 2.15 | +0.000 LSB, +0.0000 m°C |
-| NTC5 | off | 154.61 | 2.26 | +0.000 LSB, +0.0000 m°C |
-| NTC6 | off | 113.83 | 2.26 | +0.000 LSB, +0.0000 m°C |
-| NTC7 | off | 112.28 | 2.59 | +0.000 LSB, +0.0000 m°C |
-| NTC8 | off | 161.32 | 2.59 | +0.000 LSB, +0.0000 m°C |
-| CAL | off | 100.60 | 2.55 | -0.000 LSB, -0.0000 m°C |
-| CALHOT | off | 118.53 | 3.31 | -0.000 LSB, -0.0000 m°C |
-| VREF | off | 102.17 | 1.45 | -0.000 LSB, -0.0000 m°C |
-| NTC1 | on | 313.15 | 2.40 | -0.000 LSB, -0.0000 m°C |
-| NTC2 | on | 158.53 | 2.40 | +0.000 LSB, +0.0000 m°C |
-| NTC3 | on | 198.47 | 2.15 | +0.000 LSB, +0.0000 m°C |
-| NTC4 | on | 144.82 | 2.15 | +0.000 LSB, +0.0000 m°C |
-| NTC5 | on | 154.63 | 2.26 | -0.000 LSB, -0.0000 m°C |
-| NTC6 | on | 113.64 | 2.26 | +0.000 LSB, +0.0000 m°C |
-| NTC7 | on | 112.06 | 2.59 | +0.000 LSB, +0.0000 m°C |
-| NTC8 | on | 161.53 | 2.59 | +0.000 LSB, +0.0000 m°C |
-| CAL | on | 100.48 | 2.55 | -0.000 LSB, -0.0000 m°C |
-| CALHOT | on | 118.28 | 3.31 | -0.000 LSB, -0.0000 m°C |
-| VREF | on | 101.94 | 1.45 | +0.000 LSB, +0.0000 m°C |
+| NTC1 | off | 306.33 | 2.64 | -0.000 LSB, -0.0000 m°C |
+| NTC2 | off | 170.55 | 2.64 | +0.000 LSB, +0.0000 m°C |
+| NTC3 | off | 202.41 | 2.35 | +0.000 LSB, +0.0000 m°C |
+| NTC4 | off | 148.41 | 2.35 | +0.000 LSB, +0.0000 m°C |
+| NTC5 | off | 139.16 | 2.83 | -0.000 LSB, -0.0000 m°C |
+| NTC6 | off | 102.45 | 2.83 | -0.000 LSB, -0.0000 m°C |
+| NTC7 | off | 113.85 | 3.13 | +0.000 LSB, +0.0000 m°C |
+| NTC8 | off | 147.06 | 3.13 | -0.000 LSB, -0.0000 m°C |
+| CAL | off | 97.82 | 3.00 | -0.000 LSB, -0.0000 m°C |
+| CALHOT | off | 115.84 | 3.63 | -0.000 LSB, -0.0000 m°C |
+| VREF | off | 91.50 | 1.55 | -0.000 LSB, -0.0000 m°C |
+| NTC1 | on | 306.78 | 2.64 | +0.000 LSB, +0.0000 m°C |
+| NTC2 | on | 170.76 | 2.64 | +0.000 LSB, +0.0000 m°C |
+| NTC3 | on | 202.59 | 2.35 | +0.000 LSB, +0.0000 m°C |
+| NTC4 | on | 148.48 | 2.35 | +0.000 LSB, +0.0000 m°C |
+| NTC5 | on | 139.56 | 2.83 | +0.000 LSB, +0.0000 m°C |
+| NTC6 | on | 102.33 | 2.83 | +0.000 LSB, +0.0000 m°C |
+| NTC7 | on | 114.07 | 3.13 | +0.000 LSB, +0.0000 m°C |
+| NTC8 | on | 146.73 | 3.13 | +0.000 LSB, +0.0000 m°C |
+| CAL | on | 97.75 | 3.00 | +0.000 LSB, +0.0000 m°C |
+| CALHOT | on | 115.89 | 3.63 | +0.000 LSB, +0.0000 m°C |
+| VREF | on | 91.49 | 1.55 | +0.000 LSB, +0.0000 m°C |

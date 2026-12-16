@@ -223,14 +223,14 @@ The simulations above use the schematic only. The tests in [`Simulation/`](Simul
 | Source | −30 °C | 25 °C | 150 °C |
 | --- | --- | --- | --- |
 | Resistor tolerances, schematic only (simulation 06, standard deviation / maximum) | 4.4 / 12 m°C | 6.8 / 14 m°C | 106 / 254 m°C |
-| Copper of the routed board (deck 08, NTC1) | −0.08 m°C | −0.30 m°C | −31.5 m°C |
+| Copper of the routed board (deck 08, NTC1) | −0.08 m°C | −0.07 m°C | −6.8 m°C |
 | Self-heating, nominal, still air, 24.6 mW (scenario A) | 0.05 m°C | 0.09 m°C | 1.75 m°C |
 | Self-heating, host at 5 V and probes at 150 °C, 46.1 mW (scenario B) | 0.10 m°C | 0.18 m°C | 3.36 m°C |
 | Self-heating, h = 25 W/m²K on all faces, 24.6 mW (scenario C) | 0.02 m°C | 0.03 m°C | 0.61 m°C |
 
-- **Copper.** Below 0.3 m°C at −30 °C and 25 °C. At 150 °C it adds −17.0 m°C (NTC6) to −31.5 m°C (NTC1), because the slope of the NTC is low there (4.3 Ω/K: 1 mΩ in series is 0.23 m°C). The error has the same sign on all channels and does not change with time. The check channels move by −0.25 ppm (AIN9) and −1.03 ppm (AIN10) at 25 °C.
-- **Where the copper error comes from** (`copper_breakdown.py`, one net at a time, 150 °C). The VEXC pour on In2 (15 µm copper) gives −9.2 to −20.8 m°C: the REFIN1 tap (R42) is at the top of a 1.8 mm neck, and R1 to R8 are along a 1.8 mm × 45 mm bar below it, so the current of all channels makes a drop between the tap and each bridge (R1 is 28 mm from the neck). The 0.2 mm tracks in series with each probe give the rest: −5.0 to −6.6 m°C for NTCx_H and −1.3 to −5.7 m°C for NTCx_L. The GND plane gives ±0.1 m°C. The VEXC term changes with the current of the other channels.
-- **Crosstalk.** One SPI read gives spikes of 100 to 314 µV on the analog pins (2 to 3 µV without the extracted couplings), at the two ~CS edges. The spikes have both signs and their sum is zero: the equivalent error over one 80.2 ms conversion is below 10⁻⁶ LSB. The 614.4 kHz clock on CLK changes nothing. The spike height depends on the 2 ns edge assumed for the host.
+- **Copper.** Below 0.1 m°C at −30 °C and 25 °C. At 150 °C it adds −4.9 m°C (NTC6) to −6.8 m°C (NTC1), because the slope of the NTC is low there (4.3 Ω/K: 1 mΩ in series is 0.23 m°C). The error has the same sign on all channels and does not change with time. The check channels move by −0.23 ppm (AIN9) and −1.01 ppm (AIN10) at 25 °C. Before the copper was reworked (2026-12-15) the figures at 150 °C were −17.0 to −31.5 m°C.
+- **Where the copper error comes from** (`copper_breakdown.py`, one net at a time, 150 °C). VEXC gives −1.1 to −2.8 m°C: it is a pour on In2 (15 µm copper, neck 7.4 mm, bar 3.75 mm × 45 mm) copied on B.Cu (35 µm) and tied to it by 14 vias; the REFIN1 tap (R42) is at the top of the neck and R1 is 28 mm from it, so the current of all channels still makes a small drop between the tap and each bridge. The 0.4 mm tracks in series with each probe give the rest, 3.9 to 4.0 m°C on every channel (NTCx_H −2.3 to −3.5 m°C, NTCx_L −0.5 to −1.6 m°C): the In2 hop of NTC1, 4, 5 and 8 is 0.85 mm wide so that the eight channels have the same series error. The GND plane gives ±0.1 m°C. The VEXC term changes with the current of the other channels.
+- **Crosstalk.** One SPI read gives spikes of 91 to 307 µV on the analog pins (2 to 4 µV without the extracted couplings), at the two ~CS edges. The spikes have both signs and their sum is zero: the equivalent error over one 80.2 ms conversion is below 10⁻⁶ LSB. The 614.4 kHz clock on CLK changes nothing. The spike height depends on the 2 ns edge assumed for the host.
 - **Heat.** The board is 0.30 to 0.35 K above the air in scenario A. The hottest parts are D2 (+0.81 K), R33 (+0.76 K) and IC6 (+0.72 K). R1 to R16 stay within 0.043 K of each other (0.111 K in scenario B). The largest thermal term is on the AIN10 check: 11.6 m°C equivalent in A, 18.3 m°C in B, 5.3 m°C in C, most of it from R45.
 - The self-heating figures use the worst sign of the temperature coefficient (±10 ppm/K for R1-R16, 25 ppm/K for R44).
 
@@ -238,9 +238,9 @@ The simulations above use the schematic only. The tests in [`Simulation/`](Simul
 
 | Pin | 1 MHz | 10 MHz | 100 MHz |
 | --- | --- | --- | --- |
-| AVDD | 8.4 → 40.4 mΩ | 11.5 → 83.7 mΩ | 51.8 → 491 mΩ |
-| IOVDD | 6.6 → 162 mΩ | 12.5 → 111 mΩ | 57.0 → 785 mΩ |
-| REFOUT | 1.63 → 1.62 Ω | 96.9 → 26.4 mΩ | 0.61 → 1.41 Ω |
+| AVDD | 8.8 → 40.9 mΩ | 11.7 → 83.8 mΩ | 52.1 → 492 mΩ |
+| IOVDD | 6.6 → 162 mΩ | 12.6 → 111 mΩ | 57.0 → 785 mΩ |
+| REFOUT | 1.63 → 1.62 Ω | 96.9 → 26.9 mΩ | 0.61 → 1.41 Ω |
 | REGCAPA | 1.57 → 1.56 Ω | 135 → 105 mΩ | 0.24 → 0.56 Ω |
 
 <p align="center">

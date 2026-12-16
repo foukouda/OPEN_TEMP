@@ -44,6 +44,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 -   PCB updated from the schematic and every part placed inside the outline (host entry and protection under J9, LDO between J9 and IC1, reference and check channels on the right); routing still to do
 
+-   Top silkscreen in the house style: board name in a cartouche like the bottom SONDES NTC box (OPEN TEMP, AD7124-8, 8 × NTC), table of values like the OPEN_PHASE version table (R1-R8 1 kΩ 0,05 %, R9-R16 10 kΩ 0,05 %, RN1-2 1 kΩ 5 %, C1-C8 33 nF C0G), FILTRE and PONT labels as test-point pills over the filter capacitors and the bridge resistors. F.Silkscreen only, 4 groups. DRC: no error, 74 → 88 warnings, all of the kinds already on the board (9 silk_overlap of a band or pill against its own knockout text, 5 text_thickness on Arial Black glyph tips)
+
 ### Changed
 
 -   NTC3/4 and NTC7/8 wired and placed as mirrors of NTC2/1 and NTC6/5 around RN1 / RN2: J3, J4, J7, J8 pin 1 = TAP, pin 2 = VEXC

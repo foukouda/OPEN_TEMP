@@ -9,7 +9,7 @@
     <textvar name="COMPANY">OPEN THRUST LAB</textvar>
     <textvar name="DESIGNER">SIEBERT DIMITRY</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">0893fa9</textvar>
+    <textvar name="GIT_HASH_PCB">e7dfc86</textvar>
     <textvar name="GIT_HASH_SCH">6e8df08</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_TEMP</textvar>
     <textvar name="PROJECT_NAME">OPEN_TEMP</textvar>
@@ -53,6 +53,8 @@ Added
 
 -   PCB updated from the schematic and every part placed inside the outline (host entry and protection under J9, LDO between J9 and IC1, reference and check channels on the right); routing still to do
 
+-   Top silkscreen in the house style: board name in a cartouche like the bottom SONDES NTC box (OPEN TEMP, AD7124-8, 8 × NTC), table of values like the OPEN_PHASE version table (R1-R8 1 kΩ 0,05 %, R9-R16 10 kΩ 0,05 %, RN1-2 1 kΩ 5 %, C1-C8 33 nF C0G), FILTRE and PONT labels as test-point pills over the filter capacitors and the bridge resistors. F.Silkscreen only, 4 groups. DRC: no error, 74 → 88 warnings, all of the kinds already on the board (9 silk_overlap of a band or pill against its own knockout text, 5 text_thickness on Arial Black glyph tips)
+
 ___________________________________
 
 Changed
@@ -84,6 +86,8 @@ Changed
 -   Routing finished by hand on the variant A placement. In2.Cu (L3, power): the +3.3V and VEXC zones follow the circuit (+3.3V from IC10 out to the IC6 input, IOVDD of IC1 and IC7 / LEDs; VEXC from C9-R43 to the bridge row), the rest of L3 stays GND between them. F.Cu: small pours per power net at IC10 and IC6 (+3V3_J9, +3V3_FB, +3.3V, +3.0VA), power tracks 0.3-0.5 mm, ~CS on F.Cu, R35 turned 180°, R29 and R40 moved 0.15 mm. Bottom side: AIN11-AIN15 test pads and labels in one column at x 166.4, CAL HOT / CAL / VEXC labels moved onto TP7 / TP5 / TP4 where they now are, no track or via under a label, OPEN THRUST LAB logo moved 1.8 mm. DRC: 3 → 0 errors, 43 → 0 unconnected, 0 parity errors, silkscreen over copper 7 → 1
 
 -   Copper of the excitation reworked after deck 08: VEXC neck 1.8 → 7.4 mm and bar 1.95 → 3.75 mm on In2, same shape copied on B.Cu (new zone VEXC B) with 14 vias; NTCx_H / NTCx_L tracks 0.2 → 0.4 mm; In2 hop of NTC1, 4, 5, 8 0.85 mm so the eight channels have the same series error. No part moved. Copper error at 150 °C (deck 08): −31.5 → −6.8 m°C on NTC1, −17.0 → −4.9 m°C on NTC6. DRC: no new item, 0 unconnected
+
+-   Copper reworked again by hand: zone VEXC B on B.Cu and its 14 VEXC vias removed (VEXC stays on In2); 56 more GND stitching vias on a 5 mm grid (82 → 138); In2 hop on the other tap of each channel 0.4 → 0.85 mm (NTC1_L, NTC2_H, NTC3_H, NTC4_L, NTC5_L, NTC6_H, NTC7_H, NTC8_L); F.Cu pour on PG_3V0A instead of five 0.2 mm tracks; CAL_HOT_TAP 0.6 mm, ADC_CAL_HOT and R43 pad 2 0.4 mm, one VEXC F.Cu segment 0.8 mm, small F.Cu changes around IC7, ~CS and AIN11. No part moved. DRC: 0 errors, 0 unconnected, 74 warnings, one of them new (two GND vias at the same place, 183.0 / 91.5). Decks 07-09 not run again on this copper: the post-layout results in the README still describe the VEXC B version
 
 ___________________________________
 

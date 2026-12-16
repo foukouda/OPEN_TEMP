@@ -515,7 +515,13 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "+3.0VA": "rgb(0, 190, 160)",
+      "+3.3V": "rgb(255, 220, 0)",
+      "+3V3_FB": "rgb(170, 240, 70)",
+      "/Project Architecture/Connectors/+3V3_J9": "rgb(190, 150, 255)",
+      "VEXC": "rgb(235, 70, 200)"
+    },
     "netclass_assignments": null,
     "netclass_patterns": []
   },

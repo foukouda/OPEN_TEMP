@@ -46,6 +46,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 -   Top silkscreen in the house style: board name in a cartouche like the bottom SONDES NTC box (OPEN TEMP, AD7124-8, 8 × NTC), table of values like the OPEN_PHASE version table (R1-R8 1 kΩ 0,05 %, R9-R16 10 kΩ 0,05 %, RN1-2 1 kΩ 5 %, C1-C8 33 nF C0G), FILTRE and PONT labels as test-point pills over the filter capacitors and the bridge resistors. F.Silkscreen only, 4 groups. DRC: no error, 74 → 88 warnings, all of the kinds already on the board (9 silk_overlap of a band or pill against its own knockout text, 5 text_thickness on Arial Black glyph tips)
 
+-   Net colours in the PCB editor, one hue per power net: +3V3_J9 lilac, +3V3_FB anise green, +3.3V yellow, +3.0VA turquoise, VEXC magenta (OPEN_TEMP.kicad_pro), shown on all copper (net colour mode All in OPEN_TEMP.kicad_prl). GND keeps its layer colour. Table in the README
+
 ### Changed
 
 -   NTC3/4 and NTC7/8 wired and placed as mirrors of NTC2/1 and NTC6/5 around RN1 / RN2: J3, J4, J7, J8 pin 1 = TAP, pin 2 = VEXC
@@ -67,6 +69,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 -   Power supply and IC1 support parts placed as in the datasheet layout examples (TPS7A90 SBVS324B Fig. 7-5, TPS2595 SLVSE57C Fig. 68, AD7124-8 layout notes): C9-C19, C24, IC6, IC10, R29-R31, R33, R34, R38-R47 and test pads TP1-TP13 moved; three +3V3_FB segments at IC10 replaced by one. DRC: 84 → 63 unconnected, no new error; 14 new silkscreen warnings (TP rings over their own pad, C17 pad under the IC6 outline). Routing still to do
 
 -   README rewritten for the captured schematic
+
+-   README status brought up to date: PCB routed (DRC 0 error, 0 unconnected, 88 warnings), board size 70 × 48 mm
 -   Solder mask red (JLCPCB), silkscreen white
 
 -   Board layout reworked (placement variant A): IC6, IC7, C16-C20, R29-R37, R41, R42, R46, R47, IC10, C24 and LEDs D1-D3 moved; test pads TP1-TP13 moved to the bottom side in two labelled columns (the TEST POINTS notes now say bottom side); bottom silkscreen with NTC 1-8 labels as a segmented band, a SONDES NTC box (−30…+155 °C, 10 kΩ ±1 %), the OPEN THRUST LAB logo and the OSHW logo (new project footprint). DRC: courtyard overlaps 17 → 0; 20 new clearance errors and 2 solder-mask bridges (SPI tracks and R30 inside the top GND edge-frame zone), 63 → 71 unconnected, 7 silkscreen texts under the minimum thickness. Routing still to do

@@ -46,6 +46,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 -   Top silkscreen in the house style: board name in a cartouche like the bottom SONDES NTC box (OPEN TEMP, AD7124-8, 8 × NTC), table of values like the OPEN_PHASE version table (R1-R8 1 kΩ 0,05 %, R9-R16 10 kΩ 0,05 %, RN1-2 1 kΩ 5 %, C1-C8 33 nF C0G), FILTRE and PONT labels as test-point pills over the filter capacitors and the bridge resistors. F.Silkscreen only, 4 groups. DRC: no error, 74 → 88 warnings, all of the kinds already on the board (9 silk_overlap of a band or pill against its own knockout text, 5 text_thickness on Arial Black glyph tips)
 
+-   3D pictures of the routed board in Images/ (top, bottom and two angled views) and a 12 s 3D animation (OPEN_TEMP.mp4 and OPEN_TEMP-spin.webp), shown at the top of the README as on OPEN_WEIGHT
+
 -   Net colours in the PCB editor, one hue per power net: +3V3_J9 lilac, +3V3_FB anise green, +3.3V yellow, +3.0VA turquoise, VEXC magenta (OPEN_TEMP.kicad_pro), shown on all copper (net colour mode All in OPEN_TEMP.kicad_prl). GND keeps its layer colour. Table in the README
 
 ### Changed

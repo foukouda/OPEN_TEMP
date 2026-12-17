@@ -87,4 +87,6 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 ### Fixed
 
+-   C20, R32, R35, R36, R37: part numbers of 0402 parts on 0603 footprints, replaced by 0603 parts of the same value: C20 CC0603KRX7R9BB104 (C14663), R32, R36, R37 0603WAF1501T5E (C22843), R35 0603WAF1003T5E (C25803). Footprints and copper unchanged; ERC, DRC and netlist identical
+
 ### Removed

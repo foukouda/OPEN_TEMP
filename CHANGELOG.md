@@ -81,6 +81,8 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 -   Copper reworked again by hand: zone VEXC B on B.Cu and its 14 VEXC vias removed (VEXC stays on In2); 56 more GND stitching vias on a 5 mm grid (82 → 138); In2 hop on the other tap of each channel 0.4 → 0.85 mm (NTC1_L, NTC2_H, NTC3_H, NTC4_L, NTC5_L, NTC6_H, NTC7_H, NTC8_L); F.Cu pour on PG_3V0A instead of five 0.2 mm tracks; CAL_HOT_TAP 0.6 mm, ADC_CAL_HOT and R43 pad 2 0.4 mm, one VEXC F.Cu segment 0.8 mm, small F.Cu changes around IC7, ~CS and AIN11. No part moved. DRC: 0 errors, 0 unconnected, 74 warnings, one of them new (two GND vias at the same place, 183.0 / 91.5). Decks 07-09 not run again on this copper: the post-layout results in the README still describe the VEXC B version
 
+-   Copper touched up by hand: F.Cu pour on +3.3V at IC7 instead of 0.25-0.3 mm tracks, +3.0VA tracks near IC6 0.2 → 0.4 mm and D2 cathode track 0.4 mm, CAL_TAP and ADC_CAL redrawn, redundant +3V3_FB / GND / +3.3V segments removed, one GND via added near C17. No part moved. DRC: no new item (0 errors, 0 unconnected, 88 warnings)
+
 ### Fixed
 
 ### Removed

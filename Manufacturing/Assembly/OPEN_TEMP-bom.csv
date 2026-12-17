@@ -1,30 +1,32 @@
 Row,Quantity Per PCB,References,Value,Datasheet,Footprint,Description,Manufacturer_Name,Manufacturer_Part_Number,Supplier Part Number
 1,2,C18 C19,10nF,,C_0402_1005Metric,Unpolarized capacitor,Samsung,CL05B103KB5NNNC,C15195
 2,11,C1 C2 C3 C4 C5 C6 C7 C8 C21 C22 C23,33nF C0G,,C_0805_2012Metric,Unpolarized capacitor,TDK,C2012C0G1H333JT000N,C76628
-3,6,C10 C12 C14 C15 C20 C24,0.1µF,,C_0402_1005Metric,Unpolarized capacitor,Samsung,CL05B104KO5NNNC,C1525
-4,1,C9,100nF C0G,,C_1206_3216Metric,Unpolarized capacitor,Murata,GRM31C5C1H104JA01L,C97946
-5,2,C11 C13,1µF,,C_0402_1005Metric,Unpolarized capacitor,Samsung,CL05A105KA5NQNC,C52923
-6,2,C16 C17,22µF,,C_0603_1608Metric,Unpolarized capacitor,Samsung,CL10A226MQ8NRNC,C59461
-7,1,D1,LED,,LED_0603_1608Metric,LED 0603 red,Wurth Elektronik,150060RS75000,C3030991
-8,1,D2,LED,,LED_0603_1608Metric,LED 0603 bright green,Wurth Elektronik,150060VS75000,C6848499
-9,1,D3,LED,,LED_0603_1608Metric,LED 0603 yellow,Wurth Elektronik,150060YS75000,C6784997
-10,1,FB1,600Ω,https://www.murata.com/en-us/products/productdetail?partno=BLM18AG601SN1%23,L_0603_1608Metric,"Ferrite bead, 600 ohm at 100 MHz, 0.5 A, 0603",Murata,BLM18AG601SN1D,C19330
-11,1,IC1,AD7124-8BCPZ,https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf,LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm_ThermalVias,"24-bit sigma-delta ADC, 8 diff. / 15 pseudo-diff. inputs, internal 2.5 V reference, SPI",Analog Devices,AD7124-8BCPZ,C97314
-12,1,IC7,SN74LVC2G04DBVR,https://www.ti.com/lit/ds/symlink/sn74lvc2g04.pdf,SOT-23-6,"Dual inverter gate, SOT-23-6",Texas Instruments,SN74LVC2G04DBVR,C10428
-13,4,IC2 IC3 IC4 IC5,TPD4E1U06DBVR,https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf,SOT-23-6,"Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6",Texas Instruments,TPD4E1U06DBVR,C124691
-14,1,IC10,TPS259521DSGR,https://www.ti.com/lit/ds/symlink/tps2595.pdf,WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm,"eFuse 2.7 V to 18 V, 34 mOhm, 3.8 V output overvoltage clamp, adjustable current limit, auto-retry, WSON-8",Texas Instruments,TPS259521DSGR,C882749
-15,1,IC6,TPS7A9001DSKR,https://www.ti.com/lit/ds/symlink/tps7a90.pdf,WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm,"500 mA LDO, 1 % over line, load and temperature, 4.7 uVrms, power good, WSON-10",Texas Instruments,TPS7A9001DSKR,C840111
-16,1,J9,IDC_2x05,,IDC-Header_2x05_P2.54mm_Horizontal,"Host box header 2x05, 2.54 mm, right angle, shrouded and keyed (IDC ribbon cable)",Wurth Elektronik,61201021721,C5117909
-17,8,J1 J2 J3 J4 J5 J6 J7 J8,SM02B-GHS-TB,,JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,"JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock",JST,SM02B-GHS-TB(LF)(SN),C189893
-18,1,R29,100Ω,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF1000TCE,C25076
-19,1,R44,200Ω 0.1%,,R_0603_1608Metric,Resistor,Yageo,RT0603BRB07200RL,C860212
-20,10,R1 R2 R3 R4 R5 R6 R7 R8 R38 R43,1.00kΩ 0.05%,,R_0603_1608Metric,Resistor,Panasonic,ERA-3VRW1001V,C1863024
-21,3,R41 R42 R46,1kΩ,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF1001TCE,C11702
-22,1,R34,1.15kΩ 0.1%,,R_0402_1005Metric,Resistor,Yageo,RT0402BRD071K15L,C852600
-23,3,R32 R36 R37,1.5kΩ,,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Resistor,UNI-ROYAL,0402WGF1501TCE,C25867
-24,1,R33,3.16kΩ 0.1%,,R_0402_1005Metric,Resistor,Yageo,RT0402BRD073K16L,C852759
-25,1,R47,4.42kΩ,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF4421TCE,C52269
-26,11,R9 R10 R11 R12 R13 R14 R15 R16 R39 R40 R45,10.0kΩ 0.05%,,R_0603_1608Metric,Resistor,Panasonic,ERA-3VRW1002V,C1863142
-27,3,R30 R31 R35,100kΩ,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF1003TCE,C25741
-28,1,RN3,RP_100Ω,,R_Array_Concave_4x0603,"4 resistor network, parallel topology",Bourns,CAT16-101J4LF,C840652
-29,2,RN1 RN2,RP_1kΩ,,R_Array_Concave_4x0603,"4 resistor network, parallel topology",Bourns,CAT16-102J4LF,C840651
+3,5,C10 C12 C14 C15 C24,0.1µF,,C_0402_1005Metric,Unpolarized capacitor,Samsung,CL05B104KO5NNNC,C1525
+4,1,C20,0.1µF,,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Unpolarized capacitor,YAGEO,CC0603KRX7R9BB104,C14663
+5,1,C9,100nF C0G,,C_1206_3216Metric,Unpolarized capacitor,Murata,GRM31C5C1H104JA01L,C97946
+6,2,C11 C13,1µF,,C_0402_1005Metric,Unpolarized capacitor,Samsung,CL05A105KA5NQNC,C52923
+7,2,C16 C17,22µF,,C_0603_1608Metric,Unpolarized capacitor,Samsung,CL10A226MQ8NRNC,C59461
+8,1,D1,LED,,LED_0603_1608Metric,LED 0603 red,Wurth Elektronik,150060RS75000,C3030991
+9,1,D2,LED,,LED_0603_1608Metric,LED 0603 bright green,Wurth Elektronik,150060VS75000,C6848499
+10,1,D3,LED,,LED_0603_1608Metric,LED 0603 yellow,Wurth Elektronik,150060YS75000,C6784997
+11,1,FB1,600Ω,https://www.murata.com/en-us/products/productdetail?partno=BLM18AG601SN1%23,L_0603_1608Metric,"Ferrite bead, 600 ohm at 100 MHz, 0.5 A, 0603",Murata,BLM18AG601SN1D,C19330
+12,1,IC1,AD7124-8BCPZ,https://www.analog.com/media/en/technical-documentation/data-sheets/ad7124-8.pdf,LFCSP-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm_ThermalVias,"24-bit sigma-delta ADC, 8 diff. / 15 pseudo-diff. inputs, internal 2.5 V reference, SPI",Analog Devices,AD7124-8BCPZ,C97314
+13,1,IC7,SN74LVC2G04DBVR,https://www.ti.com/lit/ds/symlink/sn74lvc2g04.pdf,SOT-23-6,"Dual inverter gate, SOT-23-6",Texas Instruments,SN74LVC2G04DBVR,C10428
+14,4,IC2 IC3 IC4 IC5,TPD4E1U06DBVR,https://www.ti.com/lit/ds/symlink/tpd4e1u06.pdf,SOT-23-6,"Quad-channel ESD protection, 0.8 pF, 10 nA, SOT-23-6",Texas Instruments,TPD4E1U06DBVR,C124691
+15,1,IC10,TPS259521DSGR,https://www.ti.com/lit/ds/symlink/tps2595.pdf,WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm,"eFuse 2.7 V to 18 V, 34 mOhm, 3.8 V output overvoltage clamp, adjustable current limit, auto-retry, WSON-8",Texas Instruments,TPS259521DSGR,C882749
+16,1,IC6,TPS7A9001DSKR,https://www.ti.com/lit/ds/symlink/tps7a90.pdf,WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm,"500 mA LDO, 1 % over line, load and temperature, 4.7 uVrms, power good, WSON-10",Texas Instruments,TPS7A9001DSKR,C840111
+17,1,J9,IDC_2x05,,IDC-Header_2x05_P2.54mm_Horizontal,"Host box header 2x05, 2.54 mm, right angle, shrouded and keyed (IDC ribbon cable)",Wurth Elektronik,61201021721,C5117909
+18,8,J1 J2 J3 J4 J5 J6 J7 J8,SM02B-GHS-TB,,JST_GH_SM02B-GHS-TB_1x02-1MP_P1.25mm_Horizontal,"JST GH 1.25 mm, 2 pins, right angle (side entry), SMD, positive lock",JST,SM02B-GHS-TB(LF)(SN),C189893
+19,1,R29,100Ω,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF1000TCE,C25076
+20,1,R44,200Ω 0.1%,,R_0603_1608Metric,Resistor,Yageo,RT0603BRB07200RL,C860212
+21,10,R1 R2 R3 R4 R5 R6 R7 R8 R38 R43,1.00kΩ 0.05%,,R_0603_1608Metric,Resistor,Panasonic,ERA-3VRW1001V,C1863024
+22,3,R41 R42 R46,1kΩ,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF1001TCE,C11702
+23,1,R34,1.15kΩ 0.1%,,R_0402_1005Metric,Resistor,Yageo,RT0402BRD071K15L,C852600
+24,3,R32 R36 R37,1.5kΩ,,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Resistor,UNI-ROYAL,0603WAF1501T5E,C22843
+25,1,R33,3.16kΩ 0.1%,,R_0402_1005Metric,Resistor,Yageo,RT0402BRD073K16L,C852759
+26,1,R47,4.42kΩ,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF4421TCE,C52269
+27,11,R9 R10 R11 R12 R13 R14 R15 R16 R39 R40 R45,10.0kΩ 0.05%,,R_0603_1608Metric,Resistor,Panasonic,ERA-3VRW1002V,C1863142
+28,2,R30 R31,100kΩ,,R_0402_1005Metric,Resistor,UNI-ROYAL,0402WGF1003TCE,C25741
+29,1,R35,100kΩ,,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,Resistor,UNI-ROYAL,0603WAF1003T5E,C25803
+30,1,RN3,RP_100Ω,,R_Array_Concave_4x0603,"4 resistor network, parallel topology",Bourns,CAT16-101J4LF,C840652
+31,2,RN1 RN2,RP_1kΩ,,R_Array_Concave_4x0603,"4 resistor network, parallel topology",Bourns,CAT16-102J4LF,C840651

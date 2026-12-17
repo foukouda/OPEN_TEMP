@@ -9,7 +9,7 @@
     <textvar name="COMPANY">OPEN THRUST LAB</textvar>
     <textvar name="DESIGNER">SIEBERT DIMITRY</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">36c81d5</textvar>
+    <textvar name="GIT_HASH_PCB">9076f67</textvar>
     <textvar name="GIT_HASH_SCH">6e8df08</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_TEMP</textvar>
     <textvar name="PROJECT_NAME">OPEN_TEMP</textvar>
@@ -100,6 +100,8 @@ Changed
 ___________________________________
 
 Fixed
+
+-   C20, R32, R35, R36, R37: part numbers of 0402 parts on 0603 footprints, replaced by 0603 parts of the same value: C20 CC0603KRX7R9BB104 (C14663), R32, R36, R37 0603WAF1501T5E (C22843), R35 0603WAF1003T5E (C25803). Footprints and copper unchanged; ERC, DRC and netlist identical
 
 ___________________________________
 
@@ -2302,17 +2304,17 @@ Removed</textvar>
       <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
       <description>Unpolarized capacitor</description>
       <fields>
-        <field name="Manufacturer_Name">Samsung</field>
-        <field name="Manufacturer_Part_Number">CL05B104KO5NNNC</field>
-        <field name="Supplier Part Number">C1525</field>
+        <field name="Manufacturer_Name">YAGEO</field>
+        <field name="Manufacturer_Part_Number">CC0603KRX7R9BB104</field>
+        <field name="Supplier Part Number">C14663</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description">Unpolarized capacitor</field>
       </fields>
       <libsource lib="OPEN_TEMP" part="C" description="Unpolarized capacitor"/>
-      <property name="Manufacturer_Name" value="Samsung"/>
-      <property name="Manufacturer_Part_Number" value="CL05B104KO5NNNC"/>
-      <property name="Supplier Part Number" value="C1525"/>
+      <property name="Manufacturer_Name" value="YAGEO"/>
+      <property name="Manufacturer_Part_Number" value="CC0603KRX7R9BB104"/>
+      <property name="Supplier Part Number" value="C14663"/>
       <property name="Sheetname" value="Power_Supply"/>
       <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -2571,16 +2573,16 @@ Removed</textvar>
       <description>Resistor</description>
       <fields>
         <field name="Manufacturer_Name">UNI-ROYAL</field>
-        <field name="Manufacturer_Part_Number">0402WGF1501TCE</field>
-        <field name="Supplier Part Number">C25867</field>
+        <field name="Manufacturer_Part_Number">0603WAF1501T5E</field>
+        <field name="Supplier Part Number">C22843</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description">Resistor</field>
       </fields>
       <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
       <property name="Manufacturer_Name" value="UNI-ROYAL"/>
-      <property name="Manufacturer_Part_Number" value="0402WGF1501TCE"/>
-      <property name="Supplier Part Number" value="C25867"/>
+      <property name="Manufacturer_Part_Number" value="0603WAF1501T5E"/>
+      <property name="Supplier Part Number" value="C22843"/>
       <property name="Sheetname" value="Power_Supply"/>
       <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2664,16 +2666,16 @@ Removed</textvar>
       <description>Resistor</description>
       <fields>
         <field name="Manufacturer_Name">UNI-ROYAL</field>
-        <field name="Manufacturer_Part_Number">0402WGF1003TCE</field>
-        <field name="Supplier Part Number">C25741</field>
+        <field name="Manufacturer_Part_Number">0603WAF1003T5E</field>
+        <field name="Supplier Part Number">C25803</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description">Resistor</field>
       </fields>
       <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
       <property name="Manufacturer_Name" value="UNI-ROYAL"/>
-      <property name="Manufacturer_Part_Number" value="0402WGF1003TCE"/>
-      <property name="Supplier Part Number" value="C25741"/>
+      <property name="Manufacturer_Part_Number" value="0603WAF1003T5E"/>
+      <property name="Supplier Part Number" value="C25803"/>
       <property name="Sheetname" value="Power_Supply"/>
       <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2695,16 +2697,16 @@ Removed</textvar>
       <description>Resistor</description>
       <fields>
         <field name="Manufacturer_Name">UNI-ROYAL</field>
-        <field name="Manufacturer_Part_Number">0402WGF1501TCE</field>
-        <field name="Supplier Part Number">C25867</field>
+        <field name="Manufacturer_Part_Number">0603WAF1501T5E</field>
+        <field name="Supplier Part Number">C22843</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description">Resistor</field>
       </fields>
       <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
       <property name="Manufacturer_Name" value="UNI-ROYAL"/>
-      <property name="Manufacturer_Part_Number" value="0402WGF1501TCE"/>
-      <property name="Supplier Part Number" value="C25867"/>
+      <property name="Manufacturer_Part_Number" value="0603WAF1501T5E"/>
+      <property name="Supplier Part Number" value="C22843"/>
       <property name="Sheetname" value="Power_Supply"/>
       <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -2726,16 +2728,16 @@ Removed</textvar>
       <description>Resistor</description>
       <fields>
         <field name="Manufacturer_Name">UNI-ROYAL</field>
-        <field name="Manufacturer_Part_Number">0402WGF1501TCE</field>
-        <field name="Supplier Part Number">C25867</field>
+        <field name="Manufacturer_Part_Number">0603WAF1501T5E</field>
+        <field name="Supplier Part Number">C22843</field>
         <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
         <field name="Datasheet"/>
         <field name="Description">Resistor</field>
       </fields>
       <libsource lib="OPEN_TEMP" part="R" description="Resistor"/>
       <property name="Manufacturer_Name" value="UNI-ROYAL"/>
-      <property name="Manufacturer_Part_Number" value="0402WGF1501TCE"/>
-      <property name="Supplier Part Number" value="C25867"/>
+      <property name="Manufacturer_Part_Number" value="0603WAF1501T5E"/>
+      <property name="Supplier Part Number" value="C22843"/>
       <property name="Sheetname" value="Power_Supply"/>
       <property name="Sheetfile" value="Power Supply - Analog Rails.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>

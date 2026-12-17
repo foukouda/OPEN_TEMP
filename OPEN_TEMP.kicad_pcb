@@ -39699,15 +39699,6 @@
 		(uuid "e98b9228-b3d0-4392-b4d3-f60dca3c5599")
 	)
 	(via
-		(at 183 91.5)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(free yes)
-		(net "GND")
-		(uuid "ea2f782c-ea9c-4e21-a11f-8c65096d4300")
-	)
-	(via
 		(at 122.75 81.25)
 		(size 0.6)
 		(drill 0.3)

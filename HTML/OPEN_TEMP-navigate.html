@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <title>Main page</title>
+ <meta charset="UTF-8">
+ <link rel="stylesheet" href="styles.css">
+ <link rel="icon" href="favicon.ico">
+ <script src="markdown-it.min.js"></script>
+</head>
+<body>
+
+        <div id="theSideNav" class="navbar">
+            <!-- Search bar container -->
+            <div id="search-container">
+                <input type="text" id="search-bar" placeholder="Search outputs..." autocomplete="off">
+                <ul id="autocomplete-list"></ul>
+            </div>
+        <ul class='navbar-category'>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Reports</span>
+    <ul id='folder-open_temp-navigate-reports' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li><a href='OPEN_TEMP-navigate_Reports.html#erc' class='navbar-output'>erc</a></li>
+   <li><a href='OPEN_TEMP-navigate_Reports.html#drc' class='navbar-output'>drc</a></li>
+ </ul>
+    </ul>
+  </li>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Manufacturing</span>
+    <ul id='folder-open_temp-navigate-manufacturing' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Fabrication</span>
+     <ul id='folder-open_temp-navigate_manufacturing-fabrication' class='folder-contents' style='display:none;'>
+  <ul class='navbar-category'>
+    <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Gerbers</span>
+      <ul id='folder-open_temp-navigate_manufacturing_fabrication-gerbers' class='folder-contents' style='display:none;'>
+   <ul class='navbar-category'>
+     <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication_Gerbers.html#gbr_gerbers' class='navbar-output'>gbr_gerbers</a></li>
+     <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication_Gerbers.html#drl_excellon' class='navbar-output'>drl_excellon</a></li>
+     <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication_Gerbers.html#pdf_drill_map' class='navbar-output'>pdf_drill_map</a></li>
+   </ul>
+      </ul>
+  </li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication.html#zip_odb' class='navbar-output'>zip_odb</a></li>
+    <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Drill Tables</span>
+      <ul id='folder-open_temp-navigate_manufacturing_fabrication-drill-tables' class='folder-contents' style='display:none;'>
+   <ul class='navbar-category'>
+     <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication_Drill Tables.html#csv_drill_table' class='navbar-output'>csv_drill_table</a></li>
+   </ul>
+      </ul>
+  </li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication.html#csv_impedance_table' class='navbar-output'>csv_impedance_table</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication.html#txt_fabrication_notes' class='navbar-output'>txt_fabrication_notes</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication.html#pdf_fabrication' class='navbar-output'>pdf_fabrication</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Fabrication.html#zip_compress_fab' class='navbar-output'>zip_compress_fab</a></li>
+  </ul>
+     </ul>
+  </li>
+   <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Assembly</span>
+     <ul id='folder-open_temp-navigate_manufacturing-assembly' class='folder-contents' style='display:none;'>
+  <ul class='navbar-category'>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#csv_position' class='navbar-output'>csv_position</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#csv_bom' class='navbar-output'>csv_bom</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#html_bom' class='navbar-output'>html_bom</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#xlsx_bom' class='navbar-output'>xlsx_bom</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#html_bom_interactive' class='navbar-output'>html_bom_interactive</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#csv_comp_count' class='navbar-output'>csv_comp_count</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#txt_assembly_notes' class='navbar-output'>txt_assembly_notes</a></li>
+    <li><a href='OPEN_TEMP-navigate_Manufacturing_Assembly.html#pdf_assembly' class='navbar-output'>pdf_assembly</a></li>
+  </ul>
+     </ul>
+  </li>
+ </ul>
+    </ul>
+  </li>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Testing</span>
+    <ul id='folder-open_temp-navigate-testing' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Testpoints</span>
+     <ul id='folder-open_temp-navigate_testing-testpoints' class='folder-contents' style='display:none;'>
+  <ul class='navbar-category'>
+    <li><a href='OPEN_TEMP-navigate_Testing_Testpoints.html#csv_testpoints' class='navbar-output'>csv_testpoints</a></li>
+    <li><a href='OPEN_TEMP-navigate_Testing_Testpoints.html#csv_testpoints_top' class='navbar-output'>csv_testpoints_top</a></li>
+    <li><a href='OPEN_TEMP-navigate_Testing_Testpoints.html#csv_testpoints_bottom' class='navbar-output'>csv_testpoints_bottom</a></li>
+  </ul>
+     </ul>
+  </li>
+ </ul>
+    </ul>
+  </li>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Images</span>
+    <ul id='folder-open_temp-navigate-images' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li><a href='OPEN_TEMP-navigate_Images.html#png_3d_viewer_top' class='navbar-output'>png_3d_viewer_top</a></li>
+   <li><a href='OPEN_TEMP-navigate_Images.html#png_3d_viewer_bottom' class='navbar-output'>png_3d_viewer_bottom</a></li>
+   <li><a href='OPEN_TEMP-navigate_Images.html#png_3d_viewer_angled_top' class='navbar-output'>png_3d_viewer_angled_top</a></li>
+   <li><a href='OPEN_TEMP-navigate_Images.html#png_3d_viewer_angled_bottom' class='navbar-output'>png_3d_viewer_angled_bottom</a></li>
+ </ul>
+    </ul>
+  </li>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> 3D</span>
+    <ul id='folder-open_temp-navigate-3d' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li><a href='OPEN_TEMP-navigate_3D.html#step' class='navbar-output'>step</a></li>
+ </ul>
+    </ul>
+  </li>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> Schematic</span>
+    <ul id='folder-open_temp-navigate-schematic' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li><a href='OPEN_TEMP-navigate_Schematic.html#pdf_schematic' class='navbar-output'>pdf_schematic</a></li>
+ </ul>
+    </ul>
+  </li>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> KiCanvas</span>
+    <ul id='folder-open_temp-navigate-kicanvas' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li><a href='OPEN_TEMP-navigate_KiCanvas.html#html_kicanvas' class='navbar-output'>html_kicanvas</a></li>
+ </ul>
+    </ul>
+  </li>
+  <li class='folder'><span onclick='toggleFolder(this)'><span class='chevron'></span> KiRI</span>
+    <ul id='folder-open_temp-navigate-kiri' class='folder-contents' style='display:none;'>
+ <ul class='navbar-category'>
+   <li><a href='OPEN_TEMP-navigate_KiRI.html#html_kiri' class='navbar-output'>html_kiri</a></li>
+ </ul>
+    </ul>
+  </li>
+  <li><a href='OPEN_TEMP-navigate.html#md_readme' class='navbar-output'>md_readme</a></li>
+</ul>
+</div>
+
+        <div id="topmenu" class="topmenu">
+        <div style="display: flex; align-items: center; flex: 1; min-width: 0; gap: 10px;">
+<span id="open-navbar" style="font-size:30px;cursor:pointer;" onclick="openNav()">&#9776;</span>
+<span id="close-navbar" style="font-size:30px;cursor:pointer;display:none;" onclick="closeNav()">⨉</span>
+<button id="back-button" onclick="history.back()" style="font-size:30px;">↩</button>
+<button id="forward-button" onclick="history.forward()" style="font-size:30px;">↪</button>
+<button id="up-button" disabled style="font-size:44px; color: gray; cursor: not-allowed; position: relative; top: -3px;">⌅</button>
+<button id="home-button" onclick="location.href='OPEN_TEMP-navigate.html'" style="font-size:25px; position: relative; top: -2px;">🏠︎</button>
+</div>
+<div style="text-align: center; flex: 1; min-width: 200px;">
+<a href="https://github.com/foukouda/OPEN_TEMP" style="text-decoration: none; color: inherit;">
+<span style="font-size:30px;">AD7124-8</span>
+</a>
+
+            <div style="
+                font-size:14px;
+                color: var(--text-color-accent);
+                margin-top: 5px;">
+                OPEN THRUST LAB
+            </div>
+        </div>
+<div style="display: flex; align-items: center; flex: 1; justify-content: flex-end; min-width: 0; gap: 10px; padding-right: 10px;">
+
+            <div style="
+                text-align: left;
+                font-size:14px;
+                margin-right: 10px;
+                color: var(--text-color-accent);">
+                <div style="margin-bottom: 5px;">Rev. + (Unreleased)</div>
+                <div>Variant: PRELIMINARY</div>
+            </div>
+<a href="https://github.com/foukouda/OPEN_TEMP" style="margin-right: 10px;">
+<img src="images/logo.png" alt="Logo" style="max-height: 40px; max-width: 40.0px;">
+</a>
+
+            <label class="theme-switch" style="
+                position: relative;
+                margin-right: 10px; /* Move toggle slightly left */
+                max-width: 100%; /* Prevent overflow */
+            ">
+                <input type="checkbox" id="themeToggle" onchange="toggleTheme()">
+                <span></span>
+            </label>
+        </div>
+</div>
+<div id="main">
+<div class="items-container">
+<div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_Reports.html'">
+            <p class="category-title">Reports</p>
+        </div>
+        </div><div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_Manufacturing.html'">
+            <p class="category-title">Manufacturing</p>
+        </div>
+        </div><div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_Testing.html'">
+            <p class="category-title">Testing</p>
+        </div>
+        </div><div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_Images.html'">
+            <p class="category-title">Images</p>
+        </div>
+        </div><div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_3D.html'">
+            <p class="category-title">3D</p>
+        </div>
+        </div><div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_Schematic.html'">
+            <p class="category-title">Schematic</p>
+        </div>
+        </div><div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_KiCanvas.html'">
+            <p class="category-title">KiCanvas</p>
+        </div>
+        </div><div>
+        <div class="category-box" onclick="location.href='OPEN_TEMP-navigate_KiRI.html'">
+            <p class="category-title">KiRI</p>
+        </div>
+        </div></div>
+<div class="output-virtual-box" id="md_readme">
+<div class="output-comment">README file in Markdown format</div>
+<div class="items-container">
+
+                        <div class="markdown-content" style="display: none;"><p align="center" width="100%">
+  <img alt="Logo" width="33%" src="../Logos/LOGO.svg">
+</p>
+
+<h1 align="center">OPEN_TEMP – AD7124-8</h1>
+
+<p align="center">
+  Multi-channel NTC thermistor temperature measurement PCB (AD7124-8, 24-bit sigma-delta ADC)
+</p>
+
+<p align="center">
+  Sub-project of <a href="https://opentruslab.vercel.app/">OPEN THRUST LAB</a>
+</p>
+
+<p align="center" width="100%">
+  <a href="https://github.com/foukouda/OPEN_TEMP/actions/workflows/ci.yaml">
+    <img alt="CI" src="https://github.com/foukouda/OPEN_TEMP/actions/workflows/ci.yaml/badge.svg?branch=dev">
+  </a>
+  <a href="LICENSE">
+    <img alt="License: CERN-OHL-P v2" src="https://img.shields.io/badge/License-CERN--OHL--P%20v2-blue">
+  </a>
+  <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-brightgreen">
+  <img alt="Status" src="https://img.shields.io/badge/Status-Work%20in%20progress-orange">
+</p>
+
+<p align="center">
+  <img alt="3D Top Angled" src="../Images/OPEN_TEMP-angled_top.png" width="45%">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img alt="3D Bottom Angled" src="../Images/OPEN_TEMP-angled_bottom.png" width="45%">
+</p>
+
+<p align="center">
+  <img alt="OPEN_TEMP 3D animation" src="../Images/OPEN_TEMP-spin.webp" width="50%">
+  <br><sub>Full-resolution video: <a href="Images/OPEN_TEMP.mp4">Images/OPEN_TEMP.mp4</a> (KiCad raytracing, <code>kicad-cli pcb render</code>)</sub>
+</p>
+
+***
+
+## OVERVIEW
+
+**OPEN_TEMP** is an open-hardware measurement board developed as part of **OPEN THRUST LAB**, a community-driven project building open-source test benches for drone motor characterization.
+
+The board reads **NTC thermistors** to log temperatures on the test bench (for example motor, ESC and battery). Each NTC sits in a voltage divider with a bridge resistor; the divider voltages go through an RC input filter to an **Analog Devices AD7124-8**: a 24-bit sigma-delta ADC with 8 differential or 15 pseudo-differential inputs, a programmable gain amplifier, an internal reference, programmable excitation currents and an SPI interface to the host.
+
+It follows the same tooling as its sister boards [OPEN_PHASE](https://github.com/foukouda/OPEN_PHASE) and [OPEN_WEIGHT](https://github.com/foukouda/OPEN_WEIGHT): KiCad 10, KDT hierarchical template, KiBot outputs generated by GitHub Actions, self-contained libraries.
+
+***
+
+## STATUS
+
+The schematic is **captured** and the PCB is **routed**; nothing has been built or measured yet.
+
+| Area | State |
+| --- | --- |
+| Schematic | 10 sheets drawn, ERC clean (0 violation). Every part carries a manufacturer part number and an LCSC number. |
+| PCB | 4-layer board, 70 × 48 mm, every part placed and in sync with the schematic. **Routed**: DRC 0 error, 0 unconnected, 87 warnings (mostly silkscreen). Power on In2.Cu (L3) as zones that follow the circuit, GND plane on In1.Cu (L2). |
+| Libraries | `lib/` holds every symbol and footprint used |
+| CI | KiBot runs the `PRELIMINARY` variant: schematic and PCB documents, Gerbers, drill, position file, STEP. ERC and DRC are not enforced by the CI yet (`CHECKED`) |
+| Validation | Nothing measured yet. Every figure below is calculated from the datasheets. |
+
+***
+
+## SPECIFICATIONS
+
+### Electrical specifications (target, calculated)
+
+| Parameter | Value |
+| --- | --- |
+| Sensors | 8 NTC thermistors 10 kΩ ±1 %, 2-wire (TDK B57861S0103F040 or Murata NXFT15XH103FA2B) |
+| Channels | 8 NTC channels (AIN0–AIN7 against AIN8) + 2 on-board check channels (AIN9 at 25 °C, AIN10 at 150 °C equivalent) |
+| ADC | AD7124-8BCPZ, 24-bit sigma-delta, internal clock, SPI |
+| Measurement | Ratiometric half-bridge: VEXC (REFOUT 2.5 V, also REFIN1) → Rs 1.00 kΩ → NTC → TAP → Rref 10.0 kΩ → GND. Rs and Rref 0.05 %, 10 ppm/°C. |
+| Range | −30 °C to +155 °C (probe limit) |
+| Input filter | 1 kΩ + 33 nF C0G 0805 per channel (−3 dB at 458 Hz to 2.35 kHz), ESD protection on every connector pin (TPD4E1U06) |
+| Self-heating of a probe | ≤ 142 µW |
+| Supply | 3.3 V from the host, ≤ 11 mA. Clamped to 3.6 V if the host supplies 5 V by mistake (TPS259521, protected up to 5.5 V). |
+| Analog rail | +3.0VA from a TPS7A90 LDO (±1 %, 4.7 µVrms) |
+| Host interface | SPI mode 3, ≤ 5 MHz: SCLK, DIN, DOUT/RDY, CS, SYNC on a keyed 2 × 5 box header, 2.54 mm |
+
+### Physical specifications
+
+| Parameter | Value |
+| --- | --- |
+| Project name | OPEN_TEMP |
+| Board name | AD7124-8 |
+| Parent project | OPEN THRUST LAB |
+| CAD tool | KiCad 10 |
+| Automation tooling | KiBot + GitHub Actions |
+| Hardware licence | CERN-OHL-P v2 |
+| Dimensions | 70 × 48 mm |
+| Stackup | 4 layers, JLCPCB JLC04161H-7628, 1 oz outer copper, ENIG |
+| Mounting holes | 4 × M3, connected to GND |
+
+***
+
+## SCHEMATIC ARCHITECTURE
+
+Five functional hierarchical sheets (under `Project Architecture`), plus the documentation sheets (Block Diagram, Power - Sequencing, Revision History):
+
+| Sheet (file) | Description |
+| --- | --- |
+| `AD7124-8_ADC` (`AD7124-8 - ADC.kicad_sch`) | IC1 AD7124-8 (LFCSP-32): decoupling, REFOUT as bridge excitation, filtered REFIN1, two check channels built from precision resistors, SPI series resistors and pull-ups, test pads on the unused inputs. |
+| `NTC_Inputs` (`NTC - Thermistors.kicad_sch`) | Eight half-bridges: Rs 1.00 kΩ, NTC, Rref 10.0 kΩ, then 1 kΩ + 33 nF C0G to AIN0–AIN7. |
+| `Power_Supply` (`Power Supply - Analog Rails.kicad_sch`) | IC10 TPS259521 (5 V host protection), IC6 TPS7A90 (+3.0VA), status LEDs D1–D3 driven by IC7. |
+| `Connectors` (`Connectors.kicad_sch`) | J1–J8 JST GH locking probe connectors, J9 keyed host header, ESD arrays IC2–IC5 on the probe inputs, ferrite FB1. |
+| `Holes, Fiducials` (`Holes - Fiducials.kicad_sch`) | Four M3 mounting holes H1–H4 connected to GND. |
+| `Power - Sequencing` (`Power - Sequencing.kicad_sch`) | Rail order, start-up timeline and the recommended host start-up sequence. |
+
+***
+
+## DESIGN DECISIONS
+
+The reasons are written in the notes of each schematic sheet (in French).
+
+| # | Decision | Choice |
+| --- | --- | --- |
+| 1 | Number of NTC channels | 8, one JST GH connector each |
+| 2 | Probe | NTC 10 kΩ ±1 %, −30 °C to +155 °C |
+| 3 | Bridge resistors | Rs 1.00 kΩ and Rref 10.0 kΩ, 0.05 %, 10 ppm/°C (Panasonic ERA-3VRW) |
+| 4 | Reference | Ratiometric: REFOUT 2.5 V feeds the bridges and REFIN1, so its value and drift cancel out |
+| 5 | Input filter and protection | 1 kΩ + 33 nF C0G, TPD4E1U06 on every connector pin |
+| 6 | Power | 3.3 V host supply for IOVDD, TPS7A90 for +3.0VA (AVDD), TPS259521 clamp against a 5 V host |
+| 7 | Host connector | Keyed 2 × 5 box header, a ground wire next to every signal |
+| 8 | Self-check | Two fixed resistor channels (AIN9, AIN10) read at every cycle |
+| 9 | Board size and mounting | 4 × M3 to GND; dimensions set by the layout |
+
+Open points: the calibration memory is not fitted; the timings of the sequencing sheet have to be confirmed with a scope; the Würth part number of J9 (61201021721) has to be checked against its datasheet.
+
+***
+
+## SIMULATION (LTspice)
+
+The power chain and the analog front end are simulated with **LTspice 26** in [`Simulation/LTspice/`](Simulation/LTspice). Every component value comes from the KiCad netlist and keeps its reference designator, so the simulation schematics can be read side by side with the KiCad sheets.
+
+| File | Analysis | What it checks |
+| --- | --- | --- |
+| `01_Power_Chain_Startup.asc` | `.tran` 12 ms, 2 runs | Host 3.3 V → FB1 → IC10 → +3.3V → IC6 → +3.0VA: timings of the sequencing sheet, inrush current, PG and LEDs, with C16 and C17 nominal and after DC-bias loss |
+| `02_Host_5V_Clamp.asc` | `.tran` 3 ms, 4 runs | Hot plug of a 3.3 V, 3.47 V, 5 V or 5.5 V host: clamp of +3.3V at 3.6 V, overshoot on +3V3_FB, IC10 dissipation |
+| `03_Host_Noise_Filter.asc` | `.ac` 10 Hz – 10 MHz | Host noise reaching +3.3V through FB1 and the capacitors, bead inductance stepped from 0.5 to 3 µH |
+| `04_Input_Filters_AC.asc` | `.ac` 1 Hz – 1 MHz | TAP filters at −30, 25 and 150 °C, and how a disturbance on VEXC cancels between the TAP and REFIN1(+) |
+| `05_VEXC_Settling.asc` | `.tran` 12 ms, 3 runs | Time for V(AIN) / V(REFIN1) to settle within 1 LSB after REF_EN = 1 |
+| `06_Ratiometric_Tolerances.asc` | `.dc`, 900 runs | Monte Carlo on the 0.05 % resistors: temperature error, control codes AIN9 and AIN10, independence from VEXC |
+
+**Models**
+
+- **TPS259521 (IC10), TPS7A90 (IC6)**: TI does not provide LTspice models, so `TPS259521_behav.sub` / `.asy` and `TPS7A90_behav.sub` / `.asy` are **behavioral models** written for this project from the datasheets. TPS259521 (SLVSE57C): 2.54 V input UVLO, 1.2 V EN/UVLO, 147 µs turn-on delay, 16.3 V/ms ramp with dVdt open, 36 mΩ, current monitor 276 µA/A with the limit at 0.6 V on ILM (0.49 A with R47), 3.6 V output clamp above 3.87 V. TPS7A90 (SBVS324B): 1.31 V UVLO, 0.8 V reference, NR/SS charged at 6.2 µA up to 97 % then through RNR 280 kΩ, PG at 90.9 %, 1.1 A limit; the 0.3 ms start-up delay is fitted on Figure 5-33 and the error amplifier is an estimate. Not modelled: thermal shutdown, PSRR and noise of IC6, the fast-trip comparator of IC10.
+- **AD7124-8 (IC1)**: loads only. AVDD 675 µA and IOVDD 80 µA (maximum figures), REFOUT as an ideal 2.5 V source, 3.3 nA buffered input current on each analog input.
+- **FB1** (BLM18AG601SN1D): 1.5 µH, 0.25 Ω, 600 Ω in parallel, an estimate (Murata does not publish the low-frequency inductance). **Host ribbon**: 100 nH, 50 mΩ (assumption). **LEDs**: diodes fitted to 1.8 V (red) and 2.0 V (green, yellow) at 1 mA. **IC7**: ideal inverters.
+- Ceramic capacitors use their nominal value, except the second run of simulation 01 (C16 and C17 at 45 %).
+
+**Results**
+
+| Quantity | Simulated | Notes |
+| --- | --- | --- |
+| +3.3V reaches 99 % | 0.43 ms | from the start of a 100 µs host ramp: 2.54 V at 77 µs, then 147 µs delay and 3.3 V / 16.3 V/ms |
+| Inrush current drawn from the host | 0.38 A, 0.44 A peak | the peak is a 10 µs ring of FB1 with C24 when IC10 starts its ramp; IC10 limit 0.49 A typ., 0.46 A min., 250 µs response; 0.18 A with C16, C17 at 45 % |
+| PG_3V0A goes high | 1.79 ms | 1.53 ms on the sequencing sheet, which leaves out the host ramp and the 0.3 ms start-up delay of IC6 (Figure 5-33) |
+| +3.0VA above 2.9 V | 1.90 ms | minimum AVDD of IC1 in full-power mode |
+| +3.0VA at 99 % / at 10 ms | 3.94 ms / 2.9930 V | the last 3 % of NR/SS charge through RNR 280 kΩ × C18 (τ = 2.8 ms, datasheet section 6.3.6); no effect on the ratiometric reading |
+| +3.3V with a 5 V or 5.5 V host | 3.600 V | below the 3.96 V absolute maximum of IOVDD; IC10 dissipates 8.8 mW / 12 mW |
+| +3V3_FB peak at hot plug | 5.5 V (3.3 V host), 8.3 V (5 V host) | 1 µs edge, ring of the ribbon and FB1 with C24 (0.1 µF); with a 5 V host it exceeds the 7 V absolute maximum of EN/UVLO, which is tied to IN; 6.3 V at most with a 10 µs edge |
+| Host noise → +3.3V | −23 dB at 100 kHz, −62 dB at 1 MHz | FB1 1.5 µH; +1.3 dB of peaking at most (3 µH) |
+| Host noise → +3.0VA | −73 dB at 100 kHz | +3.3V result minus the IC6 PSRR read on Figure 5-6 (estimate, not simulated) |
+| TAP filter cut-off | 457 Hz / 771 Hz / 2.33 kHz | at −30 / 25 / 150 °C; −33 / −28 / −19 dB at 20 kHz |
+| VEXC disturbance → code | cancelled below 100 Hz, −1.7 dB near 1.5 kHz | the TAP and REFIN1(+) filters differ; the sinc filter of IC1 removes that band |
+| Settling within 1 LSB after REF_EN = 1 | 5.8 ms (−30 °C), 3.5 ms (25 °C), 1.2 ms (150 °C) | inside the 10 ms wait of the start-up procedure (ln 2²⁴ = 16.6 time constants) |
+| Temperature error from R1, R9 (0.05 %) | 14 m°C at 25 °C, 0.25 °C at 150 °C | worst of 300 runs; the probe tolerance is not included |
+| AIN9 / AIN10 codes | 7 988 976 ± 489 ppm / 14 979 591 ± 106 ppm | expected 7 989 150 and 14 979 657; the 3.3 nA input current shifts the mean by 22 ppm and 4 ppm |
+| Code change for VEXC from 2.4 to 2.6 V | 19 LSB at most | only the input current does not scale with VEXC |
+
+<p align="center">
+  <img alt="Power chain start-up" src="../Images/Simulation/sim01_power_startup.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Host at 5 V and hot plug" src="../Images/Simulation/sim02_host_5v_clamp.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Host noise on +3.3V and +3.0VA" src="../Images/Simulation/sim03_host_noise.png" width="80%">
+</p>
+<p align="center">
+  <img alt="Input filters" src="../Images/Simulation/sim04_input_filters.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Settling after REF_EN" src="../Images/Simulation/sim05_vexc_settling.png" width="80%">
+</p>
+<p align="center">
+  <img alt="Monte Carlo on the resistor tolerances" src="../Images/Simulation/sim06_tolerances.png" width="90%">
+</p>
+
+**Re-run the simulations** (Windows, LTspice installed in the default location):
+
+```bash
+cd Simulation/LTspice
+python run_simulations.py            # runs LTspice in batch mode (about 20 s), redraws Images/Simulation/*.png and results.md
+python run_simulations.py --no-run   # only redraw from the existing .raw files
+python generate_asc.py               # rebuilds the .asc files (overwrites hand edits)
+```
+
+Or open any `.asc` in LTspice and press *Run*.
+
+> The simulations check the design intent (sequencing, protection, filtering, tolerances). They do not replace bench measurements on TP1 (+3.3V), TP2 (+3.0VA), TP6 (PG_3V0A) and TP4 (VEXC): the IC10 and IC6 models only reproduce datasheet figures, and the hot-plug overshoot depends on the host, the cable and FB1, which are estimated here.
+
+***
+
+## POST-LAYOUT SIMULATION (routed board)
+
+The simulations above use the schematic only. The tests in [`Simulation/`](Simulation) add the routed board: the copper of every net (resistance, inductance, coupling), extracted from `OPEN_TEMP.kicad_pcb`, and the heat of the board. Run of 2026-12-15, on the routing of 2026-12-14. The method, the models and their limits are in [`Simulation/README.md`](Simulation/README.md).
+
+| Test | Tool | Question | Status |
+| --- | --- | --- | --- |
+| `07_PostLayout_PDN.cir` | LTspice `.ac` 1 kHz – 300 MHz | Impedance that IC1 sees on AVDD, IOVDD, REFOUT and REGCAPA | Done |
+| `08_PostLayout_Ratio.cir` | LTspice `.op`, 12 points | Error that the copper adds to the 8 channels and to the 2 checks | Done |
+| `09_PostLayout_Crosstalk.cir` | LTspice `.tran` 60 µs | What one SPI read and the 614.4 kHz clock couple into the analog pins | Done |
+| Scenarios A, B, C | KiTherm 0.2.0 (3D, SPARTA solver) | Temperature rise of the precision resistors from the board's own heat | Done |
+| Scenarios A, B, C | OpenFOAM | Same, with the air flow solved | Not run (cases prepared) |
+
+**Error added to the measured probe temperature** (worst NTC channel)
+
+| Source | −30 °C | 25 °C | 150 °C |
+| --- | --- | --- | --- |
+| Resistor tolerances, schematic only (simulation 06, standard deviation / maximum) | 4.4 / 12 m°C | 6.8 / 14 m°C | 106 / 254 m°C |
+| Copper of the routed board (deck 08, NTC1) | −0.08 m°C | −0.07 m°C | −6.8 m°C |
+| Self-heating, nominal, still air, 24.6 mW (scenario A) | 0.05 m°C | 0.09 m°C | 1.75 m°C |
+| Self-heating, host at 5 V and probes at 150 °C, 46.1 mW (scenario B) | 0.10 m°C | 0.18 m°C | 3.36 m°C |
+| Self-heating, h = 25 W/m²K on all faces, 24.6 mW (scenario C) | 0.02 m°C | 0.03 m°C | 0.61 m°C |
+
+- **Copper.** Below 0.1 m°C at −30 °C and 25 °C. At 150 °C it adds −4.9 m°C (NTC6) to −6.8 m°C (NTC1), because the slope of the NTC is low there (4.3 Ω/K: 1 mΩ in series is 0.23 m°C). The error has the same sign on all channels and does not change with time. The check channels move by −0.23 ppm (AIN9) and −1.01 ppm (AIN10) at 25 °C. Before the copper was reworked (2026-12-15) the figures at 150 °C were −17.0 to −31.5 m°C.
+- **Where the copper error comes from** (`copper_breakdown.py`, one net at a time, 150 °C). VEXC gives −1.1 to −2.8 m°C: it is a pour on In2 (15 µm copper, neck 7.4 mm, bar 3.75 mm × 45 mm) copied on B.Cu (35 µm) and tied to it by 14 vias; the REFIN1 tap (R42) is at the top of the neck and R1 is 28 mm from it, so the current of all channels still makes a small drop between the tap and each bridge. The 0.4 mm tracks in series with each probe give the rest, 3.9 to 4.0 m°C on every channel (NTCx_H −2.3 to −3.5 m°C, NTCx_L −0.5 to −1.6 m°C): the In2 hop of NTC1, 4, 5 and 8 is 0.85 mm wide so that the eight channels have the same series error. The GND plane gives ±0.1 m°C. The VEXC term changes with the current of the other channels.
+- **Crosstalk.** One SPI read gives spikes of 91 to 307 µV on the analog pins (2 to 4 µV without the extracted couplings), at the two ~CS edges. The spikes have both signs and their sum is zero: the equivalent error over one 80.2 ms conversion is below 10⁻⁶ LSB. The 614.4 kHz clock on CLK changes nothing. The spike height depends on the 2 ns edge assumed for the host.
+- **Heat.** The board is 0.30 to 0.35 K above the air in scenario A. The hottest parts are D2 (+0.81 K), R33 (+0.76 K) and IC6 (+0.72 K). R1 to R16 stay within 0.043 K of each other (0.111 K in scenario B). The largest thermal term is on the AIN10 check: 11.6 m°C equivalent in A, 18.3 m°C in B, 5.3 m°C in C, most of it from R45.
+- The self-heating figures use the worst sign of the temperature coefficient (±10 ppm/K for R1-R16, 25 ppm/K for R44).
+
+**Supply impedance at the IC1 pins** (schematic → routed board)
+
+| Pin | 1 MHz | 10 MHz | 100 MHz |
+| --- | --- | --- | --- |
+| AVDD | 8.8 → 40.9 mΩ | 11.7 → 83.8 mΩ | 52.1 → 492 mΩ |
+| IOVDD | 6.6 → 162 mΩ | 12.6 → 111 mΩ | 57.0 → 785 mΩ |
+| REFOUT | 1.63 → 1.62 Ω | 96.9 → 26.9 mΩ | 0.61 → 1.41 Ω |
+| REGCAPA | 1.57 → 1.56 Ω | 135 → 105 mΩ | 0.24 → 0.56 Ω |
+
+<p align="center">
+  <img alt="Impedance seen by IC1, schematic and routed board" src="../Images/Simulation/07_PostLayout_PDN.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Measurement error added by the routed copper" src="../Images/Simulation/08_PostLayout_Ratio.png" width="90%">
+</p>
+<p align="center">
+  <img alt="One SPI read seen at the AIN0 pin" src="../Images/Simulation/09_PostLayout_Crosstalk.png" width="90%">
+</p>
+<p align="center">
+  <img alt="Top face temperature, scenario A" src="../Images/Simulation/thermal_A_top.png" width="45%">
+  <img alt="Top face temperature, scenario B" src="../Images/Simulation/thermal_B_top.png" width="45%">
+</p>
+
+**Re-run** (Windows; LTspice and KiTherm installed):
+
+```
+cd Simulation/LTspice
+python run_postlayout.py             # decks 07, 08, 09: figures and results_postlayout.md (07 takes about 1 hour, 09 about 2 h 40)
+cd ../KiTherm
+<KiTherm Python> run_kitherm.py      # scenarios A, B, C: temps_*.csv and maps (about 1 hour for the mesh)
+python ../Thermal/thermal_error.py temps_A.csv --ambient 25
+```
+
+> These are simulations of a board that is not built. The copper is at 20 °C, the couplings are estimates (±50 %), the IC1, IC6 and IC10 models are reduced models, and the thermal result comes from one tool only (KiTherm), with powers that are calculated and not measured.
+
+***
+
+## HOW TO USE
+
+### Prerequisites
+
+- **KiCad 10** (files are saved in KiCad 10 format and cannot be opened with KiCad 9 or earlier)
+- Nothing else: every symbol, footprint and 3D model is in `lib/` and referenced relative to the project (`KIPRJMOD`, project-local `sym-lib-table` / `fp-lib-table`)
+- **KiBot** for automated output generation, **Docker** recommended for local CI runs
+
+### Generate outputs locally
+
+```bash
+./kibot_launch.sh               # default configuration
+./kibot_launch.sh -v CHECKED    # specific variant
+```
+
+| Variant | Outputs | ERC/DRC | Typical use |
+| --- | --- | --- | --- |
+| `DRAFT` | Schematic only | — | Early design work |
+| `PRELIMINARY` | Schematic + PCB | — | Layout iterations (current CI setting) |
+| `CHECKED` | Full | ✓ enforced | Design review |
+| `RELEASED` | Full | ✓ enforced | Tagged version releases |
+
+***
+
+## REPOSITORY CONTENT
+
+| Content | Description |
+| --- | --- |
+| Schematic sources | KiCad hierarchical schematic, 10 sheets |
+| PCB layout | KiCad 4-layer PCB (routed) |
+| Libraries | `lib/` — every symbol, footprint and 3D model used on the board |
+| Manufacturing, validation, 3D exports | Generated by the CI (KiBot) |
+| Documentation sheets | Block diagram, architecture, power sequencing, revision history |
+| Simulations | `Simulation/LTspice/`: LTspice 26 schematics, behavioral models of IC10 and IC6, run script, results |
+| Post-layout simulations | `Simulation/`: copper extraction (`PCB/`), LTspice decks 07-09, thermal power map, KiTherm and OpenFOAM cases |
+| CI resources | GitHub Actions workflow, KiBot YAML configuration |
+
+***
+
+## DIRECTORY STRUCTURE
+
+    .
+    ├─ Computations       # Design notes and calculations
+    ├─ HTML               # Generated HTML pages
+    ├─ Images             # Pictures, renders
+    │
+    ├─ kibot_resources    # External resources used by KiBot
+    │  ├─ colors          # Color themes for KiCad outputs
+    │  ├─ fonts           # Fonts used in generated documents
+    │  ├─ scripts         # Helper scripts used with KiBot
+    │  └─ templates       # Templates for KiBot reports (this README: readme.txt)
+    │
+    ├─ kibot_yaml         # KiBot YAML configuration files
+    ├─ KiRI               # KiRI PCB diff viewer files
+    │
+    ├─ lib                # Project libraries (self-contained)
+    │  ├─ lib_sym         # OPEN_TEMP.kicad_sym — every symbol used
+    │  ├─ lib_fp          # OPEN_TEMP.pretty — every footprint used
+    │  └─ 3d_models       # STEP models referenced by the footprints
+    │
+    ├─ Logos              # Project logos
+    │
+    ├─ Manufacturing
+    │  ├─ Assembly        # BoM, position files, assembly notes
+    │  └─ Fabrication     # Gerbers, drill tables, fabrication notes
+    │
+    ├─ Reports            # ERC / DRC reports
+    ├─ Schematic          # Exported schematic PDFs
+    ├─ Simulation        # Post-layout simulations: see Simulation/README.md
+    │  ├─ LTspice        # LTspice simulations, models and results (01-06 schematic, 07-09 routed board)
+    │  ├─ PCB            # Copper extraction from the .kicad_pcb
+    │  ├─ Thermal        # Power map, conversion of temperatures into measurement error
+    │  ├─ KiTherm        # 3D thermal runs (scenarios A, B, C)
+    │  └─ OpenFOAM       # Case generator (not run)
+    ├─ Templates          # Drawing sheets and title block templates
+    └─ Testing
+       └─ Testpoints      # Test point tables
+
+***
+
+## DEVELOPMENT WORKFLOW
+
+This project uses a reproducible hardware workflow based on **KiCad 10**, **KiBot** and **GitHub Actions**.
+
+The CI pipeline (`.github/workflows/ci.yaml`) runs KiBot on every push to `dev` or `main` and commits the generated outputs back ("Update Outputs" commits). **Always `git pull` after the CI has run, before editing the project again.**
+
+> ℹ️ `README.md` is **generated** by KiBot from `kibot_resources/templates/readme.txt`. Edit the template, not `README.md`, or your changes will be overwritten by the next CI run.
+
+**Branch convention:** `dev` is the development branch; `main` only receives merges from `dev` and carries the release tags.
+
+**Project metadata** (project name, board name, company, designer, logo, repository URL) is defined once in `kibot_yaml/kibot_main.yaml` (`definitions:` section) and propagated to title blocks, documents and this README.
+
+**Work tracking:** issues, labels and milestones follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
+**Net colours in the PCB editor:** each power net has its own colour (`net_settings.net_colors` in `OPEN_TEMP.kicad_pro`), shown on the tracks, vias and zones of every copper layer. GND keeps the colour of its layer, so the active layer stays visible. If the colours do not show, set *Appearance → Nets → Net colors* to *All*.
+
+| Net | Colour (RGB) | Where |
+| --- | --- | --- |
+| `+3V3_J9` | lilac (190 150 255) | Host supply on J9 pin 1, before the ferrite FB1 |
+| `+3V3_FB` | anise green (170 240 70) | After FB1, input of the TPS259521 clamp IC10 |
+| `+3.3V` | yellow (255 220 0), as on OPEN_PHASE | Output of IC10: IOVDD of IC1, IC7 and LEDs, input of the LDO IC6 |
+| `+3.0VA` | turquoise (0 190 160) | Output of the TPS7A90 LDO IC6 (AVDD) |
+| `VEXC` | magenta (235 70 200) | Bridge excitation (REFOUT 2.5 V) |
+
+**3D pictures:** the four views in `Images/` (`OPEN_TEMP-top`, `-bottom`, `-angled_top`, `-angled_bottom`) and the animation were rendered locally from the routed board with `kicad-cli pcb render`. The CI does not redraw them (`3d_render` is taken out of the `assembly` group in `kibot_yaml/kibot_main.yaml`, because the KiBot views replace them with a grey floor shadow): render them again after a visible change of the board. The pictures and the animation show the real colours (red solder mask, white silkscreen).
+
+**Release a new hardware revision:**
+
+1. On `dev`, fill the `[Unreleased]` section of [CHANGELOG.md](CHANGELOG.md).
+2. Switch `kibot_variant` to `CHECKED` in `ci.yaml` once ERC and DRC are clean.
+3. Merge `dev` into `main`: `git checkout main && git pull && git merge dev && git push`
+4. Tag with a plain semantic version (**no `v` prefix**): `git tag 1.0.0 && git push origin 1.0.0`
+5. Re-sync `dev`: `git checkout dev && git merge main`
+
+***
+
+## CHANGELOG
+
+See [CHANGELOG.md](CHANGELOG.md) (Keep a Changelog format, semantic versioning).
+
+***
+
+## LICENSE
+
+The hardware design files in this repository are released under the **CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P v2)**. See [LICENSE](LICENSE) for the full licence text.
+
+Copyright 2026 Dimitry Siebert, OPEN THRUST LAB. Source location: <https://github.com/foukouda/OPEN_TEMP>.
+
+Under CERN-OHL-P v2:
+- You may use, study, modify and manufacture this design freely
+- Derivative works do **not** need to remain open source
+- Modified files must carry a notice stating that they were modified, with the date and a short description of the changes
+- The original copyright and licence notices must be preserved
+- The design is provided "as is", without any warranty (section 5 of the licence)
+
+The KiBot configuration and CI workflow come from the KDT_Hierarchical_KiBot template by Nguyen Vincent (MIT licence).
+
+> For more on CERN-OHL licences: [cern-ohl.web.cern.ch](https://cern-ohl.web.cern.ch/)
+</div>
+                    </div>
+</div>
+
+<script>
+
+// Side Navigation functions ===================================================
+
+function openNav() {
+    const navbar = document.getElementById("theSideNav");
+    const main = document.getElementById("main");
+
+    navbar.style.width = "360px";
+    navbar.style.paddingLeft = "20px";
+    main.style.marginLeft = "360px";
+    document.getElementById("open-navbar").style.display = "none";
+    document.getElementById("close-navbar").style.display = "inline-block";
+}
+
+function closeNav() {
+    const navbar = document.getElementById("theSideNav");
+    const main = document.getElementById("main");
+
+    navbar.style.width = "0"; // Close the navbar
+    navbar.style.paddingLeft = "0"; // Reset padding
+    main.style.marginLeft = "0"; // Reset page content position
+    document.getElementById("open-navbar").style.display = "inline-block";
+    document.getElementById("close-navbar").style.display = "none";
+}
+
+function toggleFolder(folderHeader) {
+    const folder = folderHeader.parentElement;
+    const folderContents = folderHeader.nextElementSibling;
+
+    if (folder.classList.contains("open")) {
+        folder.classList.remove("open");
+        folderContents.style.display = "none";
+    } else {
+        folder.classList.add("open");
+        folderContents.style.display = "block";
+    }
+
+    // Save the updated state
+    saveSideNavState();
+}
+
+function saveSideNavState() {
+    const navbar = document.getElementById("theSideNav");
+    const isOpen = navbar.style.width !== "0px"; // Check if navbar is open
+
+    // Save the state of each folder
+    const folderStates = Array.from(document.querySelectorAll(".folder")).map(folder => ({
+        id: folder.querySelector("span").textContent.trim(), // Use folder name as identifier
+        isOpen: folder.classList.contains("open") // Check if folder is open
+    }));
+
+    // Save the navbar and folder states to localStorage
+    localStorage.setItem("navbarState", JSON.stringify({ isOpen, folderStates }));
+}
+
+function restorenavbarState() {
+    const savedState = localStorage.getItem("navbarState");
+    if (savedState) {
+        const { isOpen, folderStates } = JSON.parse(savedState);
+        const navbar = document.getElementById("theSideNav");
+        const main = document.getElementById("main");
+
+        // Temporarily disable animations on page load so elements don't move
+        navbar.style.transition = "none";
+        main.style.transition = "none";
+        const chevrons = document.querySelectorAll(".chevron");
+        chevrons.forEach(chevron => {
+            chevron.style.transition = "none";
+        });
+
+        // Restore side navigation state
+        if (isOpen) {
+            openNav()
+        } else {
+            closeNav()
+        }
+
+        // Restore folder open/closed states
+        folderStates.forEach(({ id, isOpen }) => {
+            const folder = Array.from(document.querySelectorAll(".folder"))
+                .find(folder => folder.querySelector("span").textContent.trim() === id);
+
+            if (folder) {
+                const folderContents = folder.querySelector(".folder-contents");
+                if (isOpen) {
+                    folder.classList.add("open");
+                    folderContents.style.display = "block";
+                } else {
+                    folder.classList.remove("open");
+                    folderContents.style.display = "none";
+                }
+            }
+        });
+
+        // Re-enable animation
+        setTimeout(() => {
+            navbar.style.transition = "";
+            main.style.transition = "";
+            chevrons.forEach(chevron => {
+                chevron.style.transition = "";
+            });
+        }, 100);
+    }
+}
+
+function saveSidenavScrollPosition() {
+    const navbar = document.getElementById("theSideNav");
+    const scrollPosition = navbar.scrollTop;
+    localStorage.setItem("navbarScrollPosition", scrollPosition);
+}
+
+function restoreSidenavScrollPosition() {
+    const navbar = document.getElementById("theSideNav");
+    const savedPosition = localStorage.getItem("navbarScrollPosition");
+    if (savedPosition !== null) {
+        navbar.scrollTop = parseInt(savedPosition, 10);
+    }
+}
+
+function adjustSidenavOffset() {
+    const topMenu = document.getElementById("topmenu");
+    const navbar = document.getElementById("theSideNav");
+
+    if (topMenu) {
+        const topMenuHeight = topMenu.offsetHeight;
+        document.documentElement.style.setProperty('--top-menu-height', `${topMenuHeight}px`);
+    }
+}
+
+adjustSidenavOffset();
+window.addEventListener("resize", adjustSidenavOffset);
+
+/* This is the scrolling offset when we click on an output in the side navigation bar
+   It should take into account the top menu height */
+function adjustOutputOffset() {
+    const topMenu = document.getElementById("topmenu"); // Replace with your top menu's ID
+    if (topMenu) {
+        const topMenuHeight = topMenu.offsetHeight; // Dynamically get the top menu height
+        document.documentElement.style.setProperty('--top-menu-height', `${topMenuHeight}px`);
+    }
+}
+
+window.addEventListener("DOMContentLoaded", adjustOutputOffset);
+window.addEventListener("resize", adjustOutputOffset);
+
+// Prevent flickering on page navigation
+window.addEventListener("beforeunload", () => {
+    saveSideNavState();
+    saveSidenavScrollPosition();
+});
+
+window.addEventListener("load", restoreSidenavScrollPosition);
+document.addEventListener("DOMContentLoaded", restorenavbarState);
+
+function initializeSearchBar(searchContainerId, outputSelector) {
+    const searchContainer = document.getElementById(searchContainerId);
+    if (!searchContainer) return; // Exit if container is not found
+
+    const searchBar = searchContainer.querySelector('#search-bar');
+    const autocompleteList = searchContainer.querySelector('#autocomplete-list');
+    const outputLinks = document.querySelectorAll(outputSelector);
+
+    // Collect output names and their hrefs
+    const outputs = Array.from(outputLinks).map(link => ({
+        name: link.textContent.trim(),
+        href: link.getAttribute("href"),
+    }));
+
+    let highlightedIndex = -1; // Index of the currently highlighted item
+
+    function adjustAutocompleteWidth() {
+        const searchBarWidth = searchBar.offsetWidth;
+        autocompleteList.style.width = `${searchBarWidth}px`;
+    }
+
+    function updateAutocomplete(query) {
+        autocompleteList.innerHTML = ""; // Clear suggestions
+        highlightedIndex = -1; // Reset highlighting
+
+        const matches = outputs.filter(output =>
+            output.name.toLowerCase().includes(query.toLowerCase())
+        );
+
+        matches.forEach(match => {
+            const listItem = document.createElement("li");
+            listItem.textContent = match.name;
+            listItem.addEventListener("click", () => {
+                window.location.href = match.href;
+            });
+            autocompleteList.appendChild(listItem);
+        });
+
+        autocompleteList.style.display = matches.length ? "block" : "none";
+    }
+
+    function highlightItem(index) {
+        const items = autocompleteList.querySelectorAll("li");
+        items.forEach((item, i) => {
+            if (i === index) {
+                item.classList.add("highlighted");
+                item.scrollIntoView({ block: "nearest" });
+            } else {
+                item.classList.remove("highlighted");
+            }
+        });
+    }
+
+    // Add event listeners for search bar input and keydown
+    searchBar.addEventListener("input", () => {
+        const query = searchBar.value.trim();
+        if (query) updateAutocomplete(query);
+        else {
+            autocompleteList.innerHTML = "";
+            autocompleteList.style.display = "none";
+        }
+    });
+
+    searchBar.addEventListener("keydown", (event) => {
+        const items = autocompleteList.querySelectorAll("li");
+        if (!items.length) return;
+
+        if (event.key === "ArrowDown") {
+            event.preventDefault();
+            highlightedIndex = (highlightedIndex + 1) % items.length;
+            highlightItem(highlightedIndex);
+        } else if (event.key === "ArrowUp") {
+            event.preventDefault();
+            highlightedIndex = (highlightedIndex - 1 + items.length) % items.length;
+            highlightItem(highlightedIndex);
+        } else if (event.key === "Enter" && highlightedIndex >= 0) {
+            event.preventDefault();
+            items[highlightedIndex].click();
+        }
+    });
+
+    // Hide suggestions when clicking outside
+    document.addEventListener("click", (event) => {
+        if (!searchBar.contains(event.target) && !autocompleteList.contains(event.target)) {
+            autocompleteList.style.display = "none";
+        }
+    });
+
+    // Adjust width on window resize
+    adjustAutocompleteWidth();
+    window.addEventListener("resize", adjustAutocompleteWidth);
+}
+
+// Initialize search functionality
+document.addEventListener("DOMContentLoaded", () => {
+    initializeSearchBar("search-container", ".navbar-output");
+});
+
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const md = window.markdownit({
+        html: true,
+        linkify: true,
+        typographer: true
+    });
+
+    // Find all markdown containers and render them
+    document.querySelectorAll('.markdown-content').forEach(container => {
+        const rawMarkdown = container.innerHTML;
+        container.style.display = 'block';
+        container.innerHTML = md.render(rawMarkdown);
+    });
+});
+</script>
+
+<script>
+// Theme toggle ================================================================
+
+function toggleTheme() {
+    const body = document.body;
+
+    // Check if the current theme is dark
+    const isDark = body.classList.contains('dark-mode');
+
+    // Toggle between dark and light themes
+    if (isDark) {
+        body.classList.remove('dark-mode');
+        body.classList.add('light-mode');
+    } else {
+        body.classList.remove('light-mode');
+        body.classList.add('dark-mode');
+    }
+
+    // Save the selected theme to localStorage
+    localStorage.setItem('theme', isDark ? 'light' : 'dark');
+}
+
+// Do not animate theme toggle on page load
+document.addEventListener("DOMContentLoaded", () => {
+    const themeToggle = document.getElementById('themeToggle');
+    const toggleSpan = themeToggle.nextElementSibling; // The <span> element
+
+    // Prevent animation on page load
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    document.body.classList.add(savedTheme === 'dark' ? 'dark-mode' : 'light-mode');
+    themeToggle.checked = savedTheme === 'dark';
+
+    // Add the "animate" class on user interaction
+    themeToggle.addEventListener('change', () => {
+        toggleSpan.classList.add('animate');
+        setTimeout(() => {
+            toggleSpan.classList.remove('animate'); // Remove the animation class after completion
+        }, 400); // Match the CSS transition duration (0.4s)
+    });
+});
+
+// Avoid flickering of theme toggle on page load
+document.addEventListener("DOMContentLoaded", () => {
+    const body = document.body;
+
+    // Temporarily disable transitions during page load
+    body.classList.add('no-transition');
+
+    // Remove the no-transition class after the page is fully loaded
+    setTimeout(() => {
+        body.classList.remove('no-transition');
+    }, 50); // Allow rendering to complete before enabling transitions
+});
+
+function adjustMainBodyOffset() {
+    const topMenu = document.getElementById("topmenu");
+    const mainBody = document.getElementById("main");
+
+    if (topMenu && mainBody) {
+        const topMenuHeight = topMenu.offsetHeight;
+        mainBody.style.marginTop = `${topMenuHeight}px`;
+    }
+}
+
+// Apply the adjustment on page load and window resize
+window.addEventListener("DOMContentLoaded", adjustMainBodyOffset);
+window.addEventListener("resize", adjustMainBodyOffset);
+</script>
+</body>
+</html>

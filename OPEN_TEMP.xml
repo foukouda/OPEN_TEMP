@@ -4,12 +4,77 @@
     <source>/github/workspace/OPEN_TEMP.kicad_sch</source>
     <date>Date1</date>
     <tool>Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1</tool>
-    <textvar name="ASSEMBLY_NOTES"/>
+    <textvar name="ASSEMBLY_NOTES">ASSEMBLY NOTES (UNLESS OTHERWISE SPECIFIED)
+
+1)	DO NOT POPULATE PARTS ARE MARKED WITH A RED CROSS.
+
+2)	DO NOT POPULATE PARTS ARE NOT PRESENT IN THE BOM.
+
+3)	IF CONFLICTING INFORMATION IS FOUND BETWEEN THE ASSEMBLY
+	FILE AND BOM, BOM SHOULD BE USED AS THE MAIN SOURCE.
+
+4)	CONFORMAL COATING IS NOT REQUIRED.
+
+5)	DOT IDENTIFIES PIN #1 LOCATION AND DEVICE ORIENTATION
+	WHEN VIEWED FROM THE TOP.</textvar>
     <textvar name="BOARD_NAME">AD7124-8</textvar>
     <textvar name="COMPANY">OPEN THRUST LAB</textvar>
     <textvar name="DESIGNER">SIEBERT DIMITRY</textvar>
-    <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">9076f67</textvar>
+    <textvar name="FABRICATION_NOTES">FABRICATION NOTES (UNLESS OTHERWISE SPECIFIED)
+
+1)	FABRICATE PER IPC-6012A CLASS 2.
+
+2)	OUTLINE DEFINED IN SEPARATE GERBER FILE WITH
+	"Edge_Cuts.GBR" SUFFIX.
+
+	DIMENSIONS OF CIRCUMSCRIBED RECTANGLE SHOWN ON THIS
+	DRAWING FOR REFERENCE ONLY.
+
+3)	SEE SEPARATE DRILL FILES WITH ".DRL" SUFFIX 
+	FOR HOLE LOCATIONS.
+
+	SELECTED HOLE LOCATIONS SHOWN ON THIS DRAWING 
+	FOR REFERENCE ONLY.
+
+4)	SURFACE FINISH: IMMERSION GOLD
+
+5)	SOLDERMASK ON BOTH SIDES OF THE BOARD SHALL 
+	BE LPI, COLOR RED.
+
+6)	SILKSCREEN LEGEND TO BE APPLIED PER LAYER 
+	STACKUP USING WHITE NON-CONDUCTIVE EPOXY INK.
+
+7)	ALL VIAS ARE TENTED ON BOTH SIDES UNLESS 
+	SOLDERMASK IS OPENED IN THE GERBER FILES.
+
+8)	VENDOR SHOULD FOLLOW RoHS COMPLIANT PROCESS 
+	AND Pb FREE FOR MANUFACTURING
+
+9)	PCB MATERIAL REQUIREMENTS:
+
+	A.	FLAMMABILITY RATING MUST MEET OR EXCEED 
+		UL94V-0 REQUIREMENTS.
+	B.	Tg 170 C OR EQUIVALENT.
+	C.	EQUIVALENT MATERIAL SHALL BE RoHS COMPLIANT, 
+		HALOGEN FREE AND APPROVED BY OPEN THRUST LAB.
+
+10)	DESIGN GEOMETRY MINIMUM FEATURE SIZES:
+
+	BOARD SIZE				70.000 × 48.000 mm
+	BOARD THICKNESS		1.660 mm
+	TRACE WIDTH			0.200 mm
+	TRACE TO TRACE		0.200 mm
+	MIN. HOLE (PTH)			0.300 mm
+	MIN. HOLE (NPTH)		N/A mm
+	ANNULAR RING			0.150 mm
+	COPPER TO HOLE		0.200 mm
+	COPPER TO EDGE		0.200 mm
+	HOLE TO HOLE			0.250 mm
+
+11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
+
+12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
+    <textvar name="GIT_HASH_PCB">f8657d0</textvar>
     <textvar name="GIT_HASH_SCH">6e8df08</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_TEMP</textvar>
     <textvar name="PROJECT_NAME">OPEN_TEMP</textvar>
@@ -97,9 +162,13 @@ Changed
 
 -   Copper touched up by hand: F.Cu pour on +3.3V at IC7 instead of 0.25-0.3 mm tracks, +3.0VA tracks near IC6 0.2 → 0.4 mm and D2 cathode track 0.4 mm, CAL_TAP and ADC_CAL redrawn, redundant +3V3_FB / GND / +3.3V segments removed, one GND via added near C17. No part moved. DRC: no new item (0 errors, 0 unconnected, 88 warnings)
 
+-   CI: KiBot variant DRAFT → PRELIMINARY, so the fabrication and assembly files are generated (Gerbers, drill, position file, PDF, STEP). The four 3D views of Images/ stay rendered by hand
+
 ___________________________________
 
 Fixed
+
+-   Two GND vias stacked at (183.0, 91.5): one removed. DRC: 88 → 87 warnings, no new item
 
 -   C20, R32, R35, R36, R37: part numbers of 0402 parts on 0603 footprints, replaced by 0603 parts of the same value: C20 CC0603KRX7R9BB104 (C14663), R32, R36, R37 0603WAF1501T5E (C22843), R35 0603WAF1003T5E (C25803). Footprints and copper unchanged; ERC, DRC and netlist identical
 
@@ -150,7 +219,7 @@ Removed</textvar>
     <textvar name="SHEET_NAME_7">Connectors</textvar>
     <textvar name="SHEET_NAME_8">Holes, Fiducials</textvar>
     <textvar name="SHEET_NAME_9">Power - Sequencing</textvar>
-    <textvar name="VARIANT">DRAFT</textvar>
+    <textvar name="VARIANT">PRELIMINARY</textvar>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>OPEN_TEMP - AD7124-8</title>

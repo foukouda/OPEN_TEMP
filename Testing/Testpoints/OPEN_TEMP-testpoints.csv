@@ -1,0 +1,14 @@
+Testpoint Ref.,Net,Net Class,X,Y,Side,Pad Type,Value,Footprint
+TP1,+3.3V,Default,88.7900,24.9600,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP2,+3.0VA,Default,88.7900,22.4200,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP3,GND,Default,88.7900,27.5000,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP4,VEXC,Default,100.1000,12.9000,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP5,/Project Architecture/AD7124-8_ADC/CAL_TAP,Default,104.3000,15.7000,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP6,/Project Architecture/Power_Supply/PG_3V0A,Default,88.7900,19.8800,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP7,/Project Architecture/AD7124-8_ADC/CAL_HOT_TAP,Default,99.7000,18.2000,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP8,/Project Architecture/AD7124-8_ADC/AIN11,Default,102.4000,20.6900,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP9,/Project Architecture/AD7124-8_ADC/AIN12,Default,102.4000,23.2300,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP10,/Project Architecture/AD7124-8_ADC/AIN13,Default,102.4000,25.7700,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP11,/Project Architecture/AD7124-8_ADC/AIN14,Default,102.4000,28.3100,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP12,/Project Architecture/AD7124-8_ADC/AIN15,Default,102.4000,30.8500,bottom,,TestPoint,TestPoint_Pad_D1.5mm
+TP13,/Project Architecture/AD7124-8_ADC/CLK,Default,88.7900,17.3400,bottom,,TestPoint,TestPoint_Pad_D1.5mm

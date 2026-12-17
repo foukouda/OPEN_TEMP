@@ -9,7 +9,7 @@
     <textvar name="COMPANY">OPEN THRUST LAB</textvar>
     <textvar name="DESIGNER">SIEBERT DIMITRY</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">e7dfc86</textvar>
+    <textvar name="GIT_HASH_PCB">36c81d5</textvar>
     <textvar name="GIT_HASH_SCH">6e8df08</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_TEMP</textvar>
     <textvar name="PROJECT_NAME">OPEN_TEMP</textvar>
@@ -55,6 +55,8 @@ Added
 
 -   Top silkscreen in the house style: board name in a cartouche like the bottom SONDES NTC box (OPEN TEMP, AD7124-8, 8 × NTC), table of values like the OPEN_PHASE version table (R1-R8 1 kΩ 0,05 %, R9-R16 10 kΩ 0,05 %, RN1-2 1 kΩ 5 %, C1-C8 33 nF C0G), FILTRE and PONT labels as test-point pills over the filter capacitors and the bridge resistors. F.Silkscreen only, 4 groups. DRC: no error, 74 → 88 warnings, all of the kinds already on the board (9 silk_overlap of a band or pill against its own knockout text, 5 text_thickness on Arial Black glyph tips)
 
+-   3D pictures of the routed board in Images/ (top, bottom and two angled views) and a 12 s 3D animation (OPEN_TEMP.mp4 and OPEN_TEMP-spin.webp), shown at the top of the README as on OPEN_WEIGHT
+
 -   Net colours in the PCB editor, one hue per power net: +3V3_J9 lilac, +3V3_FB anise green, +3.3V yellow, +3.0VA turquoise, VEXC magenta (OPEN_TEMP.kicad_pro), shown on all copper (net colour mode All in OPEN_TEMP.kicad_prl). GND keeps its layer colour. Table in the README
 
 ___________________________________
@@ -93,6 +95,8 @@ Changed
 
 -   Copper reworked again by hand: zone VEXC B on B.Cu and its 14 VEXC vias removed (VEXC stays on In2); 56 more GND stitching vias on a 5 mm grid (82 → 138); In2 hop on the other tap of each channel 0.4 → 0.85 mm (NTC1_L, NTC2_H, NTC3_H, NTC4_L, NTC5_L, NTC6_H, NTC7_H, NTC8_L); F.Cu pour on PG_3V0A instead of five 0.2 mm tracks; CAL_HOT_TAP 0.6 mm, ADC_CAL_HOT and R43 pad 2 0.4 mm, one VEXC F.Cu segment 0.8 mm, small F.Cu changes around IC7, ~CS and AIN11. No part moved. DRC: 0 errors, 0 unconnected, 74 warnings, one of them new (two GND vias at the same place, 183.0 / 91.5). Decks 07-09 not run again on this copper: the post-layout results in the README still describe the VEXC B version
 
+-   Copper touched up by hand: F.Cu pour on +3.3V at IC7 instead of 0.25-0.3 mm tracks, +3.0VA tracks near IC6 0.2 → 0.4 mm and D2 cathode track 0.4 mm, CAL_TAP and ADC_CAL redrawn, redundant +3V3_FB / GND / +3.3V segments removed, one GND via added near C17. No part moved. DRC: no new item (0 errors, 0 unconnected, 88 warnings)
+
 ___________________________________
 
 Fixed
@@ -100,8 +104,8 @@ Fixed
 ___________________________________
 
 Removed</textvar>
-    <textvar name="RELEASE_DATE">16-Dec-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-12-16</textvar>
+    <textvar name="RELEASE_DATE">17-Dec-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-17</textvar>
     <textvar name="RELEASE_TITLE_UNRELEASED">Version Unreleased</textvar>
     <textvar name="REVISION">+ (Unreleased)</textvar>
     <textvar name="SHEET_NAME_1">Cover Page</textvar>

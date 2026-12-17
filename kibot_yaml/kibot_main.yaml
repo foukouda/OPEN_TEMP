@@ -106,7 +106,7 @@ groups:
 
   - name: assembly
     outputs:
-      - 3d_render
+      # - 3d_render # The four views in Images/ are rendered by hand (README, 3D pictures)
       - @CSV_POS_OUTPUT@
       - @PDF_ASSEMBLY_OUTPUT@
 

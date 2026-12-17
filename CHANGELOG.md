@@ -85,7 +85,11 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 -   Copper touched up by hand: F.Cu pour on +3.3V at IC7 instead of 0.25-0.3 mm tracks, +3.0VA tracks near IC6 0.2 → 0.4 mm and D2 cathode track 0.4 mm, CAL_TAP and ADC_CAL redrawn, redundant +3V3_FB / GND / +3.3V segments removed, one GND via added near C17. No part moved. DRC: no new item (0 errors, 0 unconnected, 88 warnings)
 
+-   CI: KiBot variant DRAFT → PRELIMINARY, so the fabrication and assembly files are generated (Gerbers, drill, position file, PDF, STEP). The four 3D views of Images/ stay rendered by hand
+
 ### Fixed
+
+-   Two GND vias stacked at (183.0, 91.5): one removed. DRC: 88 → 87 warnings, no new item
 
 -   C20, R32, R35, R36, R37: part numbers of 0402 parts on 0603 footprints, replaced by 0603 parts of the same value: C20 CC0603KRX7R9BB104 (C14663), R32, R36, R37 0603WAF1501T5E (C22843), R35 0603WAF1003T5E (C25803). Footprints and copper unchanged; ERC, DRC and netlist identical
 

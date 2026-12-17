@@ -18,10 +18,9 @@ env:
   # PRELIMINARY: will generate both schematic and PCB documents, but no ERC/DRC
   # CHECKED: will generate both schematic and PCB documents, with ERC/DRC
   # RELEASED: similar to CHECKED, automatically selected when pushing a tag to main
-  # New board: DRAFT (schematic, netlist, BoM, README) until the PCB has an outline, then
-  # PRELIMINARY (and uncomment the 3D renders in kibot_resources/templates/readme.txt),
-  # then CHECKED once ERC and DRC are clean.
-  kibot_variant: DRAFT
+  # PRELIMINARY since the board is routed. Next step: CHECKED, once the fabrication files
+  # have been reviewed (ERC 0, DRC 0 errors / 87 warnings on 2026-12-17).
+  kibot_variant: PRELIMINARY
 
   # KiCad version used to open the project (8, 9 or 10). Files are saved with KiCad 10.
   kicad_version: 10

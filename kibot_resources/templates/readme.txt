@@ -53,9 +53,9 @@ The schematic is **captured** and the PCB is **routed**; nothing has been built 
 | Area | State |
 | --- | --- |
 | Schematic | 10 sheets drawn, ERC clean (0 violation). Every part carries a manufacturer part number and an LCSC number. |
-| PCB | 4-layer board, 70 × 48 mm, every part placed and in sync with the schematic. **Routed**: DRC 0 error, 0 unconnected, 88 warnings (mostly silkscreen). Power on In2.Cu (L3) as zones that follow the circuit, GND plane on In1.Cu (L2). |
+| PCB | 4-layer board, 70 × 48 mm, every part placed and in sync with the schematic. **Routed**: DRC 0 error, 0 unconnected, 87 warnings (mostly silkscreen). Power on In2.Cu (L3) as zones that follow the circuit, GND plane on In1.Cu (L2). |
 | Libraries | `lib/` holds every symbol and footprint used |
-| CI | KiBot runs the `DRAFT` variant (schematic PDF, netlist, BoM, this README) |
+| CI | KiBot runs the `PRELIMINARY` variant: schematic and PCB documents, Gerbers, drill, position file, STEP. ERC and DRC are not enforced by the CI yet (`CHECKED`) |
 | Validation | Nothing measured yet. Every figure below is calculated from the datasheets. |
 
 ***
@@ -284,8 +284,8 @@ python ../Thermal/thermal_error.py temps_A.csv --ambient 25
 
 | Variant | Outputs | ERC/DRC | Typical use |
 | --- | --- | --- | --- |
-| `DRAFT` | Schematic only | — | Early design work (current CI setting) |
-| `PRELIMINARY` | Schematic + PCB | — | Layout iterations |
+| `DRAFT` | Schematic only | — | Early design work |
+| `PRELIMINARY` | Schematic + PCB | — | Layout iterations (current CI setting) |
 | `CHECKED` | Full | ✓ enforced | Design review |
 | `RELEASED` | Full | ✓ enforced | Tagged version releases |
 
@@ -371,7 +371,7 @@ The CI pipeline (`.github/workflows/ci.yaml`) runs KiBot on every push to `dev` 
 | `+3.0VA` | turquoise (0 190 160) | Output of the TPS7A90 LDO IC6 (AVDD) |
 | `VEXC` | magenta (235 70 200) | Bridge excitation (REFOUT 2.5 V) |
 
-**3D pictures:** the four views in `Images/` (`OPEN_TEMP-top`, `-bottom`, `-angled_top`, `-angled_bottom`) and the animation were rendered locally from the routed board with `kicad-cli pcb render`. The CI still runs `DRAFT` and does not redraw them: render them again after a visible change of the board, or switch `kibot_variant` to `PRELIMINARY` in `ci.yaml`, which regenerates the four views at every push (the animation stays manual). The pictures and the animation show the real colours (red solder mask, white silkscreen).
+**3D pictures:** the four views in `Images/` (`OPEN_TEMP-top`, `-bottom`, `-angled_top`, `-angled_bottom`) and the animation were rendered locally from the routed board with `kicad-cli pcb render`. The CI does not redraw them (`3d_render` is taken out of the `assembly` group in `kibot_yaml/kibot_main.yaml`, because the KiBot views replace them with a grey floor shadow): render them again after a visible change of the board. The pictures and the animation show the real colours (red solder mask, white silkscreen).
 
 **Release a new hardware revision:**
 

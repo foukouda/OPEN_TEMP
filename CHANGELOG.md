@@ -89,6 +89,10 @@ and this project uses [Semantic Versioning](https://semver.org/) (tags without a
 
 ### Fixed
 
+-   Position file of the CI: measured from the same origin as the Gerbers (it used the auxiliary origin 64 / 106, so the parts would have landed beside the board)
+
+-   Fabrication drawing: leftovers of the template removed (dimensions of a round board with three holes, empty "Ø??" callouts, 100 Ω impedance table and notes; this board has no controlled impedance), mounting holes called out as 4× Ø3.2, bottom copper named L4 instead of L6. Documentation layers only: Gerber copper, mask, paste, silkscreen, outline and drill identical, ERC / DRC identical
+
 -   Two GND vias stacked at (183.0, 91.5): one removed. DRC: 88 → 87 warnings, no new item
 
 -   C20, R32, R35, R36, R37: part numbers of 0402 parts on 0603 footprints, replaced by 0603 parts of the same value: C20 CC0603KRX7R9BB104 (C14663), R32, R36, R37 0603WAF1501T5E (C22843), R35 0603WAF1003T5E (C25803). Footprints and copper unchanged; ERC, DRC and netlist identical

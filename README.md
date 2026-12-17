@@ -289,6 +289,8 @@ python ../Thermal/thermal_error.py temps_A.csv --ambient 25
 | `CHECKED` | Full | ✓ enforced | Design review |
 | `RELEASED` | Full | ✓ enforced | Tagged version releases |
 
+> **Do not order from the Gerbers of `Manufacturing/`.** The KiBot container does not have the Arial Black and Airborne fonts (their licences do not allow them in a public repository): it draws the silkscreen texts in another font and cuts some letters. Copper, solder mask, paste, outline and drill are correct. Order from Gerbers exported with KiCad on a computer that has both fonts.
+
 ***
 
 ## REPOSITORY CONTENT

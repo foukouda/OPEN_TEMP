@@ -127,7 +127,7 @@ groups:
   - name: tables
     outputs:
       - @CSV_COMP_COUNT_OUPUT@
-      - @CSV_IMPEDANCE_TABLE_OUTPUT@
+      # - @CSV_IMPEDANCE_TABLE_OUTPUT@ # No controlled impedance on this board
       - @CSV_DRILL_TABLE_OUTPUT@
       - testpoints
       - notes

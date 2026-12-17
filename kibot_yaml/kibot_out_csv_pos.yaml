@@ -16,6 +16,7 @@ outputs:
     include_virtual: false
     output: '%f-CPL%I%v.%x'
     separate_files_for_front_and_back: false
+    use_aux_axis_as_origin: false # Same origin as the Gerbers, or the parts land beside the board
 
 definitions:
   NAME: csv_position

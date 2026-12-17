@@ -69,12 +69,8 @@
 	ANNULAR RING			0.150 mm
 	COPPER TO HOLE		0.200 mm
 	COPPER TO EDGE		0.200 mm
-	HOLE TO HOLE			0.250 mm
-
-11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
-
-12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
-    <textvar name="GIT_HASH_PCB">f8657d0</textvar>
+	HOLE TO HOLE			0.250 mm</textvar>
+    <textvar name="GIT_HASH_PCB">4ca4252</textvar>
     <textvar name="GIT_HASH_SCH">6e8df08</textvar>
     <textvar name="GIT_URL">https://github.com/foukouda/OPEN_TEMP</textvar>
     <textvar name="PROJECT_NAME">OPEN_TEMP</textvar>
@@ -167,6 +163,10 @@ Changed
 ___________________________________
 
 Fixed
+
+-   Position file of the CI: measured from the same origin as the Gerbers (it used the auxiliary origin 64 / 106, so the parts would have landed beside the board)
+
+-   Fabrication drawing: leftovers of the template removed (dimensions of a round board with three holes, empty "Ø??" callouts, 100 Ω impedance table and notes; this board has no controlled impedance), mounting holes called out as 4× Ø3.2, bottom copper named L4 instead of L6. Documentation layers only: Gerber copper, mask, paste, silkscreen, outline and drill identical, ERC / DRC identical
 
 -   Two GND vias stacked at (183.0, 91.5): one removed. DRC: 88 → 87 warnings, no new item
 

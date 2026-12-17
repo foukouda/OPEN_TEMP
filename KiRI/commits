@@ -1,4 +1,4 @@
 _local_|2026-12-17|root|Local changes not committed|False|True
+4ca4252|2026-12-17|foukouda|Fix the fabrication documents after their first review|False|True
 f8657d0|2026-12-17|foukouda|Remove the duplicate GND via at (183.0, 91.5)|False|True
 9076f67|2026-12-17|foukouda|Fix the part numbers of C20, R32, R35, R36 and R37 (0402 -> 0603)|True|True
-36c81d5|2026-12-17|foukouda|Touch up the power and check-channel copper by hand|False|True

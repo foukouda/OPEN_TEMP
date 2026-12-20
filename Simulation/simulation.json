@@ -1,0 +1,488 @@
+{
+ "mesure": {
+  "Sonde autour de 25 °C": {
+   "pleine_echelle": 1,
+   "unite": "°C",
+   "signal_mV": 25.4,
+   "plage_mV": 2500,
+   "bits": 24,
+   "bipolaire": false,
+   "resistances_ohm": 6200,
+   "ecart_C": 20,
+   "cadences": [
+    {
+     "Hz": 12.5,
+     "bruit_uV": 0.48,
+     "bande_Hz": 11.5
+    }
+   ],
+   "erreurs": [
+    {
+     "nom": "Ponts à 0,05 % (simulation 06, pire de 300 tirages)",
+     "type": "offset_uV",
+     "max": 355.6
+    },
+    {
+     "nom": "Linéarité du convertisseur (4 ppm de 2,5 V)",
+     "type": "offset_uV",
+     "typique": 2.5,
+     "max": 10
+    },
+    {
+     "nom": "Dérive du zéro du convertisseur",
+     "type": "offset_uV_C",
+     "typique": 0.04,
+     "max": 0.04
+    },
+    {
+     "nom": "Fuite de la protection, 10 nA",
+     "type": "fuite_nA",
+     "r_ohm": 5200,
+     "typique": 1,
+     "max": 10
+    }
+   ]
+  },
+  "Sonde autour de 150 °C": {
+   "pleine_echelle": 1,
+   "unite": "°C",
+   "signal_mV": 0.85,
+   "plage_mV": 2500,
+   "bits": 24,
+   "bipolaire": false,
+   "resistances_ohm": 2070,
+   "ecart_C": 20,
+   "cadences": [
+    {
+     "Hz": 12.5,
+     "bruit_uV": 0.48,
+     "bande_Hz": 11.5
+    }
+   ],
+   "erreurs": [
+    {
+     "nom": "Ponts à 0,05 % (simulation 06, pire de 300 tirages)",
+     "type": "offset_uV",
+     "max": 215.9
+    },
+    {
+     "nom": "Linéarité du convertisseur (4 ppm de 2,5 V)",
+     "type": "offset_uV",
+     "typique": 2.5,
+     "max": 10
+    },
+    {
+     "nom": "Dérive du zéro du convertisseur",
+     "type": "offset_uV_C",
+     "typique": 0.04,
+     "max": 0.04
+    },
+    {
+     "nom": "Fuite de la protection, 10 nA",
+     "type": "fuite_nA",
+     "r_ohm": 1070,
+     "typique": 1,
+     "max": 10
+    }
+   ]
+  }
+ },
+ "alimentation": {
+  "tension_V": 5,
+  "r_source_ohm": 0.02,
+  "cable_m": [
+   0.1,
+   0.2,
+   0.5
+  ],
+  "ferrite": {
+   "l_uH": 1.5,
+   "r_ohm": 600,
+   "rdc_ohm": 0.25
+  },
+  "condensateurs": [
+   {
+    "uF": 0.1,
+    "esr_mohm": 20
+   }
+  ],
+  "charge_ohm": 330,
+  "limite_V": 7
+ },
+ "esd": {
+  "niveau_kV": 4,
+  "limite_A": 1,
+  "tvs": {
+   "vf_V": 8.5,
+   "r_ohm": 1,
+   "l_nH": 4
+  },
+  "broches": {
+   "J1-J8 sonde, cote mesure": {
+    "rail_V": 3,
+    "reseau": [
+     "Lt p a 5n",
+     "Rref a 0 10k",
+     "Rf a b 1k",
+     "X1 b 0 cap c=33n",
+     "Lu b q 10n",
+     "Cp q 0 5p"
+    ]
+   },
+   "J1-J8 sonde, cote VEXC": {
+    "rail_V": 3,
+    "reseau": [
+     "Lt p a 4n",
+     "Rs a b 1k",
+     "X1 b 0 cap c=100n",
+     "Lu b q 10n",
+     "Cp q 0 5p"
+    ]
+   },
+   "J9 SPI vers IC1": {
+    "rail_V": 3.3,
+    "reseau": [
+     "Lt p a 2n",
+     "Rs a b 100",
+     "Lu b q 7n",
+     "Cp q 0 5p"
+    ]
+   },
+   "J9 CS vers IC7": {
+    "rail_V": 3.3,
+    "reseau": [
+     "Lt p q 15n",
+     "Cp q 0 3.5p"
+    ]
+   },
+   "J9 +3.3V vers IC10": {
+    "rail_V": 3.3,
+    "reseau": [
+     "Lt p a 1.5n",
+     "Lf a b 1.5u Rpar=600",
+     "X1 b 0 cap c=100n",
+     "Lu b q 2n",
+     "Cp q 0 10p"
+    ]
+   }
+  }
+ },
+ "bus": {
+  "tension_V": 3.3,
+  "frequence_MHz": 4,
+  "front_ns": 3,
+  "cable_m": [
+   0.1,
+   0.2,
+   0.5,
+   1
+  ],
+  "retard_max_ns": 80,
+  "setup_ns": 10,
+  "sortie_carte": {
+   "r_ohm": 150,
+   "c_pF": 10
+  },
+  "filtre_hote": {
+   "r_ohm": 100,
+   "c_pF": 47
+  }
+ },
+ "rayonnement": {
+  "classe": "B",
+  "cables": {
+   "J9": {
+    "longueur_m": 0.2
+   },
+   "J1": {
+    "longueur_m": 1
+   }
+  },
+  "sources": {
+   "SCLK 5 MHz, sans filtre": {
+    "type": "cable",
+    "cable": "J9",
+    "frequence_MHz": 5,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    }
+   },
+   "SCLK 1 MHz, sans filtre": {
+    "type": "cable",
+    "cable": "J9",
+    "frequence_MHz": 1,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    }
+   },
+   "SCLK 5 MHz, 100 ohms et 47 pF chez l'hote": {
+    "type": "cable",
+    "cable": "J9",
+    "frequence_MHz": 5,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    },
+    "filtre": {
+     "r_ohm": 100,
+     "c_pF": 47
+    }
+   },
+   "SCLK 1 MHz, 100 ohms et 47 pF chez l'hote": {
+    "type": "cable",
+    "cable": "J9",
+    "frequence_MHz": 1,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    },
+    "filtre": {
+     "r_ohm": 100,
+     "c_pF": 47
+    }
+   },
+   "SCLK 1 MHz, 220 ohms et 220 pF chez l'hote": {
+    "type": "cable",
+    "cable": "J9",
+    "frequence_MHz": 1,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    },
+    "filtre": {
+     "r_ohm": 220,
+     "c_pF": 220
+    }
+   },
+   "SCLK 1 MHz, 220 ohms et 470 pF chez l'hote": {
+    "type": "cable",
+    "cable": "J9",
+    "frequence_MHz": 1,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    },
+    "filtre": {
+     "r_ohm": 220,
+     "c_pF": 470
+    }
+   },
+   "DOUT 0.5 MHz, RN3 100 ohms et 10 pF": {
+    "type": "cable",
+    "cable": "J9",
+    "frequence_MHz": 0.5,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    },
+    "filtre": {
+     "r_ohm": 150,
+     "c_pF": 10
+    }
+   }
+  }
+ },
+ "chaleur": {
+  "ambiante_C": 25,
+  "cas": [
+   {
+    "nom": "Nominal, air libre",
+    "h": 10,
+    "pertes_mW": {
+     "D1": 1.8,
+     "D2": 1.733,
+     "D3": 1.733,
+     "FB1": 0.014,
+     "IC1": 2.936,
+     "IC6": 7.73,
+     "IC7": 0.038,
+     "IC10": 0.58,
+     "R1": 0.014,
+     "R2": 0.014,
+     "R3": 0.014,
+     "R4": 0.014,
+     "R5": 0.014,
+     "R6": 0.014,
+     "R7": 0.014,
+     "R8": 0.014,
+     "R9": 0.142,
+     "R10": 0.142,
+     "R11": 0.142,
+     "R12": 0.142,
+     "R13": 0.142,
+     "R14": 0.142,
+     "R15": 0.142,
+     "R16": 0.142,
+     "R30": 0.109,
+     "R32": 1.5,
+     "R33": 1.531,
+     "R34": 0.557,
+     "R36": 1.127,
+     "R37": 1.127,
+     "R38": 0.014,
+     "R39": 0.142,
+     "R40": 0.142,
+     "R43": 0.05,
+     "R45": 0.498
+    }
+   },
+   {
+    "nom": "Hote a 5 V, sondes a 150 C, petit boitier",
+    "h": 5,
+    "pertes_mW": {
+     "D1": 2.16,
+     "D2": 2.133,
+     "D3": 2.133,
+     "FB1": 0.02,
+     "IC1": 3.378,
+     "IC6": 9.66,
+     "IC7": 0.057,
+     "IC10": 13.544,
+     "R1": 0.05,
+     "R2": 0.05,
+     "R3": 0.05,
+     "R4": 0.05,
+     "R5": 0.05,
+     "R6": 0.05,
+     "R7": 0.05,
+     "R8": 0.05,
+     "R9": 0.499,
+     "R10": 0.499,
+     "R11": 0.499,
+     "R12": 0.499,
+     "R13": 0.499,
+     "R14": 0.499,
+     "R15": 0.499,
+     "R16": 0.499,
+     "R30": 0.13,
+     "R32": 2.16,
+     "R33": 1.531,
+     "R34": 0.557,
+     "R36": 1.707,
+     "R37": 1.707,
+     "R38": 0.014,
+     "R39": 0.142,
+     "R40": 0.142,
+     "R43": 0.05,
+     "R45": 0.498
+    }
+   }
+  ],
+  "limites_C": {
+   "IC1": 85,
+   "IC6": 85,
+   "IC10": 85
+  },
+  "paires": []
+ },
+ "champ": {
+  "masse": "GND",
+  "rails": [
+   "+3.0VA",
+   "+3.3V",
+   "VEXC"
+  ],
+  "maille_mm": 0.2,
+  "sources": {
+   "horloge SCLK": {
+    "type": "tension",
+    "pastille": "IC1.30",
+    "frequence_MHz": 5,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    }
+   },
+   "donnees DOUT": {
+    "type": "tension",
+    "pastille": "IC1.28",
+    "frequence_MHz": 2.5,
+    "trapeze": {
+     "amplitude": 3.3,
+     "rapport": 0.5,
+     "front_ns": 3
+    }
+   }
+  },
+  "victimes": {
+   "voie 1": {
+    "pastille": "IC1.4",
+    "fermee_par": [
+     "C1"
+    ],
+    "r_ohm": 1000,
+    "c_nF": 33,
+    "limite_uV": 15
+   },
+   "voie 4": {
+    "pastille": "IC1.7",
+    "fermee_par": [
+     "C4"
+    ],
+    "r_ohm": 1000,
+    "c_nF": 33,
+    "limite_uV": 15
+   },
+   "voie 8": {
+    "pastille": "IC1.11",
+    "fermee_par": [
+     "C8"
+    ],
+    "r_ohm": 1000,
+    "c_nF": 33,
+    "limite_uV": 15
+   },
+   "reference": {
+    "pastille": "IC1.12",
+    "fermee_par": [
+     "C22"
+    ],
+    "r_ohm": 1000,
+    "c_nF": 33,
+    "limite_uV": 15
+   },
+   "controle 150 C": {
+    "pastille": "IC1.16",
+    "fermee_par": [
+     "C23"
+    ],
+    "r_ohm": 1000,
+    "c_nF": 33,
+    "limite_uV": 15
+   }
+  }
+ },
+ "alim": {
+  "schemas": {
+   "LTspice/01_Power_Chain_Startup.asc": {
+    "i_inrush": {
+     "max": 0.46
+    },
+    "t30_29": {
+     "max": 0.004
+    },
+    "v30_10m": {
+     "min": 2.9
+    }
+   },
+   "LTspice/02_Host_5V_Clamp.asc": {
+    "vfb_max": {
+     "max": 7
+    },
+    "v33_max": {
+     "max": 3.96
+    }
+   }
+  }
+ }
+}

@@ -481,6 +481,25 @@ python ../Thermal/thermal_error.py temps_A.csv --ambient 25
 
 ***
 
+## EMC, ESD AND BUS (calculated)
+
+Run of 2026-12-20 on the routed board, with the values of [`Simulation/simulation.json`](Simulation/simulation.json). Full tables and limits: [`Simulation/EMC/results.md`](Simulation/EMC/results.md). Nothing has been measured, and this is not a conformity test.
+
+| Subject | Result | State |
+| --- | --- | --- |
+| Radiated emission, SCLK 1 MHz without a filter, 1 m probe cable | −12 dB margin, class B at 10 m (±10 dB) | **Too high** |
+| Same, 220 Ω and 220 pF at the host | +18 dB margin | Recommended |
+| DOUT through RN3, 1 m probe cable | −3 dB margin | **To be filtered** |
+| 4 kV contact discharge on J9 | about 15 A into IC1 or IC7: J9 has no ESD protection | **To be protected** |
+| 4 kV contact discharge on a probe pin | no current into IC1 with IC2–IC5 (nearest GND via is 5 mm away) | Via to be added |
+| Host at 5 V, hot plug | 8.3 V peak on EN of IC10 (7 V maximum) | **To be corrected** |
+| Maximum SCLK, J9 cable of 0.2 m | 5.1 MHz without margin | 1 MHz recommended, 4 MHz maximum |
+| SCLK and DOUT coupled into the analog pins (openEMS) | 0.04 µV rms at most, 1 LSB = 0.149 µV | Good |
+| Hottest point, 25 °C air | 25.6 °C nominal, 26.7 °C with a 5 V host | Good |
+| Noise of one conversion (12.5 SPS) | 0.48 µV rms: 0.02 m°C at 25 °C, 0.6 m°C at 150 °C | Good |
+
+***
+
 ## HOW TO USE
 
 ### Prerequisites
